@@ -1,0 +1,23 @@
+# stage23_900 s3main
+# trial_id	repeat	condition	config
+s1018_S3_a0.60	1018	configs/final_nav2only_stage23_900/generated/conditions/S3_a0.60.yaml	configs/final_nav2only_stage23_900/generated/stage3/seeds/s1018.yaml
+s1018_S3_a0.70	1018	configs/final_nav2only_stage23_900/generated/conditions/S3_a0.70.yaml	configs/final_nav2only_stage23_900/generated/stage3/seeds/s1018.yaml
+s1018_S3_a0.90	1018	configs/final_nav2only_stage23_900/generated/conditions/S3_a0.90.yaml	configs/final_nav2only_stage23_900/generated/stage3/seeds/s1018.yaml
+s1019_S3_a0.70	1019	configs/final_nav2only_stage23_900/generated/conditions/S3_a0.70.yaml	configs/final_nav2only_stage23_900/generated/stage3/seeds/s1019.yaml
+s1019_S3_a0.80	1019	configs/final_nav2only_stage23_900/generated/conditions/S3_a0.80.yaml	configs/final_nav2only_stage23_900/generated/stage3/seeds/s1019.yaml
+s1019_B2_r0.950	1019	configs/final_nav2only_stage23_900/generated/conditions/B2_r0.950.yaml	configs/final_nav2only_stage23_900/generated/stage3/seeds/s1019.yaml
+s1011_S3_a0.70	1011	configs/final_nav2only_stage23_900/generated/conditions/S3_a0.70.yaml	configs/final_nav2only_stage23_900/generated/stage3/seeds/s1011.yaml
+s1017_S3_a0.90	1017	configs/final_nav2only_stage23_900/generated/conditions/S3_a0.90.yaml	configs/final_nav2only_stage23_900/generated/stage3/seeds/s1017.yaml
+s1017_S3_a0.70	1017	configs/final_nav2only_stage23_900/generated/conditions/S3_a0.70.yaml	configs/final_nav2only_stage23_900/generated/stage3/seeds/s1017.yaml
+s1014_S3_a0.90	1014	configs/final_nav2only_stage23_900/generated/conditions/S3_a0.90.yaml	configs/final_nav2only_stage23_900/generated/stage3/seeds/s1014.yaml
+s1014_B2_r0.950	1014	configs/final_nav2only_stage23_900/generated/conditions/B2_r0.950.yaml	configs/final_nav2only_stage23_900/generated/stage3/seeds/s1014.yaml
+s1014_S3_a0.60	1014	configs/final_nav2only_stage23_900/generated/conditions/S3_a0.60.yaml	configs/final_nav2only_stage23_900/generated/stage3/seeds/s1014.yaml
+s1014_S3_a0.70	1014	configs/final_nav2only_stage23_900/generated/conditions/S3_a0.70.yaml	configs/final_nav2only_stage23_900/generated/stage3/seeds/s1014.yaml
+s1016_S3_a0.90	1016	configs/final_nav2only_stage23_900/generated/conditions/S3_a0.90.yaml	configs/final_nav2only_stage23_900/generated/stage3/seeds/s1016.yaml
+s1013_S3_a0.80	1013	configs/final_nav2only_stage23_900/generated/conditions/S3_a0.80.yaml	configs/final_nav2only_stage23_900/generated/stage3/seeds/s1013.yaml
+s1013_S3_a0.90	1013	configs/final_nav2only_stage23_900/generated/conditions/S3_a0.90.yaml	configs/final_nav2only_stage23_900/generated/stage3/seeds/s1013.yaml
+s1012_S3_a0.80	1012	configs/final_nav2only_stage23_900/generated/conditions/S3_a0.80.yaml	configs/final_nav2only_stage23_900/generated/stage3/seeds/s1012.yaml
+s1012_S3_a0.90	1012	configs/final_nav2only_stage23_900/generated/conditions/S3_a0.90.yaml	configs/final_nav2only_stage23_900/generated/stage3/seeds/s1012.yaml
+s1020_B2_r0.950	1020	configs/final_nav2only_stage23_900/generated/conditions/B2_r0.950.yaml	configs/final_nav2only_stage23_900/generated/stage3/seeds/s1020.yaml
+s1020_S3_a0.80	1020	configs/final_nav2only_stage23_900/generated/conditions/S3_a0.80.yaml	configs/final_nav2only_stage23_900/generated/stage3/seeds/s1020.yaml
+s1020_S3_a0.90	1020	configs/final_nav2only_stage23_900/generated/conditions/S3_a0.90.yaml	configs/final_nav2only_stage23_900/generated/stage3/seeds/s1020.yaml

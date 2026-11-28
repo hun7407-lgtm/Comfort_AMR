@@ -38,6 +38,8 @@ from pathlib import Path
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(PROJECT_ROOT))
 
+import yaml  # noqa: E402
+
 from comfort_core import comfort_reference as cref  # noqa: E402
 from comfort_core import final_metrics as fm  # noqa: E402
 from comfort_core import stage2scale as s2  # noqa: E402
@@ -204,6 +206,46 @@ def boot_median_diff(x, y, B=2000, seed=7):
     return {"median_diff": round(obs, 2), "ci95": [round(bs[int(0.025 * B)], 2), round(bs[int(0.975 * B) - 1], 2)]}
 
 
+def diverged_after_contact(tdir, plan):
+    """A launch the simulator marked INVALID (diverged) after a logged human-AMR contact.
+
+    Rule (written 2026-11-29 after the first such MAIN launch, before the Stage 3 analysis; it
+    can only lower a policy's score): the contact counts; navigation = failed; every comfort
+    and time metric that needs the full run is missing; capped time = run limit. A sensitivity
+    line in STAGE3_RESULTS.md also reports the decision with these launches excluded.
+    Returns None if no contact was logged before the divergence (-> treated as invalid).
+    """
+    rows = list(csv.DictReader((tdir / "trials.csv").open())) if (tdir / "trials.csv").exists() else []
+    if not rows:
+        return None
+    r1 = rows[-1]
+    hum = F(r1.get("contact_person_seconds")) or 0.0
+    rob = F(r1.get("contact_robot_seconds")) or 0.0
+    fl = list(csv.DictReader((tdir / "fleet_trials.csv").open())) if (tdir / "fleet_trials.csv").exists() else []
+    for f in fl:
+        hum += F(f.get("contact_person_s")) or 0.0
+        rob += F(f.get("contact_robot_s")) or 0.0
+    if hum + rob <= 0:
+        return None
+    cfg = yaml.safe_load(open(PROJECT_ROOT / json.loads((tdir / "DONE").read_text())["config"]))
+    cap = float((cfg.get("navigation") or {}).get("max_trial_time", 120.0))
+    row = {"nav": False, "contact": True, "human_contact_s": round(hum + rob, 2),
+           "contact_person_closed_s": round(hum, 2), "contact_robot_closed_s": round(rob, 2),
+           "amr_success_k": sum(f.get("result") == "SUCCESS" for f in fl), "amr_n": 1 + len(fl),
+           "classes": "AMR1:INVALID_DIVERGED_AFTER_CONTACT;" + ";".join(f"{f['robot']}:{f['result']}" for f in fl),
+           "comfort_deadlock": False, "robot_robot_block": False, "nav2_abort": False,
+           "protective_stop_trial": None, "protective_stop_s": None, "terminal_protective_stop": False,
+           "idle_s": None, "replans": None, "path_length_m": None, "amr1_path_length_m": None,
+           "system_time_s": None, "system_time_capped_s": cap, "min_cc_m": None, "min_edge_m": None,
+           "n_encounters": None, "n_scorable": None, "control_mode": "nav2_only",
+           "diverged_after_contact": True, "invalid_reason": r1.get("invalid_reason"),
+           "contact_rc": rob > 0, "joint_rc@5.0": False}
+    for tg in TARGETS:
+        row[f"joint@{tg}"] = False
+        row[f"category@{tg}"] = "FAIL_CONTACT"
+    return row
+
+
 def analyse_batch(d, plan):
     rows, encs_all = [], []
     out = d / "analysis"
@@ -217,6 +259,13 @@ def analyse_batch(d, plan):
         base = {"trial_id": m["trial_id"], "seed": m["seed"], "family": fam.get(m["seed"]), "condition": m["condition"],
                 "alpha": plan["conditions"][m["condition"]]["alpha"], "wall_s": done.get("wall_s"),
                 "attempts": len(done.get("attempts") or [])}
+        if done.get("result") == "INVALID" and not done.get("infra_failure"):
+            dv = diverged_after_contact(t, plan)
+            if dv is not None:
+                # Physics diverged AFTER a logged human-AMR contact: the contact is real and is
+                # never hidden. Kept in the denominator as contact + navigation failure.
+                rows.append({**base, "excluded_infra": False, **dv})
+                continue
         if done.get("infra_failure") or done.get("result") in (None, "INVALID", "NO_ROW"):
             rows.append({**base, "excluded_infra": True, "excluded_reason": done.get("result") or done.get("infra_failure")})
             continue
@@ -282,20 +331,7 @@ def select(tab, by, plan, jk, ck):
     return selection, pairs, elig
 
 
-def main() -> int:
-    ap = argparse.ArgumentParser()
-    ap.add_argument("--dir", required=True)
-    ap.add_argument("--dup", default="")
-    ap.add_argument("--pilot", default="")
-    a = ap.parse_args()
-    d = PROJECT_ROOT / a.dir
-    plan = json.loads((d / "plan.json").read_text())
-    out = d / "analysis"
-    rows, encs = analyse_batch(d, plan)
-    write_csv(out / "per_trial.csv", rows)
-    write_csv(out / "per_encounter.csv", encs)
-    valid = [r for r in rows if not r["excluded_infra"]]
-    pols = list(plan["policies"].items())          # [(C1, B2_r0.950), ...]
+def build_tab(valid, encs, pols, plan):
     by = {cn: {r["seed"]: r for r in valid if r["condition"] == cn} for _c, cn in pols}
     tab = []
     for case, cn in pols:
@@ -312,7 +348,7 @@ def main() -> int:
              "comfort_deadlock": rate(sum(r["comfort_deadlock"] for r in rs), n),
              "robot_robot_block": rate(sum(r["robot_robot_block"] for r in rs), n),
              "nav2_abort": rate(sum(r["nav2_abort"] for r in rs), n),
-             "protective_stop_trial": rate(sum(r["protective_stop_trial"] for r in rs), n),
+             "protective_stop_trial": rate(sum(bool(r["protective_stop_trial"]) for r in rs), n),
              "terminal_protective_stop": rate(sum(r["terminal_protective_stop"] for r in rs), n),
              "median_contact_s": pctl([r["human_contact_s"] for r in rs if r["contact"]], 0.5),
              "median_stop_s": pctl([r["protective_stop_s"] for r in rs], 0.5),
@@ -344,11 +380,36 @@ def main() -> int:
             e[f"categories@{tg}"] = {c: sum(r[f"category@{tg}"] == c for r in rs)
                                      for c in ("JOINT_PASS", "FAIL_NAV", "FAIL_CONTACT", "NOT_SCORABLE", "FAIL_COMFORT")}
         tab.append(e)
+    return tab, by
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--dir", required=True)
+    ap.add_argument("--dup", default="")
+    ap.add_argument("--pilot", default="")
+    a = ap.parse_args()
+    d = PROJECT_ROOT / a.dir
+    plan = json.loads((d / "plan.json").read_text())
+    out = d / "analysis"
+    rows, encs = analyse_batch(d, plan)
+    write_csv(out / "per_trial.csv", rows)
+    write_csv(out / "per_encounter.csv", encs)
+    valid = [r for r in rows if not r["excluded_infra"]]
+    pols = list(plan["policies"].items())          # [(C1, B2_r0.950), ...]
+    tab, by = build_tab(valid, encs, pols, plan)
     # winner rule (fixed before the data); primary = ALL human-AMR contact
     selection, pairs, elig = select(tab, by, plan, "joint@5.0", "contact")
     # SECONDARY sensitivity, declared in the yaml before the main data: robot-closed contact only
     sel_rc, _p, _e = select(tab, by, plan, "joint_rc@5.0", "contact_rc")
     selection["secondary_robot_closed_contact"] = sel_rc
+    # Sensitivity: launches that diverged after a contact EXCLUDED (primary keeps them)
+    dvs = [r["trial_id"] for r in valid if r.get("diverged_after_contact")]
+    if dvs:
+        tab_x, by_x = build_tab([r for r in valid if not r.get("diverged_after_contact")], encs, pols, plan)
+        sel_x, _p, _e = select(tab_x, by_x, plan, "joint@5.0", "contact")
+        selection["sensitivity_diverged_excluded"] = {"excluded": dvs, "decision": sel_x["decision"],
+                                                      "eligible": sel_x["eligible"], "screen": sel_x["screen"]}
     selection["mcnemar_vs_best"] = pairs
     # paired descriptive comparisons vs B2 (all policies)
     b2 = pols[0][1]
@@ -381,9 +442,13 @@ def main() -> int:
         if a.pilot:
             pd = PROJECT_ROOT / a.pilot
             prows = list(csv.DictReader((pd / "analysis" / "per_trial.csv").open())) if (pd / "analysis" / "per_trial.csv").exists() else []
-            for r in prows:
-                if r.get("condition") == dplan["conditions"] and False:
-                    pass
+            b2 = next(iter(dplan["policies"].values()))      # the duplicated policy (B2)
+            T_ = lambda v: str(v).strip().lower() in ("true", "1")
+            for r in prows:      # the pilot launch of the same seed + same config is run 0
+                if r.get("condition") == b2 and int(r["seed"]) in runs and not T_(r.get("excluded_infra")):
+                    runs[int(r["seed"])].insert(0, {"nav": T_(r["nav"]), "joint@5.0": T_(r["joint@5.0"]),
+                                                    "system_time_capped_s": F(r["system_time_capped_s"]),
+                                                    "trial_id": r["trial_id"]})
         dup = {}
         for s, rs in sorted(runs.items()):
             dup[s] = {"n": len(rs), "nav": [r["nav"] for r in rs], "joint@5.0": [r["joint@5.0"] for r in rs],
@@ -444,9 +509,11 @@ def main() -> int:
         fig.savefig(figs / "S3_time_path_comfort.png", dpi=130)
         plt.close(fig)
         fig, ax = plt.subplots(figsize=(6, 5))
-        for e, l in zip(tab, lab):
+        for i, (e, l) in enumerate(zip(tab, lab)):
             ax.scatter(e["median_time_capped_s"], e["joint@5.0"]["rate"], s=60)
-            ax.annotate(l, (e["median_time_capped_s"], e["joint@5.0"]["rate"]), textcoords="offset points", xytext=(5, 5))
+            ax.annotate(f"{l} ({e['joint@5.0']['k']}/{e['n']})", (e["median_time_capped_s"], e["joint@5.0"]["rate"]),
+                        textcoords="offset points", xytext=(6, 8 - 14 * (i % 3)), fontsize=8,
+                        arrowprops={"arrowstyle": "-", "lw": 0.5})
         ax.set_xlabel("median capped system time (s)")
         ax.set_ylabel("primary joint rate @5.0")
         ax.set_title("Comfort–Navigation trade-off (Pareto view)")
@@ -509,6 +576,12 @@ def main() -> int:
         L.append(f"| {e['policy']} | {fr(e['contact'])} | {fr(e['contact_rc'])} | {fr(e['joint@5.0'])} | {fr(e['joint_rc@5.0'])} |")
     L += ["", f"Secondary eligible: {sr['eligible'] or 'none'}. Secondary decision: {sr['decision']}"
           + (f"; top set {sr.get('top_set')}, Pareto {sr.get('pareto')}" if sr.get('top_set') else ""), ""]
+    sx = selection.get("sensitivity_diverged_excluded")
+    if sx:
+        L += ["### Sensitivity: launches that diverged after a human-AMR contact", "",
+              f"{', '.join(sx['excluded'])}: the simulator marked the launch INVALID (physics diverged) after a "
+              "logged human-AMR contact. PRIMARY keeps them as contact + navigation failure (a contact is never "
+              f"hidden). Excluding them instead: eligible {sx['eligible'] or 'none'}, decision {sx['decision']}.", ""]
     L += ["", "Paired vs B2 (exploratory): joint McNemar, nav McNemar, bootstrap median capped-time difference:", "",
           "| policy | pairs | joint B2-only / policy-only | p (Holm) | nav B2-only / policy-only | p | Δ capped time s (95 % CI) |",
           "|---|---:|---|---:|---|---:|---|"]

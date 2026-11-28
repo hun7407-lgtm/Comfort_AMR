@@ -808,6 +808,7 @@ def run_trial(node: Nav2Trial, verbose: bool = True) -> TrialResult:
     # there is one -- sets it; a straight-line seed would be compared
     # against route lengths that are legitimately longer.
     best_distance = math.inf
+    progress_on_route = False   # best_distance measured along a plan yet?
     last_progress_t = t_start
     contact_logged = False
     contact_blame = None
@@ -1096,6 +1097,18 @@ def run_trial(node: Nav2Trial, verbose: bool = True) -> TrialResult:
         # line until a plan has been published.
         along = node.path_remaining(x, y)
         progress = along if along is not None else distance
+        # The yardstick changes once, when the first plan arrives: from
+        # the straight line to the route. Start the best-so-far afresh
+        # then. Without this, a first tick that raced the first /plan
+        # seeded best_distance with the straight line (14.9 m) and the
+        # route (25.6 m) read as no progress until the robot had driven
+        # the difference -- 13 s at full speed, past the 12 s rule.
+        # 261127_stage23_900_s3main: 21 BOTTLENECK launches (no walker
+        # moving to reset the clock) were cancelled at 12.0 s while
+        # driving at 0.8 m/s. See docs/STAGE23_900_RUN_LOG.md.
+        if along is not None and not progress_on_route:
+            progress_on_route = True
+            best_distance = math.inf
         # A base already inside the goal tolerance is finishing (DWB
         # aligning the final heading), not stuck: Nav2 then reports
         # SUCCEEDED or not, and that result is what decides the trial.
