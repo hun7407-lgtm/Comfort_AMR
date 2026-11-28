@@ -1,27 +1,27 @@
-# ETA_REPORT — stage23_900 (generated 2026-11-28 17:29:07 KST)
+# ETA_REPORT — stage23_900 (generated 2026-11-28 21:38:13 KST)
 
 **Estimate from measured wall-clock time, not a guarantee.** One Isaac Sim worker, trials in sequence.
 Hardware: NVIDIA GeForce RTX 5080, 580.173.02; 12th Gen Intel(R) Core(TM) i9-12900.
 
-**MAIN progress 83.3 %** (750/900 valid)
+**MAIN progress 90.0 %** (810/900 valid)
 
 | stage | target | done | valid | invalid | retried | timeouts | remaining | main started | live trials/h |
 |---|---:|---:|---:|---:|---:|---:|---:|---|---:|
 | Stage 2 | 750 | 750 | 750 | 0 | 0 | 0 | 0 | 2026-11-28 00:24 | 43.97 |
-| Stage 3 | 150 | 0 | 0 | 0 | 0 | 0 | 150 | — | — |
+| Stage 3 | 150 | 60 | 60 | 0 | 3 | 0 | 90 | 2026-11-28 17:28 | 14.46 |
 
 Measured wall time per launch (all launches so far, pilot + main, every outcome):
 
 | stage | samples | mean s | median s | P25 s | P90 s | min–max s | runner gap median / P90 s | trials/h (mean) |
 |---|---:|---:|---:|---:|---:|---|---|---:|
 | Stage 2 | 810 | 81.9 | 77.0 | 77.0 | 82.0 | 75–146 | 0.0 / 1.0 | 44.0 |
-| Stage 3 | 15 | 249.8 | 243.0 | 241.0 | 247.2 | 236–357 | 0.0 / 1.0 | 14.4 |
+| Stage 3 | 75 | 249.2 | 240.0 | 237.0 | 248.6 | 202–609 | 0.0 / 1.0 | 14.4 |
 
 | scenario | Stage 2 MAIN end | Stage 3 MAIN end | all runs (incl. duplicate control) | final analysis |
 |---|---|---|---|---|
-| optimistic | 2026-11-28 17:44 KST | 2026-11-29 04:06 KST | 2026-11-29 04:30 KST | **2026-11-29 05:00 KST** (11.53 h) |
-| central | 2026-11-28 17:44 KST | 2026-11-29 04:28 KST | 2026-11-29 04:53 KST | **2026-11-29 05:23 KST** (11.91 h) |
-| conservative | 2026-11-28 17:44 KST | 2026-11-29 04:55 KST | 2026-11-29 05:21 KST | **2026-11-29 05:51 KST** (12.38 h) |
+| optimistic | 2026-11-28 21:53 KST | 2026-11-29 04:08 KST | 2026-11-29 04:32 KST | **2026-11-29 05:02 KST** (7.4 h) |
+| central | 2026-11-28 21:53 KST | 2026-11-29 04:26 KST | 2026-11-29 04:51 KST | **2026-11-29 05:21 KST** (7.72 h) |
+| conservative | 2026-11-28 21:53 KST | 2026-11-29 04:46 KST | 2026-11-29 05:12 KST | **2026-11-29 05:42 KST** (8.07 h) |
 
 Batches:
 
@@ -30,7 +30,7 @@ Batches:
 | s2pilot | 60 | 60 | 0 |
 | s3pilot | 15 | 15 | 0 |
 | s2main | 750 | 750 | 0 |
-| s3main | 150 | 0 | 0 |
+| s3main | 150 | 60 | 0 |
 | s3dup | 6 | 0 | 0 |
 
 Method:
