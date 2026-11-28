@@ -383,16 +383,42 @@ def build_tab(valid, encs, pols, plan):
     return tab, by
 
 
+def merge_rerun(rows, encs, rd):
+    """Replace launches hit by the harness race with their re-run (fixed harness).
+
+    Only launches listed in the re-run plan are replaced; a re-run launch that has not
+    finished leaves the original in place and is flagged.
+    """
+    rplan = json.loads((rd / "plan.json").read_text())
+    rrows, rencs = analyse_batch(rd, rplan)
+    done = {r["trial_id"]: r for r in rrows}
+    ids = set(rplan["rerun_trials"])
+    missing = sorted(ids - set(done))
+    if missing:
+        print(f"WARNING: re-run not finished for {missing}; originals kept for those")
+    swap = ids & set(done)
+    out = [({**done[r["trial_id"]], "rerun": True, "original_result": r.get("classes")}
+            if r["trial_id"] in swap else {**r, "rerun": False}) for r in rows]
+    oe = [e for e in encs if e["trial_id"] not in swap] + [e for e in rencs if e["trial_id"] in swap]
+    return out, oe, sorted(swap)
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--dir", required=True)
     ap.add_argument("--dup", default="")
     ap.add_argument("--pilot", default="")
+    ap.add_argument("--rerun", default="", help="re-run batch of MAIN launches (final_stage23_900_rerun.py)")
+    ap.add_argument("--dup-rerun", default="", help="re-run batch of duplicate-control launches")
     a = ap.parse_args()
     d = PROJECT_ROOT / a.dir
     plan = json.loads((d / "plan.json").read_text())
     out = d / "analysis"
     rows, encs = analyse_batch(d, plan)
+    rows_uncorrected, encs_uncorrected = rows, encs
+    if a.rerun:
+        rows, encs, replaced = merge_rerun(rows, encs, PROJECT_ROOT / a.rerun)
+        write_csv(out / "per_trial_uncorrected.csv", rows_uncorrected)
     write_csv(out / "per_trial.csv", rows)
     write_csv(out / "per_encounter.csv", encs)
     valid = [r for r in rows if not r["excluded_infra"]]
@@ -403,6 +429,13 @@ def main() -> int:
     # SECONDARY sensitivity, declared in the yaml before the main data: robot-closed contact only
     sel_rc, _p, _e = select(tab, by, plan, "joint_rc@5.0", "contact_rc")
     selection["secondary_robot_closed_contact"] = sel_rc
+    if a.rerun:
+        vu = [r for r in rows_uncorrected if not r["excluded_infra"]]
+        tab_u, by_u = build_tab(vu, encs_uncorrected, pols, plan)
+        sel_u, _p, _e = select(tab_u, by_u, plan, "joint@5.0", "contact")
+        selection["uncorrected_harness_race"] = {
+            "replaced": replaced, "decision": sel_u["decision"], "eligible": sel_u["eligible"],
+            "screen": sel_u["screen"]}
     # Sensitivity: launches that diverged after a contact EXCLUDED (primary keeps them)
     dvs = [r["trial_id"] for r in valid if r.get("diverged_after_contact")]
     if dvs:
@@ -435,6 +468,8 @@ def main() -> int:
         dd = PROJECT_ROOT / a.dup
         dplan = json.loads((dd / "plan.json").read_text())
         drows, _ = analyse_batch(dd, dplan)
+        if a.dup_rerun:
+            drows, _, _ = merge_rerun(drows, [], PROJECT_ROOT / a.dup_rerun)
         runs = defaultdict(list)
         for r in drows:
             if not r["excluded_infra"]:
@@ -576,6 +611,18 @@ def main() -> int:
         L.append(f"| {e['policy']} | {fr(e['contact'])} | {fr(e['contact_rc'])} | {fr(e['joint@5.0'])} | {fr(e['joint_rc@5.0'])} |")
     L += ["", f"Secondary eligible: {sr['eligible'] or 'none'}. Secondary decision: {sr['decision']}"
           + (f"; top set {sr.get('top_set')}, Pareto {sr.get('pareto')}" if sr.get('top_set') else ""), ""]
+    su = selection.get("uncorrected_harness_race")
+    if su:
+        L += ["### Harness correction: launches re-run after the progress-yardstick fix", "",
+              f"{len(su['replaced'])} launches ({', '.join(su['replaced'])}) were cancelled at 12.0 s by the "
+              "harness while AMR1 was driving (first progress tick before the first /plan; see "
+              "docs/STAGE23_900_RUN_LOG.md). They are replaced by their re-run with the fixed harness "
+              "(selected by a mechanical signature, every policy). Uncorrected (originals counted as "
+              "navigation failures):", "",
+              "| policy | nav | joint@5.0 | contact |", "|---|---|---|---|"]
+        for pk, v in su["screen"].items():
+            L.append(f"| {pk} | {v['nav']} | {v['joint']} | {v['contact_k']} |")
+        L += ["", f"Uncorrected decision: {su['decision']} (eligible {su['eligible'] or 'none'}).", ""]
     sx = selection.get("sensitivity_diverged_excluded")
     if sx:
         L += ["### Sensitivity: launches that diverged after a human-AMR contact", "",

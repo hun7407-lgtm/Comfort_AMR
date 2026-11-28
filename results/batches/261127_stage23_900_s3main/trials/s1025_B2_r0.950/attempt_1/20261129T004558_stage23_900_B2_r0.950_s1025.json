@@ -1,0 +1,1430 @@
+{
+  "row": {
+    "stamp": "2026-11-29T00:45:58",
+    "scenario": "stage23_900_B2_r0.950",
+    "policy": "static",
+    "config": "configs/final_nav2only_stage23_900/generated/stage3/seeds/s1025.yaml",
+    "map": "configs/nav2/factory_map.yaml",
+    "result": "INVALID",
+    "valid": false,
+    "invalid_reason": "no odometry for 20 s of wall time; the simulation stopped or diverged",
+    "goal_reached": false,
+    "planning_success": true,
+    "deadlock": false,
+    "deadlock_cause": "",
+    "travel_time": 0.0,
+    "travel_distance": 17.58,
+    "final_distance_to_goal": NaN,
+    "yield_seconds": 0.0,
+    "waited_for_humans": 11.0,
+    "evade_seconds": 0.0,
+    "host_load": 7.4,
+    "backoffs": 0,
+    "off_lane_recoveries": 0,
+    "safety_seconds": 0.0,
+    "safety_stop_only_seconds": 0.0,
+    "safety_slowdown_seconds": 0.0,
+    "safety_approach_seconds": 0.0,
+    "safety_polygon": "",
+    "contact_seconds": 0.67,
+    "contact_robot_seconds": 0.0,
+    "contact_person_seconds": 0.67,
+    "min_clearance": -0.094,
+    "min_clearance_who": "E1",
+    "comfort_reference": "b3",
+    "worst_intrusion": 1.968,
+    "worst_intrusion_who": "E1",
+    "comfort_seconds_total": 5.5,
+    "people_intruded": 2,
+    "state_rule": "",
+    "state_agreement": 0.991,
+    "state_readings": 247600,
+    "people": 8,
+    "walkers": 4,
+    "start_x": -4.6,
+    "start_y": 5.31,
+    "goal_x": 6.0,
+    "goal_y": -5.32,
+    "max_trial_time": 120.0,
+    "static_radius": 0.95,
+    "radius_moving": 1.2,
+    "radius_stationary": 0.9,
+    "radius_engaged": 0.6,
+    "commit": "ef44b04+",
+    "comfort_shape": "circle",
+    "scenario_id": "campaign_h8_a3_cross_s1025",
+    "seed": 1025,
+    "human_count": 8,
+    "amr_count": 3,
+    "state_provider": "scripted",
+    "north_exchange": "N3->E1",
+    "south_exchange": "S1->E2",
+    "mission_start_slot": "carts_n1_r2c3",
+    "mission_goal_slot": "carts_s3_r2c2",
+    "mission_distance": 28.0,
+    "deadlock_mechanism": "invalid",
+    "planned_path_length": "",
+    "verdict_x": "",
+    "verdict_y": "",
+    "verdict_comfort_ahead": false,
+    "verdict_person": "",
+    "verdict_person_m": "",
+    "verdict_person_x": "",
+    "verdict_person_y": "",
+    "verdict_person_state": "",
+    "verdict_nearest_fleet": "",
+    "verdict_nearest_fleet_m": "",
+    "comfort_size_m": 0.95,
+    "comfort_scale": 0.7917,
+    "cs_engaged_front_m": 0.95,
+    "cs_engaged_side_m": 0.95,
+    "cs_engaged_rear_m": 0.95,
+    "cs_stationary_front_m": 0.95,
+    "cs_stationary_side_m": 0.95,
+    "cs_stationary_rear_m": 0.95,
+    "cs_moving_front_m": 0.95,
+    "cs_moving_side_m": 0.95,
+    "cs_moving_rear_m": 0.95,
+    "cs_moving_reference_speed": 1.0
+  },
+  "min_clearance": {
+    "E1": [
+      -0.09426401122547615,
+      15.000000782999997
+    ],
+    "E2": [
+      8.72869037205445,
+      3.6833335259999984
+    ],
+    "N1": [
+      1.851113097692306,
+      2.083333441999997
+    ],
+    "N2": [
+      0.8553773140115217,
+      6.550000341999997
+    ],
+    "N3": [
+      0.3973851332194064,
+      10.466667213000001
+    ],
+    "S1": [
+      6.716925651339433,
+      3.166666831999997
+    ],
+    "S2": [
+      6.631905468187685,
+      5.100000265999995
+    ],
+    "S3": [
+      5.371547179813939,
+      15.400000804000001
+    ]
+  },
+  "comfort_worst": {
+    "E1": [
+      1.967556143037396,
+      0.08386362106028707,
+      14.75000077,
+      "front"
+    ],
+    "E2": [
+      0.0,
+      9.976322635616057,
+      3.6833335259999984,
+      "front"
+    ],
+    "N1": [
+      0.0,
+      3.5018551628205103,
+      2.083333441999997,
+      "front"
+    ],
+    "N2": [
+      0.0,
+      1.8424135120161371,
+      6.516667006999995,
+      "side"
+    ],
+    "N3": [
+      0.651066445467816,
+      0.5454143194949959,
+      10.033333856999995,
+      "side"
+    ],
+    "S1": [
+      0.0,
+      11.61154275223239,
+      3.166666831999997,
+      "side"
+    ],
+    "S2": [
+      0.0,
+      11.469842446979476,
+      5.100000265999995,
+      "side"
+    ],
+    "S3": [
+      0.0,
+      9.369245299689899,
+      15.400000804000001,
+      "side"
+    ]
+  },
+  "comfort_seconds": {
+    "N3": 2.6333334710000003,
+    "E1": 2.866666816999995
+  },
+  "state_confusion": {
+    "stationary>stationary": 43443,
+    "station_engaged>station_engaged": 163006,
+    "moving>station_engaged": 1102,
+    "moving>moving": 38927,
+    "moving>stationary": 1122
+  },
+  "final_pose": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "trajectory": [
+    [
+      0.0,
+      -4.596,
+      5.308,
+      -1.564,
+      0.008
+    ],
+    [
+      0.1,
+      -4.596,
+      5.307,
+      -1.564,
+      0.071
+    ],
+    [
+      0.2,
+      -4.596,
+      5.288,
+      -1.565,
+      0.285
+    ],
+    [
+      0.3,
+      -4.594,
+      5.249,
+      -1.569,
+      0.493
+    ],
+    [
+      0.4,
+      -4.595,
+      5.198,
+      -1.567,
+      0.521
+    ],
+    [
+      0.5,
+      -4.597,
+      5.143,
+      -1.552,
+      0.567
+    ],
+    [
+      0.6,
+      -4.601,
+      5.083,
+      -1.523,
+      0.637
+    ],
+    [
+      0.7,
+      -4.606,
+      5.018,
+      -1.477,
+      0.682
+    ],
+    [
+      0.8,
+      -4.609,
+      4.947,
+      -1.422,
+      0.723
+    ],
+    [
+      0.9,
+      -4.608,
+      4.874,
+      -1.362,
+      0.754
+    ],
+    [
+      1.0,
+      -4.603,
+      4.8,
+      -1.3,
+      0.746
+    ],
+    [
+      1.1,
+      -4.594,
+      4.726,
+      -1.241,
+      0.712
+    ],
+    [
+      1.2,
+      -4.581,
+      4.656,
+      -1.183,
+      0.714
+    ],
+    [
+      1.3,
+      -4.563,
+      4.585,
+      -1.124,
+      0.747
+    ],
+    [
+      1.4,
+      -4.54,
+      4.512,
+      -1.064,
+      0.768
+    ],
+    [
+      1.5,
+      -4.514,
+      4.443,
+      -1.004,
+      0.73
+    ],
+    [
+      1.6,
+      -4.484,
+      4.377,
+      -0.945,
+      0.756
+    ],
+    [
+      1.7,
+      -4.45,
+      4.311,
+      -0.885,
+      0.735
+    ],
+    [
+      1.8,
+      -4.412,
+      4.249,
+      -0.824,
+      0.741
+    ],
+    [
+      1.9,
+      -4.37,
+      4.188,
+      -0.763,
+      0.735
+    ],
+    [
+      2.0,
+      -4.326,
+      4.131,
+      -0.707,
+      0.701
+    ],
+    [
+      2.1,
+      -4.278,
+      4.076,
+      -0.65,
+      0.766
+    ],
+    [
+      2.2,
+      -4.225,
+      4.022,
+      -0.59,
+      0.755
+    ],
+    [
+      2.3,
+      -4.167,
+      3.972,
+      -0.531,
+      0.794
+    ],
+    [
+      2.4,
+      -4.106,
+      3.924,
+      -0.474,
+      0.755
+    ],
+    [
+      2.5,
+      -4.042,
+      3.879,
+      -0.416,
+      0.786
+    ],
+    [
+      2.6,
+      -3.976,
+      3.838,
+      -0.358,
+      0.768
+    ],
+    [
+      2.7,
+      -3.908,
+      3.803,
+      -0.303,
+      0.757
+    ],
+    [
+      2.8,
+      -3.837,
+      3.77,
+      -0.247,
+      0.778
+    ],
+    [
+      2.9,
+      -3.764,
+      3.742,
+      -0.193,
+      0.792
+    ],
+    [
+      3.0,
+      -3.69,
+      3.718,
+      -0.138,
+      0.759
+    ],
+    [
+      3.1,
+      -3.616,
+      3.699,
+      -0.084,
+      0.759
+    ],
+    [
+      3.2,
+      -3.541,
+      3.683,
+      -0.031,
+      0.756
+    ],
+    [
+      3.3,
+      -3.463,
+      3.671,
+      0.022,
+      0.791
+    ],
+    [
+      3.4,
+      -3.386,
+      3.664,
+      0.069,
+      0.737
+    ],
+    [
+      3.5,
+      -3.309,
+      3.662,
+      0.115,
+      0.762
+    ],
+    [
+      3.6,
+      -3.232,
+      3.663,
+      0.16,
+      0.756
+    ],
+    [
+      3.7,
+      -3.156,
+      3.67,
+      0.192,
+      0.773
+    ],
+    [
+      3.8,
+      -3.08,
+      3.68,
+      0.221,
+      0.751
+    ],
+    [
+      3.9,
+      -3.003,
+      3.693,
+      0.244,
+      0.795
+    ],
+    [
+      4.0,
+      -2.926,
+      3.71,
+      0.261,
+      0.795
+    ],
+    [
+      4.1,
+      -2.849,
+      3.728,
+      0.274,
+      0.797
+    ],
+    [
+      4.2,
+      -2.772,
+      3.749,
+      0.279,
+      0.801
+    ],
+    [
+      4.3,
+      -2.696,
+      3.77,
+      0.284,
+      0.799
+    ],
+    [
+      4.4,
+      -2.62,
+      3.792,
+      0.286,
+      0.797
+    ],
+    [
+      4.5,
+      -2.543,
+      3.814,
+      0.287,
+      0.797
+    ],
+    [
+      4.6,
+      -2.467,
+      3.837,
+      0.287,
+      0.798
+    ],
+    [
+      4.7,
+      -2.391,
+      3.859,
+      0.287,
+      0.798
+    ],
+    [
+      4.8,
+      -2.315,
+      3.882,
+      0.286,
+      0.796
+    ],
+    [
+      4.9,
+      -2.238,
+      3.904,
+      0.288,
+      0.8
+    ],
+    [
+      5.0,
+      -2.162,
+      3.926,
+      0.289,
+      0.797
+    ],
+    [
+      5.1,
+      -2.086,
+      3.948,
+      0.292,
+      0.796
+    ],
+    [
+      5.2,
+      -2.01,
+      3.971,
+      0.292,
+      0.797
+    ],
+    [
+      5.3,
+      -1.935,
+      3.994,
+      0.293,
+      0.792
+    ],
+    [
+      5.4,
+      -1.864,
+      4.015,
+      0.294,
+      0.722
+    ],
+    [
+      5.5,
+      -1.789,
+      4.037,
+      0.296,
+      0.796
+    ],
+    [
+      5.6,
+      -1.715,
+      4.06,
+      0.295,
+      0.798
+    ],
+    [
+      5.7,
+      -1.642,
+      4.083,
+      0.291,
+      0.758
+    ],
+    [
+      5.8,
+      -1.571,
+      4.104,
+      0.292,
+      0.736
+    ],
+    [
+      5.9,
+      -1.498,
+      4.127,
+      0.29,
+      0.779
+    ],
+    [
+      6.0,
+      -1.423,
+      4.15,
+      0.284,
+      0.792
+    ],
+    [
+      6.1,
+      -1.348,
+      4.173,
+      0.277,
+      0.788
+    ],
+    [
+      6.2,
+      -1.276,
+      4.195,
+      0.27,
+      0.759
+    ],
+    [
+      6.3,
+      -1.2,
+      4.217,
+      0.261,
+      0.802
+    ],
+    [
+      6.4,
+      -1.124,
+      4.239,
+      0.253,
+      0.801
+    ],
+    [
+      6.5,
+      -1.05,
+      4.26,
+      0.242,
+      0.763
+    ],
+    [
+      6.6,
+      -0.975,
+      4.281,
+      0.229,
+      0.792
+    ],
+    [
+      6.7,
+      -0.899,
+      4.301,
+      0.216,
+      0.796
+    ],
+    [
+      6.8,
+      -0.822,
+      4.32,
+      0.203,
+      0.798
+    ],
+    [
+      6.9,
+      -0.745,
+      4.338,
+      0.191,
+      0.795
+    ],
+    [
+      7.0,
+      -0.668,
+      4.355,
+      0.179,
+      0.793
+    ],
+    [
+      7.1,
+      -0.594,
+      4.37,
+      0.166,
+      0.758
+    ],
+    [
+      7.2,
+      -0.519,
+      4.385,
+      0.151,
+      0.788
+    ],
+    [
+      7.3,
+      -0.444,
+      4.399,
+      0.137,
+      0.754
+    ],
+    [
+      7.4,
+      -0.368,
+      4.412,
+      0.124,
+      0.781
+    ],
+    [
+      7.5,
+      -0.29,
+      4.422,
+      0.119,
+      0.796
+    ],
+    [
+      7.6,
+      -0.211,
+      4.432,
+      0.116,
+      0.797
+    ],
+    [
+      7.7,
+      -0.132,
+      4.442,
+      0.115,
+      0.798
+    ],
+    [
+      7.8,
+      -0.054,
+      4.451,
+      0.115,
+      0.791
+    ],
+    [
+      7.9,
+      0.025,
+      4.458,
+      0.124,
+      0.773
+    ],
+    [
+      8.0,
+      0.103,
+      4.467,
+      0.129,
+      0.796
+    ],
+    [
+      8.1,
+      0.182,
+      4.477,
+      0.132,
+      0.792
+    ],
+    [
+      8.2,
+      0.259,
+      4.486,
+      0.137,
+      0.791
+    ],
+    [
+      8.3,
+      0.337,
+      4.495,
+      0.14,
+      0.774
+    ],
+    [
+      8.4,
+      0.415,
+      4.505,
+      0.144,
+      0.782
+    ],
+    [
+      8.5,
+      0.492,
+      4.516,
+      0.149,
+      0.795
+    ],
+    [
+      8.6,
+      0.571,
+      4.527,
+      0.152,
+      0.799
+    ],
+    [
+      8.7,
+      0.649,
+      4.539,
+      0.153,
+      0.803
+    ],
+    [
+      8.8,
+      0.727,
+      4.551,
+      0.154,
+      0.802
+    ],
+    [
+      8.9,
+      0.804,
+      4.563,
+      0.153,
+      0.796
+    ],
+    [
+      9.0,
+      0.882,
+      4.574,
+      0.157,
+      0.759
+    ],
+    [
+      9.1,
+      0.956,
+      4.585,
+      0.165,
+      0.685
+    ],
+    [
+      9.2,
+      1.021,
+      4.594,
+      0.171,
+      0.674
+    ],
+    [
+      9.3,
+      1.085,
+      4.604,
+      0.18,
+      0.635
+    ],
+    [
+      9.4,
+      1.139,
+      4.612,
+      0.189,
+      0.508
+    ],
+    [
+      9.5,
+      1.177,
+      4.617,
+      0.198,
+      0.351
+    ],
+    [
+      9.6,
+      1.192,
+      4.62,
+      0.201,
+      0.051
+    ],
+    [
+      9.7,
+      1.197,
+      4.621,
+      0.202,
+      0.047
+    ],
+    [
+      9.8,
+      1.201,
+      4.621,
+      0.202,
+      0.044
+    ],
+    [
+      9.9,
+      1.207,
+      4.622,
+      0.203,
+      0.085
+    ],
+    [
+      10.0,
+      1.211,
+      4.623,
+      0.204,
+      0.042
+    ],
+    [
+      10.1,
+      1.215,
+      4.624,
+      0.204,
+      0.042
+    ],
+    [
+      10.2,
+      1.219,
+      4.625,
+      0.205,
+      0.042
+    ],
+    [
+      10.3,
+      1.223,
+      4.625,
+      0.206,
+      0.04
+    ],
+    [
+      10.4,
+      1.232,
+      4.627,
+      0.206,
+      0.166
+    ],
+    [
+      10.5,
+      1.259,
+      4.632,
+      0.21,
+      0.363
+    ],
+    [
+      10.6,
+      1.304,
+      4.64,
+      0.216,
+      0.554
+    ],
+    [
+      10.7,
+      1.367,
+      4.652,
+      0.227,
+      0.71
+    ],
+    [
+      10.8,
+      1.44,
+      4.668,
+      0.231,
+      0.749
+    ],
+    [
+      10.9,
+      1.515,
+      4.688,
+      0.219,
+      0.805
+    ],
+    [
+      11.0,
+      1.591,
+      4.709,
+      0.195,
+      0.794
+    ],
+    [
+      11.1,
+      1.667,
+      4.73,
+      0.167,
+      0.788
+    ],
+    [
+      11.2,
+      1.744,
+      4.748,
+      0.133,
+      0.798
+    ],
+    [
+      11.3,
+      1.82,
+      4.765,
+      0.098,
+      0.786
+    ],
+    [
+      11.4,
+      1.898,
+      4.779,
+      0.059,
+      0.791
+    ],
+    [
+      11.5,
+      1.975,
+      4.79,
+      0.028,
+      0.786
+    ],
+    [
+      11.6,
+      2.054,
+      4.795,
+      0.007,
+      0.795
+    ],
+    [
+      11.7,
+      2.132,
+      4.799,
+      -0.009,
+      0.795
+    ],
+    [
+      11.8,
+      2.211,
+      4.801,
+      -0.022,
+      0.8
+    ],
+    [
+      11.9,
+      2.29,
+      4.8,
+      -0.034,
+      0.791
+    ],
+    [
+      12.0,
+      2.369,
+      4.799,
+      -0.045,
+      0.791
+    ],
+    [
+      12.1,
+      2.447,
+      4.798,
+      -0.056,
+      0.79
+    ],
+    [
+      12.2,
+      2.526,
+      4.795,
+      -0.067,
+      0.787
+    ],
+    [
+      12.3,
+      2.605,
+      4.792,
+      -0.08,
+      0.792
+    ],
+    [
+      12.4,
+      2.684,
+      4.788,
+      -0.091,
+      0.779
+    ],
+    [
+      12.5,
+      2.762,
+      4.783,
+      -0.105,
+      0.793
+    ],
+    [
+      12.6,
+      2.841,
+      4.777,
+      -0.117,
+      0.795
+    ],
+    [
+      12.7,
+      2.917,
+      4.769,
+      -0.129,
+      0.79
+    ],
+    [
+      12.8,
+      2.995,
+      4.761,
+      -0.138,
+      0.803
+    ],
+    [
+      12.9,
+      3.073,
+      4.751,
+      -0.143,
+      0.797
+    ],
+    [
+      13.0,
+      3.152,
+      4.739,
+      -0.144,
+      0.781
+    ],
+    [
+      13.1,
+      3.23,
+      4.728,
+      -0.146,
+      0.799
+    ],
+    [
+      13.2,
+      3.309,
+      4.717,
+      -0.146,
+      0.804
+    ],
+    [
+      13.3,
+      3.349,
+      4.712,
+      -0.145,
+      0.126
+    ],
+    [
+      13.4,
+      3.364,
+      4.71,
+      -0.147,
+      0.236
+    ],
+    [
+      13.5,
+      3.397,
+      4.706,
+      -0.151,
+      0.429
+    ],
+    [
+      13.6,
+      3.417,
+      4.704,
+      -0.152,
+      0.074
+    ],
+    [
+      13.7,
+      3.418,
+      4.704,
+      -0.153,
+      0.004
+    ],
+    [
+      13.8,
+      3.418,
+      4.703,
+      -0.157,
+      0.004
+    ],
+    [
+      13.9,
+      3.418,
+      4.703,
+      -0.159,
+      0.005
+    ],
+    [
+      14.0,
+      3.419,
+      4.703,
+      -0.159,
+      0.013
+    ],
+    [
+      14.1,
+      3.419,
+      4.702,
+      -0.161,
+      0.008
+    ],
+    [
+      14.2,
+      3.42,
+      4.702,
+      -0.163,
+      0.009
+    ],
+    [
+      14.3,
+      3.42,
+      4.701,
+      -0.165,
+      0.003
+    ],
+    [
+      14.4,
+      3.42,
+      4.701,
+      -0.168,
+      0.011
+    ],
+    [
+      14.5,
+      3.42,
+      4.701,
+      -0.168,
+      0.009
+    ],
+    [
+      14.6,
+      3.421,
+      4.701,
+      -0.169,
+      0.004
+    ],
+    [
+      14.7,
+      3.421,
+      4.7,
+      -0.172,
+      0.008
+    ],
+    [
+      14.8,
+      3.474,
+      4.724,
+      -0.134,
+      0.03
+    ],
+    [
+      14.9,
+      3.572,
+      4.778,
+      -0.087,
+      0.151
+    ],
+    [
+      15.0,
+      3.666,
+      4.832,
+      -0.152,
+      0.107
+    ],
+    [
+      15.1,
+      3.732,
+      4.871,
+      -0.229,
+      0.032
+    ],
+    [
+      15.2,
+      3.757,
+      4.887,
+      -0.334,
+      0.136
+    ],
+    [
+      15.3,
+      3.753,
+      4.904,
+      -0.432,
+      0.152
+    ],
+    [
+      15.4,
+      9.146,
+      1.812,
+      1.592,
+      1047.417
+    ]
+  ],
+  "planned_path": [],
+  "control": {
+    "mode": "nav2_only",
+    "graph": {
+      "namespaces": [
+        "",
+        "a1",
+        "a2"
+      ],
+      "nodes": [
+        "/a1/_Render_PostProcess_SDGPipeline_Replicator_02_NodeWriterWriter",
+        "/a1/_World_Fleet_a1_model_AMR_Controller_ros2_publish_joint_state",
+        "/a1/_World_Fleet_a1_model_AMR_Controller_ros2_publish_odometry",
+        "/a1/_World_Fleet_a1_model_AMR_Controller_ros2_subscribe_twist",
+        "/a1/behavior_server",
+        "/a1/bt_navigator",
+        "/a1/bt_navigator_navigate_through_poses_rclcpp_node",
+        "/a1/bt_navigator_navigate_to_pose_rclcpp_node",
+        "/a1/collision_monitor",
+        "/a1/controller_server",
+        "/a1/global_costmap/global_costmap",
+        "/a1/lifecycle_manager_navigation",
+        "/a1/local_costmap/local_costmap",
+        "/a1/map_server",
+        "/a1/map_to_odom",
+        "/a1/planner_server",
+        "/a1/pointcloud_to_laserscan",
+        "/a1/transform_listener_impl_55fbeb420250",
+        "/a1/transform_listener_impl_5864fd6110b0",
+        "/a1/transform_listener_impl_5c7d4efe9d70",
+        "/a2/_Render_PostProcess_SDGPipeline_Replicator_03_NodeWriterWriter",
+        "/a2/_World_Fleet_a2_model_AMR_Controller_ros2_publish_joint_state",
+        "/a2/_World_Fleet_a2_model_AMR_Controller_ros2_publish_odometry",
+        "/a2/_World_Fleet_a2_model_AMR_Controller_ros2_subscribe_twist",
+        "/a2/behavior_server",
+        "/a2/bt_navigator",
+        "/a2/bt_navigator_navigate_through_poses_rclcpp_node",
+        "/a2/bt_navigator_navigate_to_pose_rclcpp_node",
+        "/a2/collision_monitor",
+        "/a2/controller_server",
+        "/a2/global_costmap/global_costmap",
+        "/a2/lifecycle_manager_navigation",
+        "/a2/local_costmap/local_costmap",
+        "/a2/map_server",
+        "/a2/map_to_odom",
+        "/a2/planner_server",
+        "/a2/pointcloud_to_laserscan",
+        "/a2/transform_listener_impl_561a0e9e6a40",
+        "/a2/transform_listener_impl_5cf596852a70",
+        "/a2/transform_listener_impl_648341531190",
+        "/global_costmap/global_costmap",
+        "/local_costmap/local_costmap",
+        "_Environment_HumanTFGraph_human_tf",
+        "_Render_PostProcess_SDGPipeline_Replicator_NodeWriterWriter",
+        "_World_AMR_Controller_ros2_publish_clock",
+        "_World_AMR_Controller_ros2_publish_joint_state",
+        "_World_AMR_Controller_ros2_publish_odometry",
+        "_World_AMR_Controller_ros2_publish_raw_transform_tree",
+        "_World_AMR_Controller_ros2_publish_raw_transform_tree_01",
+        "_World_AMR_Controller_ros2_publish_raw_transform_tree_02",
+        "_World_AMR_Controller_ros2_publish_transform_tree",
+        "_World_AMR_Controller_ros2_subscribe_twist",
+        "_World_Fleet_a1_model_AMR_Controller_ros2_publish_clock",
+        "_World_Fleet_a1_model_AMR_Controller_ros2_publish_raw_transform_tree",
+        "_World_Fleet_a1_model_AMR_Controller_ros2_publish_raw_transform_tree_01",
+        "_World_Fleet_a1_model_AMR_Controller_ros2_publish_raw_transform_tree_02",
+        "_World_Fleet_a1_model_AMR_Controller_ros2_publish_transform_tree",
+        "_World_Fleet_a2_model_AMR_Controller_ros2_publish_clock",
+        "_World_Fleet_a2_model_AMR_Controller_ros2_publish_raw_transform_tree",
+        "_World_Fleet_a2_model_AMR_Controller_ros2_publish_raw_transform_tree_01",
+        "_World_Fleet_a2_model_AMR_Controller_ros2_publish_raw_transform_tree_02",
+        "_World_Fleet_a2_model_AMR_Controller_ros2_publish_transform_tree",
+        "behavior_server",
+        "bt_navigator",
+        "bt_navigator_navigate_through_poses_rclcpp_node",
+        "bt_navigator_navigate_to_pose_rclcpp_node",
+        "collision_monitor",
+        "comfort_amr_nav2_trial",
+        "comfort_space_publisher",
+        "controller_server",
+        "fleet_goals",
+        "lifecycle_manager_navigation",
+        "map_server",
+        "map_to_odom",
+        "planner_server",
+        "pointcloud_to_laserscan",
+        "transform_listener_impl_58c0d6d167e0",
+        "transform_listener_impl_58c9f0ef7a60",
+        "transform_listener_impl_5923fcfaf740",
+        "trial_logger"
+      ],
+      "publishers": {
+        "/cmd_vel_safe": [
+          "behavior_server",
+          "behavior_server",
+          "behavior_server",
+          "behavior_server",
+          "controller_server"
+        ],
+        "/cmd_vel": [
+          "collision_monitor"
+        ],
+        "/cmd_vel_nav": [],
+        "/a1/cmd_vel_safe": [
+          "behavior_server",
+          "behavior_server",
+          "behavior_server",
+          "behavior_server",
+          "controller_server"
+        ],
+        "/a1/cmd_vel": [
+          "collision_monitor"
+        ],
+        "/a1/cmd_vel_nav": [],
+        "/a2/cmd_vel_safe": [
+          "behavior_server",
+          "behavior_server",
+          "behavior_server",
+          "behavior_server",
+          "controller_server"
+        ],
+        "/a2/cmd_vel": [
+          "collision_monitor"
+        ],
+        "/a2/cmd_vel_nav": []
+      },
+      "subscribers": {
+        "/cmd_vel_safe": [
+          "collision_monitor"
+        ],
+        "/cmd_vel": [
+          "_World_AMR_Controller_ros2_subscribe_twist"
+        ],
+        "/cmd_vel_nav": [],
+        "/a1/cmd_vel_safe": [
+          "collision_monitor"
+        ],
+        "/a1/cmd_vel": [
+          "_World_Fleet_a1_model_AMR_Controller_ros2_subscribe_twist"
+        ],
+        "/a1/cmd_vel_nav": [],
+        "/a2/cmd_vel_safe": [
+          "collision_monitor"
+        ],
+        "/a2/cmd_vel": [
+          "_World_Fleet_a2_model_AMR_Controller_ros2_subscribe_twist"
+        ],
+        "/a2/cmd_vel_nav": []
+      }
+    },
+    "problems": [],
+    "gate_seen": false
+  }
+}

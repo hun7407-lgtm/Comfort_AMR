@@ -1,0 +1,22 @@
+{
+ "trial_id": "s1014_B2_r0.950",
+ "seed": 1014,
+ "condition": "configs/final_nav2only_stage23_900/generated/conditions/B2_r0.950.yaml",
+ "config": "configs/final_nav2only_stage23_900/generated/stage3/seeds/s1014.yaml",
+ "commit": "1da91db",
+ "result": "SUCCESS",
+ "infra_failure": null,
+ "fleet": {
+  "a1": "SUCCESS",
+  "a2": "SUCCESS"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "wall_s": 243,
+   "infra_failure": null
+  }
+ ],
+ "wall_s": 243,
+ "finished": "2026-11-29T05:59:58"
+}

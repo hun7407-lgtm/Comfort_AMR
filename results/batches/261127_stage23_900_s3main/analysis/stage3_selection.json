@@ -1,0 +1,1574 @@
+{
+ "policies": [
+  {
+   "case": "C1",
+   "policy": "B2_r0.950",
+   "alpha": null,
+   "n": 30,
+   "nav": {
+    "k": 27,
+    "n": 30,
+    "rate": 0.9,
+    "ci": [
+     0.7438,
+     0.9654
+    ]
+   },
+   "safe_nav": {
+    "k": 20,
+    "n": 30,
+    "rate": 0.6667,
+    "ci": [
+     0.4878,
+     0.8077
+    ]
+   },
+   "contact": {
+    "k": 9,
+    "n": 30,
+    "rate": 0.3,
+    "ci": [
+     0.1666,
+     0.4788
+    ]
+   },
+   "contact_rc": {
+    "k": 0,
+    "n": 30,
+    "rate": 0.0,
+    "ci": [
+     0.0,
+     0.1135
+    ]
+   },
+   "joint_rc@5.0": {
+    "k": 19,
+    "n": 30,
+    "rate": 0.6333,
+    "ci": [
+     0.4551,
+     0.7813
+    ]
+   },
+   "amr_completion": {
+    "k": 87,
+    "n": 90,
+    "rate": 0.9667,
+    "ci": [
+     0.9065,
+     0.9886
+    ]
+   },
+   "comfort_deadlock": {
+    "k": 0,
+    "n": 30,
+    "rate": 0.0,
+    "ci": [
+     0.0,
+     0.1135
+    ]
+   },
+   "robot_robot_block": {
+    "k": 0,
+    "n": 30,
+    "rate": 0.0,
+    "ci": [
+     0.0,
+     0.1135
+    ]
+   },
+   "nav2_abort": {
+    "k": 1,
+    "n": 30,
+    "rate": 0.0333,
+    "ci": [
+     0.0059,
+     0.1667
+    ]
+   },
+   "protective_stop_trial": {
+    "k": 5,
+    "n": 30,
+    "rate": 0.1667,
+    "ci": [
+     0.0734,
+     0.3356
+    ]
+   },
+   "terminal_protective_stop": {
+    "k": 0,
+    "n": 30,
+    "rate": 0.0,
+    "ci": [
+     0.0,
+     0.1135
+    ]
+   },
+   "median_contact_s": 0.7,
+   "median_stop_s": 0.0,
+   "median_idle_s": 0.62,
+   "median_replans": 0.0,
+   "median_time_success_s": 41.35,
+   "median_time_capped_s": 41.37,
+   "median_path_m": 43.424,
+   "median_min_cc_m": 1.1005,
+   "median_min_edge_m": 0.7978,
+   "encounters": 134,
+   "scorable": 134,
+   "coverage": 1.0,
+   "median_comfort": 5.5815,
+   "p10_comfort": 5.4359,
+   "encounter_ge_5": {
+    "k": 122,
+    "n": 134,
+    "rate": 0.9104,
+    "ci": [
+     0.85,
+     0.948
+    ]
+   },
+   "per_state": {
+    "stationary": {
+     "n": 21,
+     "median_C": 6.55,
+     "p10_C": 6.543,
+     "ge_5": {
+      "k": 21,
+      "n": 21,
+      "rate": 1.0,
+      "ci": [
+       0.8454,
+       1.0
+      ]
+     },
+     "median_d_cc": 1.3075
+    },
+    "station_engaged": {
+     "n": 78,
+     "median_C": 5.5735,
+     "p10_C": 5.565,
+     "ge_5": {
+      "k": 78,
+      "n": 78,
+      "rate": 1.0,
+      "ci": [
+       0.9531,
+       1.0
+      ]
+     },
+     "median_d_cc": 1.3466
+    },
+    "moving": {
+     "n": 35,
+     "median_C": 5.648,
+     "p10_C": 3.5646,
+     "ge_5": {
+      "k": 23,
+      "n": 35,
+      "rate": 0.6571,
+      "ci": [
+       0.4915,
+       0.7917
+      ]
+     },
+     "median_d_cc": 0.8107
+    }
+   },
+   "per_family_joint": {
+    "NOMINAL": {
+     "k": 3,
+     "n": 10,
+     "rate": 0.3,
+     "ci": [
+      0.1078,
+      0.6032
+     ]
+    },
+    "BOTTLENECK": {
+     "k": 10,
+     "n": 10,
+     "rate": 1.0,
+     "ci": [
+      0.7225,
+      1.0
+     ]
+    },
+    "CROSSING": {
+     "k": 6,
+     "n": 10,
+     "rate": 0.6,
+     "ci": [
+      0.3127,
+      0.8318
+     ]
+    }
+   },
+   "joint@5.0": {
+    "k": 19,
+    "n": 30,
+    "rate": 0.6333,
+    "ci": [
+     0.4551,
+     0.7813
+    ]
+   },
+   "categories@5.0": {
+    "JOINT_PASS": 19,
+    "FAIL_NAV": 3,
+    "FAIL_CONTACT": 7,
+    "NOT_SCORABLE": 0,
+    "FAIL_COMFORT": 1
+   },
+   "joint@4.5": {
+    "k": 20,
+    "n": 30,
+    "rate": 0.6667,
+    "ci": [
+     0.4878,
+     0.8077
+    ]
+   },
+   "categories@4.5": {
+    "JOINT_PASS": 20,
+    "FAIL_NAV": 3,
+    "FAIL_CONTACT": 7,
+    "NOT_SCORABLE": 0,
+    "FAIL_COMFORT": 0
+   },
+   "joint@5.5": {
+    "k": 18,
+    "n": 30,
+    "rate": 0.6,
+    "ci": [
+     0.4232,
+     0.7541
+    ]
+   },
+   "categories@5.5": {
+    "JOINT_PASS": 18,
+    "FAIL_NAV": 3,
+    "FAIL_CONTACT": 7,
+    "NOT_SCORABLE": 0,
+    "FAIL_COMFORT": 2
+   }
+  },
+  {
+   "case": "C2",
+   "policy": "S3_a0.60",
+   "alpha": 0.6,
+   "n": 30,
+   "nav": {
+    "k": 29,
+    "n": 30,
+    "rate": 0.9667,
+    "ci": [
+     0.8333,
+     0.9941
+    ]
+   },
+   "safe_nav": {
+    "k": 21,
+    "n": 30,
+    "rate": 0.7,
+    "ci": [
+     0.5212,
+     0.8334
+    ]
+   },
+   "contact": {
+    "k": 9,
+    "n": 30,
+    "rate": 0.3,
+    "ci": [
+     0.1666,
+     0.4788
+    ]
+   },
+   "contact_rc": {
+    "k": 1,
+    "n": 30,
+    "rate": 0.0333,
+    "ci": [
+     0.0059,
+     0.1667
+    ]
+   },
+   "joint_rc@5.0": {
+    "k": 18,
+    "n": 30,
+    "rate": 0.6,
+    "ci": [
+     0.4232,
+     0.7541
+    ]
+   },
+   "amr_completion": {
+    "k": 89,
+    "n": 90,
+    "rate": 0.9889,
+    "ci": [
+     0.9397,
+     0.998
+    ]
+   },
+   "comfort_deadlock": {
+    "k": 0,
+    "n": 30,
+    "rate": 0.0,
+    "ci": [
+     0.0,
+     0.1135
+    ]
+   },
+   "robot_robot_block": {
+    "k": 0,
+    "n": 30,
+    "rate": 0.0,
+    "ci": [
+     0.0,
+     0.1135
+    ]
+   },
+   "nav2_abort": {
+    "k": 0,
+    "n": 30,
+    "rate": 0.0,
+    "ci": [
+     0.0,
+     0.1135
+    ]
+   },
+   "protective_stop_trial": {
+    "k": 8,
+    "n": 30,
+    "rate": 0.2667,
+    "ci": [
+     0.1418,
+     0.4445
+    ]
+   },
+   "terminal_protective_stop": {
+    "k": 0,
+    "n": 30,
+    "rate": 0.0,
+    "ci": [
+     0.0,
+     0.1135
+    ]
+   },
+   "median_contact_s": 1.28,
+   "median_stop_s": 0.0,
+   "median_idle_s": 0.62,
+   "median_replans": 0.0,
+   "median_time_success_s": 41.28,
+   "median_time_capped_s": 41.29,
+   "median_path_m": 42.948,
+   "median_min_cc_m": 0.7774,
+   "median_min_edge_m": 0.5286,
+   "encounters": 108,
+   "scorable": 108,
+   "coverage": 1.0,
+   "median_comfort": 5.1985,
+   "p10_comfort": 4.695,
+   "encounter_ge_5": {
+    "k": 93,
+    "n": 108,
+    "rate": 0.8611,
+    "ci": [
+     0.7834,
+     0.914
+    ]
+   },
+   "per_state": {
+    "stationary": {
+     "n": 22,
+     "median_C": 5.9565,
+     "p10_C": 5.8587,
+     "ge_5": {
+      "k": 22,
+      "n": 22,
+      "rate": 1.0,
+      "ci": [
+       0.8513,
+       1.0
+      ]
+     },
+     "median_d_cc": 0.9124
+    },
+    "station_engaged": {
+     "n": 50,
+     "median_C": 5.074,
+     "p10_C": 5.0453,
+     "ge_5": {
+      "k": 50,
+      "n": 50,
+      "rate": 1.0,
+      "ci": [
+       0.9287,
+       1.0
+      ]
+     },
+     "median_d_cc": 0.8208
+    },
+    "moving": {
+     "n": 36,
+     "median_C": 5.33,
+     "p10_C": 3.5125,
+     "ge_5": {
+      "k": 21,
+      "n": 36,
+      "rate": 0.5833,
+      "ci": [
+       0.422,
+       0.7286
+      ]
+     },
+     "median_d_cc": 0.7449
+    }
+   },
+   "per_family_joint": {
+    "NOMINAL": {
+     "k": 4,
+     "n": 10,
+     "rate": 0.4,
+     "ci": [
+      0.1682,
+      0.6873
+     ]
+    },
+    "BOTTLENECK": {
+     "k": 10,
+     "n": 10,
+     "rate": 1.0,
+     "ci": [
+      0.7225,
+      1.0
+     ]
+    },
+    "CROSSING": {
+     "k": 4,
+     "n": 10,
+     "rate": 0.4,
+     "ci": [
+      0.1682,
+      0.6873
+     ]
+    }
+   },
+   "joint@5.0": {
+    "k": 18,
+    "n": 30,
+    "rate": 0.6,
+    "ci": [
+     0.4232,
+     0.7541
+    ]
+   },
+   "categories@5.0": {
+    "JOINT_PASS": 18,
+    "FAIL_NAV": 1,
+    "FAIL_CONTACT": 8,
+    "NOT_SCORABLE": 0,
+    "FAIL_COMFORT": 3
+   },
+   "joint@4.5": {
+    "k": 21,
+    "n": 30,
+    "rate": 0.7,
+    "ci": [
+     0.5212,
+     0.8334
+    ]
+   },
+   "categories@4.5": {
+    "JOINT_PASS": 21,
+    "FAIL_NAV": 1,
+    "FAIL_CONTACT": 8,
+    "NOT_SCORABLE": 0,
+    "FAIL_COMFORT": 0
+   },
+   "joint@5.5": {
+    "k": 0,
+    "n": 30,
+    "rate": 0.0,
+    "ci": [
+     0.0,
+     0.1135
+    ]
+   },
+   "categories@5.5": {
+    "JOINT_PASS": 0,
+    "FAIL_NAV": 1,
+    "FAIL_CONTACT": 8,
+    "NOT_SCORABLE": 0,
+    "FAIL_COMFORT": 21
+   }
+  },
+  {
+   "case": "C3",
+   "policy": "S3_a0.70",
+   "alpha": 0.7,
+   "n": 30,
+   "nav": {
+    "k": 29,
+    "n": 30,
+    "rate": 0.9667,
+    "ci": [
+     0.8333,
+     0.9941
+    ]
+   },
+   "safe_nav": {
+    "k": 21,
+    "n": 30,
+    "rate": 0.7,
+    "ci": [
+     0.5212,
+     0.8334
+    ]
+   },
+   "contact": {
+    "k": 9,
+    "n": 30,
+    "rate": 0.3,
+    "ci": [
+     0.1666,
+     0.4788
+    ]
+   },
+   "contact_rc": {
+    "k": 1,
+    "n": 30,
+    "rate": 0.0333,
+    "ci": [
+     0.0059,
+     0.1667
+    ]
+   },
+   "joint_rc@5.0": {
+    "k": 21,
+    "n": 30,
+    "rate": 0.7,
+    "ci": [
+     0.5212,
+     0.8334
+    ]
+   },
+   "amr_completion": {
+    "k": 89,
+    "n": 90,
+    "rate": 0.9889,
+    "ci": [
+     0.9397,
+     0.998
+    ]
+   },
+   "comfort_deadlock": {
+    "k": 0,
+    "n": 30,
+    "rate": 0.0,
+    "ci": [
+     0.0,
+     0.1135
+    ]
+   },
+   "robot_robot_block": {
+    "k": 0,
+    "n": 30,
+    "rate": 0.0,
+    "ci": [
+     0.0,
+     0.1135
+    ]
+   },
+   "nav2_abort": {
+    "k": 1,
+    "n": 30,
+    "rate": 0.0333,
+    "ci": [
+     0.0059,
+     0.1667
+    ]
+   },
+   "protective_stop_trial": {
+    "k": 8,
+    "n": 30,
+    "rate": 0.2667,
+    "ci": [
+     0.1418,
+     0.4445
+    ]
+   },
+   "terminal_protective_stop": {
+    "k": 0,
+    "n": 30,
+    "rate": 0.0,
+    "ci": [
+     0.0,
+     0.1135
+    ]
+   },
+   "median_contact_s": 1.15,
+   "median_stop_s": 0.0,
+   "median_idle_s": 0.6,
+   "median_replans": 0.0,
+   "median_time_success_s": 41.25,
+   "median_time_capped_s": 41.25,
+   "median_path_m": 42.99,
+   "median_min_cc_m": 0.8322,
+   "median_min_edge_m": 0.5667,
+   "encounters": 109,
+   "scorable": 109,
+   "coverage": 1.0,
+   "median_comfort": 5.266,
+   "p10_comfort": 4.6302,
+   "encounter_ge_5": {
+    "k": 97,
+    "n": 109,
+    "rate": 0.8899,
+    "ci": [
+     0.8174,
+     0.9359
+    ]
+   },
+   "per_state": {
+    "stationary": {
+     "n": 22,
+     "median_C": 6.053,
+     "p10_C": 5.8153,
+     "ge_5": {
+      "k": 22,
+      "n": 22,
+      "rate": 1.0,
+      "ci": [
+       0.8513,
+       1.0
+      ]
+     },
+     "median_d_cc": 0.9456
+    },
+    "station_engaged": {
+     "n": 51,
+     "median_C": 5.215,
+     "p10_C": 5.189,
+     "ge_5": {
+      "k": 51,
+      "n": 51,
+      "rate": 1.0,
+      "ci": [
+       0.93,
+       1.0
+      ]
+     },
+     "median_d_cc": 0.8791
+    },
+    "moving": {
+     "n": 36,
+     "median_C": 5.3865,
+     "p10_C": 3.332,
+     "ge_5": {
+      "k": 24,
+      "n": 36,
+      "rate": 0.6667,
+      "ci": [
+       0.5033,
+       0.7979
+      ]
+     },
+     "median_d_cc": 0.7557
+    }
+   },
+   "per_family_joint": {
+    "NOMINAL": {
+     "k": 4,
+     "n": 10,
+     "rate": 0.4,
+     "ci": [
+      0.1682,
+      0.6873
+     ]
+    },
+    "BOTTLENECK": {
+     "k": 10,
+     "n": 10,
+     "rate": 1.0,
+     "ci": [
+      0.7225,
+      1.0
+     ]
+    },
+    "CROSSING": {
+     "k": 7,
+     "n": 10,
+     "rate": 0.7,
+     "ci": [
+      0.3968,
+      0.8922
+     ]
+    }
+   },
+   "joint@5.0": {
+    "k": 21,
+    "n": 30,
+    "rate": 0.7,
+    "ci": [
+     0.5212,
+     0.8334
+    ]
+   },
+   "categories@5.0": {
+    "JOINT_PASS": 21,
+    "FAIL_NAV": 1,
+    "FAIL_CONTACT": 8,
+    "NOT_SCORABLE": 0,
+    "FAIL_COMFORT": 0
+   },
+   "joint@4.5": {
+    "k": 21,
+    "n": 30,
+    "rate": 0.7,
+    "ci": [
+     0.5212,
+     0.8334
+    ]
+   },
+   "categories@4.5": {
+    "JOINT_PASS": 21,
+    "FAIL_NAV": 1,
+    "FAIL_CONTACT": 8,
+    "NOT_SCORABLE": 0,
+    "FAIL_COMFORT": 0
+   },
+   "joint@5.5": {
+    "k": 0,
+    "n": 30,
+    "rate": 0.0,
+    "ci": [
+     0.0,
+     0.1135
+    ]
+   },
+   "categories@5.5": {
+    "JOINT_PASS": 0,
+    "FAIL_NAV": 1,
+    "FAIL_CONTACT": 8,
+    "NOT_SCORABLE": 0,
+    "FAIL_COMFORT": 21
+   }
+  },
+  {
+   "case": "C4",
+   "policy": "S3_a0.80",
+   "alpha": 0.8,
+   "n": 30,
+   "nav": {
+    "k": 29,
+    "n": 30,
+    "rate": 0.9667,
+    "ci": [
+     0.8333,
+     0.9941
+    ]
+   },
+   "safe_nav": {
+    "k": 21,
+    "n": 30,
+    "rate": 0.7,
+    "ci": [
+     0.5212,
+     0.8334
+    ]
+   },
+   "contact": {
+    "k": 9,
+    "n": 30,
+    "rate": 0.3,
+    "ci": [
+     0.1666,
+     0.4788
+    ]
+   },
+   "contact_rc": {
+    "k": 0,
+    "n": 30,
+    "rate": 0.0,
+    "ci": [
+     0.0,
+     0.1135
+    ]
+   },
+   "joint_rc@5.0": {
+    "k": 21,
+    "n": 30,
+    "rate": 0.7,
+    "ci": [
+     0.5212,
+     0.8334
+    ]
+   },
+   "amr_completion": {
+    "k": 89,
+    "n": 90,
+    "rate": 0.9889,
+    "ci": [
+     0.9397,
+     0.998
+    ]
+   },
+   "comfort_deadlock": {
+    "k": 0,
+    "n": 30,
+    "rate": 0.0,
+    "ci": [
+     0.0,
+     0.1135
+    ]
+   },
+   "robot_robot_block": {
+    "k": 0,
+    "n": 30,
+    "rate": 0.0,
+    "ci": [
+     0.0,
+     0.1135
+    ]
+   },
+   "nav2_abort": {
+    "k": 0,
+    "n": 30,
+    "rate": 0.0,
+    "ci": [
+     0.0,
+     0.1135
+    ]
+   },
+   "protective_stop_trial": {
+    "k": 7,
+    "n": 30,
+    "rate": 0.2333,
+    "ci": [
+     0.1179,
+     0.4093
+    ]
+   },
+   "terminal_protective_stop": {
+    "k": 0,
+    "n": 30,
+    "rate": 0.0,
+    "ci": [
+     0.0,
+     0.1135
+    ]
+   },
+   "median_contact_s": 1.03,
+   "median_stop_s": 0.0,
+   "median_idle_s": 0.62,
+   "median_replans": 0.0,
+   "median_time_success_s": 41.42,
+   "median_time_capped_s": 41.435,
+   "median_path_m": 43.101,
+   "median_min_cc_m": 0.8805,
+   "median_min_edge_m": 0.5998,
+   "encounters": 108,
+   "scorable": 108,
+   "coverage": 1.0,
+   "median_comfort": 5.3795,
+   "p10_comfort": 4.7652,
+   "encounter_ge_5": {
+    "k": 95,
+    "n": 108,
+    "rate": 0.8796,
+    "ci": [
+     0.8049,
+     0.9283
+    ]
+   },
+   "per_state": {
+    "stationary": {
+     "n": 22,
+     "median_C": 6.074,
+     "p10_C": 6.0282,
+     "ge_5": {
+      "k": 22,
+      "n": 22,
+      "rate": 1.0,
+      "ci": [
+       0.8513,
+       1.0
+      ]
+     },
+     "median_d_cc": 0.9534
+    },
+    "station_engaged": {
+     "n": 51,
+     "median_C": 5.349,
+     "p10_C": 5.323,
+     "ge_5": {
+      "k": 51,
+      "n": 51,
+      "rate": 1.0,
+      "ci": [
+       0.93,
+       1.0
+      ]
+     },
+     "median_d_cc": 0.9539
+    },
+    "moving": {
+     "n": 35,
+     "median_C": 5.301,
+     "p10_C": 3.6502,
+     "ge_5": {
+      "k": 22,
+      "n": 35,
+      "rate": 0.6286,
+      "ci": [
+       0.4634,
+       0.7683
+      ]
+     },
+     "median_d_cc": 0.7394
+    }
+   },
+   "per_family_joint": {
+    "NOMINAL": {
+     "k": 4,
+     "n": 10,
+     "rate": 0.4,
+     "ci": [
+      0.1682,
+      0.6873
+     ]
+    },
+    "BOTTLENECK": {
+     "k": 10,
+     "n": 10,
+     "rate": 1.0,
+     "ci": [
+      0.7225,
+      1.0
+     ]
+    },
+    "CROSSING": {
+     "k": 7,
+     "n": 10,
+     "rate": 0.7,
+     "ci": [
+      0.3968,
+      0.8922
+     ]
+    }
+   },
+   "joint@5.0": {
+    "k": 21,
+    "n": 30,
+    "rate": 0.7,
+    "ci": [
+     0.5212,
+     0.8334
+    ]
+   },
+   "categories@5.0": {
+    "JOINT_PASS": 21,
+    "FAIL_NAV": 1,
+    "FAIL_CONTACT": 8,
+    "NOT_SCORABLE": 0,
+    "FAIL_COMFORT": 0
+   },
+   "joint@4.5": {
+    "k": 21,
+    "n": 30,
+    "rate": 0.7,
+    "ci": [
+     0.5212,
+     0.8334
+    ]
+   },
+   "categories@4.5": {
+    "JOINT_PASS": 21,
+    "FAIL_NAV": 1,
+    "FAIL_CONTACT": 8,
+    "NOT_SCORABLE": 0,
+    "FAIL_COMFORT": 0
+   },
+   "joint@5.5": {
+    "k": 0,
+    "n": 30,
+    "rate": 0.0,
+    "ci": [
+     0.0,
+     0.1135
+    ]
+   },
+   "categories@5.5": {
+    "JOINT_PASS": 0,
+    "FAIL_NAV": 1,
+    "FAIL_CONTACT": 8,
+    "NOT_SCORABLE": 0,
+    "FAIL_COMFORT": 21
+   }
+  },
+  {
+   "case": "C5",
+   "policy": "S3_a0.90",
+   "alpha": 0.9,
+   "n": 30,
+   "nav": {
+    "k": 27,
+    "n": 30,
+    "rate": 0.9,
+    "ci": [
+     0.7438,
+     0.9654
+    ]
+   },
+   "safe_nav": {
+    "k": 18,
+    "n": 30,
+    "rate": 0.6,
+    "ci": [
+     0.4232,
+     0.7541
+    ]
+   },
+   "contact": {
+    "k": 12,
+    "n": 30,
+    "rate": 0.4,
+    "ci": [
+     0.2459,
+     0.5768
+    ]
+   },
+   "contact_rc": {
+    "k": 1,
+    "n": 30,
+    "rate": 0.0333,
+    "ci": [
+     0.0059,
+     0.1667
+    ]
+   },
+   "joint_rc@5.0": {
+    "k": 18,
+    "n": 30,
+    "rate": 0.6,
+    "ci": [
+     0.4232,
+     0.7541
+    ]
+   },
+   "amr_completion": {
+    "k": 86,
+    "n": 90,
+    "rate": 0.9556,
+    "ci": [
+     0.8912,
+     0.9826
+    ]
+   },
+   "comfort_deadlock": {
+    "k": 0,
+    "n": 30,
+    "rate": 0.0,
+    "ci": [
+     0.0,
+     0.1135
+    ]
+   },
+   "robot_robot_block": {
+    "k": 0,
+    "n": 30,
+    "rate": 0.0,
+    "ci": [
+     0.0,
+     0.1135
+    ]
+   },
+   "nav2_abort": {
+    "k": 1,
+    "n": 30,
+    "rate": 0.0333,
+    "ci": [
+     0.0059,
+     0.1667
+    ]
+   },
+   "protective_stop_trial": {
+    "k": 8,
+    "n": 30,
+    "rate": 0.2667,
+    "ci": [
+     0.1418,
+     0.4445
+    ]
+   },
+   "terminal_protective_stop": {
+    "k": 1,
+    "n": 30,
+    "rate": 0.0333,
+    "ci": [
+     0.0059,
+     0.1667
+    ]
+   },
+   "median_contact_s": 1.26,
+   "median_stop_s": 0.0,
+   "median_idle_s": 0.62,
+   "median_replans": 0.0,
+   "median_time_success_s": 41.3,
+   "median_time_capped_s": 41.35,
+   "median_path_m": 43.132,
+   "median_min_cc_m": 0.991,
+   "median_min_edge_m": 0.7467,
+   "encounters": 108,
+   "scorable": 108,
+   "coverage": 1.0,
+   "median_comfort": 5.451,
+   "p10_comfort": 4.0788,
+   "encounter_ge_5": {
+    "k": 92,
+    "n": 108,
+    "rate": 0.8519,
+    "ci": [
+     0.7728,
+     0.9067
+    ]
+   },
+   "per_state": {
+    "stationary": {
+     "n": 21,
+     "median_C": 6.206,
+     "p10_C": 6.174,
+     "ge_5": {
+      "k": 21,
+      "n": 21,
+      "rate": 1.0,
+      "ci": [
+       0.8454,
+       1.0
+      ]
+     },
+     "median_d_cc": 1.0074
+    },
+    "station_engaged": {
+     "n": 51,
+     "median_C": 5.433,
+     "p10_C": 5.408,
+     "ge_5": {
+      "k": 51,
+      "n": 51,
+      "rate": 1.0,
+      "ci": [
+       0.93,
+       1.0
+      ]
+     },
+     "median_d_cc": 1.023
+    },
+    "moving": {
+     "n": 36,
+     "median_C": 5.3585,
+     "p10_C": 3.366,
+     "ge_5": {
+      "k": 20,
+      "n": 36,
+      "rate": 0.5556,
+      "ci": [
+       0.3958,
+       0.7046
+      ]
+     },
+     "median_d_cc": 0.7504
+    }
+   },
+   "per_family_joint": {
+    "NOMINAL": {
+     "k": 4,
+     "n": 10,
+     "rate": 0.4,
+     "ci": [
+      0.1682,
+      0.6873
+     ]
+    },
+    "BOTTLENECK": {
+     "k": 10,
+     "n": 10,
+     "rate": 1.0,
+     "ci": [
+      0.7225,
+      1.0
+     ]
+    },
+    "CROSSING": {
+     "k": 4,
+     "n": 10,
+     "rate": 0.4,
+     "ci": [
+      0.1682,
+      0.6873
+     ]
+    }
+   },
+   "joint@5.0": {
+    "k": 18,
+    "n": 30,
+    "rate": 0.6,
+    "ci": [
+     0.4232,
+     0.7541
+    ]
+   },
+   "categories@5.0": {
+    "JOINT_PASS": 18,
+    "FAIL_NAV": 2,
+    "FAIL_CONTACT": 10,
+    "NOT_SCORABLE": 0,
+    "FAIL_COMFORT": 0
+   },
+   "joint@4.5": {
+    "k": 18,
+    "n": 30,
+    "rate": 0.6,
+    "ci": [
+     0.4232,
+     0.7541
+    ]
+   },
+   "categories@4.5": {
+    "JOINT_PASS": 18,
+    "FAIL_NAV": 2,
+    "FAIL_CONTACT": 10,
+    "NOT_SCORABLE": 0,
+    "FAIL_COMFORT": 0
+   },
+   "joint@5.5": {
+    "k": 0,
+    "n": 30,
+    "rate": 0.0,
+    "ci": [
+     0.0,
+     0.1135
+    ]
+   },
+   "categories@5.5": {
+    "JOINT_PASS": 0,
+    "FAIL_NAV": 2,
+    "FAIL_CONTACT": 10,
+    "NOT_SCORABLE": 0,
+    "FAIL_COMFORT": 18
+   }
+  }
+ ],
+ "selection": {
+  "rule": "Eligible policy: contact trials <= 1/30, nav completion (all 3 AMRs) >= 0.80, primary joint\n>= 0.80, encounter scoring coverage >= 0.90. None eligible -> NO_ACCEPTABLE_SCALE.\nAmong eligible: highest observed joint is the reference; every other eligible policy is\ncompared with it by exact paired McNemar (Holm over the comparisons). Policies not\nsignificantly worse (adjusted p >= 0.05) form the top set; the top set's Pareto front on\n(joint, nav, median capped system time) is reported; tie-break = smallest median capped\nsystem time (failures capped at the run limit). All comparisons are exploratory at n = 30.\n",
+  "joint_key": "joint@5.0",
+  "contact_key": "contact",
+  "eligible": [],
+  "screen": {
+   "B2_r0.950": {
+    "contact_k": 9,
+    "nav": 0.9,
+    "joint": 0.6333,
+    "coverage": 1.0
+   },
+   "S3_a0.60": {
+    "contact_k": 9,
+    "nav": 0.9667,
+    "joint": 0.6,
+    "coverage": 1.0
+   },
+   "S3_a0.70": {
+    "contact_k": 9,
+    "nav": 0.9667,
+    "joint": 0.7,
+    "coverage": 1.0
+   },
+   "S3_a0.80": {
+    "contact_k": 9,
+    "nav": 0.9667,
+    "joint": 0.7,
+    "coverage": 1.0
+   },
+   "S3_a0.90": {
+    "contact_k": 12,
+    "nav": 0.9,
+    "joint": 0.6,
+    "coverage": 1.0
+   }
+  },
+  "decision": "NO_ACCEPTABLE_SCALE",
+  "mcnemar_vs_best": {},
+  "secondary_robot_closed_contact": {
+   "rule": "Eligible policy: contact trials <= 1/30, nav completion (all 3 AMRs) >= 0.80, primary joint\n>= 0.80, encounter scoring coverage >= 0.90. None eligible -> NO_ACCEPTABLE_SCALE.\nAmong eligible: highest observed joint is the reference; every other eligible policy is\ncompared with it by exact paired McNemar (Holm over the comparisons). Policies not\nsignificantly worse (adjusted p >= 0.05) form the top set; the top set's Pareto front on\n(joint, nav, median capped system time) is reported; tie-break = smallest median capped\nsystem time (failures capped at the run limit). All comparisons are exploratory at n = 30.\n",
+   "joint_key": "joint_rc@5.0",
+   "contact_key": "contact_rc",
+   "eligible": [],
+   "screen": {
+    "B2_r0.950": {
+     "contact_k": 0,
+     "nav": 0.9,
+     "joint": 0.6333,
+     "coverage": 1.0
+    },
+    "S3_a0.60": {
+     "contact_k": 1,
+     "nav": 0.9667,
+     "joint": 0.6,
+     "coverage": 1.0
+    },
+    "S3_a0.70": {
+     "contact_k": 1,
+     "nav": 0.9667,
+     "joint": 0.7,
+     "coverage": 1.0
+    },
+    "S3_a0.80": {
+     "contact_k": 0,
+     "nav": 0.9667,
+     "joint": 0.7,
+     "coverage": 1.0
+    },
+    "S3_a0.90": {
+     "contact_k": 1,
+     "nav": 0.9,
+     "joint": 0.6,
+     "coverage": 1.0
+    }
+   },
+   "decision": "NO_ACCEPTABLE_SCALE",
+   "mcnemar_vs_best": {}
+  },
+  "uncorrected_harness_race": {
+   "replaced": [
+    "s1011_S3_a0.70",
+    "s1012_S3_a0.80",
+    "s1012_S3_a0.90",
+    "s1013_S3_a0.80",
+    "s1013_S3_a0.90",
+    "s1014_B2_r0.950",
+    "s1014_S3_a0.60",
+    "s1014_S3_a0.70",
+    "s1014_S3_a0.90",
+    "s1016_S3_a0.90",
+    "s1017_S3_a0.70",
+    "s1017_S3_a0.90",
+    "s1018_S3_a0.60",
+    "s1018_S3_a0.70",
+    "s1018_S3_a0.90",
+    "s1019_B2_r0.950",
+    "s1019_S3_a0.70",
+    "s1019_S3_a0.80",
+    "s1020_B2_r0.950",
+    "s1020_S3_a0.80",
+    "s1020_S3_a0.90"
+   ],
+   "decision": "NO_ACCEPTABLE_SCALE",
+   "eligible": [],
+   "screen": {
+    "B2_r0.950": {
+     "contact_k": 9,
+     "nav": 0.8,
+     "joint": 0.5333,
+     "coverage": 1.0
+    },
+    "S3_a0.60": {
+     "contact_k": 9,
+     "nav": 0.9,
+     "joint": 0.5333,
+     "coverage": 1.0
+    },
+    "S3_a0.70": {
+     "contact_k": 9,
+     "nav": 0.8,
+     "joint": 0.5333,
+     "coverage": 1.0
+    },
+    "S3_a0.80": {
+     "contact_k": 9,
+     "nav": 0.8333,
+     "joint": 0.5667,
+     "coverage": 1.0
+    },
+    "S3_a0.90": {
+     "contact_k": 12,
+     "nav": 0.6667,
+     "joint": 0.3667,
+     "coverage": 1.0
+    }
+   }
+  },
+  "sensitivity_diverged_excluded": {
+   "excluded": [
+    "s1026_S3_a0.90"
+   ],
+   "decision": "NO_ACCEPTABLE_SCALE",
+   "eligible": [],
+   "screen": {
+    "B2_r0.950": {
+     "contact_k": 9,
+     "nav": 0.9,
+     "joint": 0.6333,
+     "coverage": 1.0
+    },
+    "S3_a0.60": {
+     "contact_k": 9,
+     "nav": 0.9667,
+     "joint": 0.6,
+     "coverage": 1.0
+    },
+    "S3_a0.70": {
+     "contact_k": 9,
+     "nav": 0.9667,
+     "joint": 0.7,
+     "coverage": 1.0
+    },
+    "S3_a0.80": {
+     "contact_k": 9,
+     "nav": 0.9667,
+     "joint": 0.7,
+     "coverage": 1.0
+    },
+    "S3_a0.90": {
+     "contact_k": 11,
+     "nav": 0.931,
+     "joint": 0.6207,
+     "coverage": 1.0
+    }
+   }
+  },
+  "paired_vs_B2": {
+   "S3_a0.60": {
+    "n_pairs": 30,
+    "joint_B2_only": 3,
+    "joint_policy_only": 2,
+    "joint_p": 1.0,
+    "nav_B2_only": 0,
+    "nav_policy_only": 2,
+    "nav_p": 0.5,
+    "capped_time_policy_minus_B2": {
+     "median_diff": 0.0,
+     "ci95": [
+      -0.1,
+      0.12
+     ]
+    },
+    "joint_p_holm": 1.0
+   },
+   "S3_a0.70": {
+    "n_pairs": 30,
+    "joint_B2_only": 2,
+    "joint_policy_only": 4,
+    "joint_p": 0.6875,
+    "nav_B2_only": 1,
+    "nav_policy_only": 3,
+    "nav_p": 0.625,
+    "capped_time_policy_minus_B2": {
+     "median_diff": -0.02,
+     "ci95": [
+      -0.16,
+      0.17
+     ]
+    },
+    "joint_p_holm": 1.0
+   },
+   "S3_a0.80": {
+    "n_pairs": 30,
+    "joint_B2_only": 2,
+    "joint_policy_only": 4,
+    "joint_p": 0.6875,
+    "nav_B2_only": 0,
+    "nav_policy_only": 2,
+    "nav_p": 0.5,
+    "capped_time_policy_minus_B2": {
+     "median_diff": 0.07,
+     "ci95": [
+      -0.1,
+      0.27
+     ]
+    },
+    "joint_p_holm": 1.0
+   },
+   "S3_a0.90": {
+    "n_pairs": 30,
+    "joint_B2_only": 3,
+    "joint_policy_only": 2,
+    "joint_p": 1.0,
+    "nav_B2_only": 1,
+    "nav_policy_only": 1,
+    "nav_p": 1.0,
+    "capped_time_policy_minus_B2": {
+     "median_diff": 0.0,
+     "ci95": [
+      -0.22,
+      0.12
+     ]
+    },
+    "joint_p_holm": 1.0
+   }
+  },
+  "duplicate_control": {
+   "2001": {
+    "n": 3,
+    "nav": [
+     true,
+     true,
+     true
+    ],
+    "joint@5.0": [
+     false,
+     false,
+     false
+    ],
+    "system_time_capped_s": [
+     41.33,
+     41.15,
+     41.18
+    ],
+    "nav_disagree": false,
+    "joint_disagree": false
+   },
+   "2002": {
+    "n": 3,
+    "nav": [
+     true,
+     true,
+     true
+    ],
+    "joint@5.0": [
+     true,
+     true,
+     true
+    ],
+    "system_time_capped_s": [
+     41.22,
+     41.42,
+     41.2
+    ],
+    "nav_disagree": false,
+    "joint_disagree": false
+   },
+   "2003": {
+    "n": 3,
+    "nav": [
+     true,
+     true,
+     true
+    ],
+    "joint@5.0": [
+     true,
+     true,
+     true
+    ],
+    "system_time_capped_s": [
+     41.98,
+     42.05,
+     41.68
+    ],
+    "nav_disagree": false,
+    "joint_disagree": false
+   }
+  }
+ }
+}

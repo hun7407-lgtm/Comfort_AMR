@@ -1,0 +1,22 @@
+{
+ "trial_id": "s1025_S3_a0.90",
+ "seed": 1025,
+ "condition": "configs/final_nav2only_stage23_900/generated/conditions/S3_a0.90.yaml",
+ "config": "configs/final_nav2only_stage23_900/generated/stage3/seeds/s1025.yaml",
+ "commit": "b0d44f1",
+ "result": "DEADLOCK",
+ "infra_failure": null,
+ "fleet": {
+  "a1": "SUCCESS",
+  "a2": "SUCCESS"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "wall_s": 232,
+   "infra_failure": null
+  }
+ ],
+ "wall_s": 232,
+ "finished": "2026-11-29T00:42:45"
+}
