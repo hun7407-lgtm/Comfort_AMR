@@ -79,6 +79,12 @@ B2 vs B3-O MID McNemar 4 vs 5, p = 1.0 → **차이 없음**.
   stationary **UNIDENTIFIABLE** (ST-F 환경 고정 실패, 옆·뒤는 α 0.45까지 통과 = 하한 아님); moving **UNIDENTIFIABLE** (거리 반응 0.074 m). Stage 3 미실행.
 - B2·S3 318 launch 접촉 0, 접촉은 B1에서만. 2.2 m에서 B2 0.95는 confirm 10/10 교착.
 
+**최종 Stage23-900 (Nav2-only, 2026-11-27 → 11-29 완료):** 최종 보고서 `docs/STAGE23_900_FINAL_REPORT.md` (논문용 국문 서술 포함), 기록 `docs/STAGE23_900_RUN_LOG.md`.
+- Stage 2 750회 (α 0.50–0.90 × ST-F/ST-S/ST-R/EN-R/MV-P × 30): EN-R **α\* = 0.60 식별**; ST-F/S/R은 α 0.50에서도 통과 (FLOOR_LIMITED, 하한 미관찰); MV-P UNIDENTIFIABLE_GEOMETRY (접촉 23–28/30, 전부 보행자가 닫음).
+- Stage 3 150회 (B2 0.95 + α 0.60–0.90, seed 1001–1030): nav 27/29/29/29/27, joint@5.0 19/18/21/21/18, 접촉 9/9/9/9/12 → **NO_ACCEPTABLE_SCALE** (모든 민감도 분석 동일). B2 대비 Holm p = 1.0. "0.70/0.80이 가장 균형적" 가설은 지지되지 않음.
+- `scripts/nav2_goal.py` 진행 판정 race 수정 (1da91db): BOTTLENECK 21 + dup 1 launch를 `_rerun` 배치로 재실행, 원본 보존.
+- 보행자는 AMR을 회피하지 않음 (`avoid_robot: false`) → 접촉 대부분이 person-closed. 전역 α 하나만 시험했으므로 상태별 최적 α는 미검증.
+
 ## 3. 읽는 순서
 
 1. 이 파일
