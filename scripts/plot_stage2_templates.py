@@ -69,6 +69,9 @@ def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--rref", type=float, default=1.4)
     ap.add_argument("--out", default=None)
+    ap.add_argument("--coef-legend", action="store_true",
+                    help="label the scales as integer coefficients 10 / 7 / 4 (= alpha 1.0 / 0.7 / 0.4) "
+                         "and call the dotted line the predicted Comfort score boundary (thesis figure)")
     a = ap.parse_args()
     out = PROJECT_ROOT / (a.out or f"docs/figures/stage2_templates_R{a.rref:.2f}.png")
     out.parent.mkdir(parents=True, exist_ok=True)
@@ -78,12 +81,15 @@ def main() -> int:
         F, S, R = (v * a.rref / max(RAW[st]) for v in RAW[st])
         x, y = outline(F, S, R)
         ax.fill(x, y, color=FILL, zorder=1)
-        ax.plot(x, y, color=EDGE, lw=2, zorder=2, label="α = 1.0 (기준 1.4 m)")
+        lab1 = "계수 10 (기준 1.4 m)" if a.coef_legend else "α = 1.0 (기준 1.4 m)"
+        ax.plot(x, y, color=EDGE, lw=2, zorder=2, label=lab1)
         for al, ls in ((0.7, (0, (6, 3))), (0.4, (0, (2, 2)))):
             x2, y2 = outline(al * F, al * S, al * R)
-            ax.plot(x2, y2, color=EDGE, lw=1.2, ls=ls, zorder=2, label=f"α = {al}")
+            ax.plot(x2, y2, color=EDGE, lw=1.2, ls=ls, zorder=2,
+                    label=(f"계수 {round(al * 10)}" if a.coef_legend else f"α = {al}"))
         cx, cy = comfort5(st)
-        ax.plot(cx, cy, color=INK, lw=1.4, ls=":", zorder=3, label="쾌적 점수 5.0 경계 (Neggers)")
+        ax.plot(cx, cy, color=INK, lw=1.4, ls=":", zorder=3,
+                label=("예측 Comfort 점수 5.0 경계 (Neggers)" if a.coef_legend else "쾌적 점수 5.0 경계 (Neggers)"))
         # person + heading
         ax.add_patch(plt.Circle((0, 0), 0.25, color="#9aa3ad", zorder=4))
         ax.add_patch(FancyArrowPatch((0, 0.05), (0, 0.42), arrowstyle="-|>", mutation_scale=14,
@@ -116,7 +122,9 @@ def main() -> int:
         ax.tick_params(colors=MUTED, labelsize=8)
     h, l = axs[0].get_legend_handles_labels()
     fig.legend(h, l, loc="lower center", ncol=4, frameon=False, fontsize=10)
-    fig.text(0.5, 0.075, "좌표: m, 사람 중심 기준, 위쪽 = 사람이 향한(걷는) 방향. 점선 경계 = AMR 옆면이 이 선에 닿으면 Neggers 2022 예측 쾌적 점수 5.0",
+    fig.text(0.5, 0.075, ("좌표: m, 사람 중심 기준, 위쪽 = 사람이 향한(걷는) 방향. 점선 경계 = AMR 옆면이 이 선에 닿으면 "
+                          + ("예측 Comfort 점수 5.0 (Neggers 2022). 계수 10 = 템플릿 최대 방향 1.4 m" if a.coef_legend
+                             else "Neggers 2022 예측 쾌적 점수 5.0")),
              ha="center", fontsize=9, color=MUTED)
     fig.suptitle("Stage 2 상태별 Comfort Space 템플릿 (상태별 정규화, 최대 방향 = 1.4 m) — 공학적 가정, 검증된 쾌적 거리 아님",
                  fontsize=12, color=INK)
