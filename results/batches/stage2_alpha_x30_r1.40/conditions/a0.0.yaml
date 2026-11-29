@@ -1,0 +1,6 @@
+# alpha 0: no Comfort Space
+scenario:
+  name: stage2_x30_a0.0
+  label: 'alpha 0: no Comfort Space'
+comfort_space:
+  policy: none

@@ -1,0 +1,4 @@
+# EN-R seed 5: stage23_900 env unchanged, start at 25 s sim (approved fast start)
+base: configs/final_nav2only_stage23_900/generated/stage2/envs/EN-R_w2.60_s005.yaml
+navigation:
+  trial_start_sim_time: 25.0

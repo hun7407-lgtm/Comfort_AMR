@@ -1,0 +1,40 @@
+# min_radius 0.05 (Comfort Space floor only, not the safety layer) so small alpha is not clipped.
+scenario:
+  name: stage2_x30_a0.7
+  label: alpha 0.7 of R_ref 1.40 (coefficient 7)
+comfort_space:
+  policy: state_directional
+  directional:
+    station_engaged:
+      front_m: 0.98
+      side_m: 0.8575
+      rear_m: 0.735
+      heading_source: body
+    stationary:
+      front_m: 0.746667
+      side_m: 0.84
+      rear_m: 0.98
+      heading_source: body
+    moving:
+      heading_source: velocity
+      heading_min_speed_mps: 0.1
+      speed_mapping:
+        front:
+          intercept_m: 0.98
+          gain_s: 0.0
+          min_m: 0.98
+          max_m: 0.98
+        side:
+          intercept_m: 0.735
+          gain_s: 0.0
+          min_m: 0.735
+          max_m: 0.735
+        rear:
+          intercept_m: 0.735
+          gain_s: 0.0
+          min_m: 0.735
+          max_m: 0.735
+  min_radius: 0.05
+  aisle_scaling:
+    enabled: false
+    scale: 1.0
