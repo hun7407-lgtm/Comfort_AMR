@@ -19,7 +19,7 @@
 
 기존 Isaac Sim 녹화와 Nav2 Costmap 기록에서 추출한 프레임이다(생성 이미지 없음). 프레임 번호, 원본 영상, 시드와 조건은 `thesis_figures/chapter3/FIGURES.json`에 있다.
 - 추출: `scripts/extract_thesis_figures_ch3.py`
-- 템플릿 그림: `scripts/plot_stage2_templates.py --coef-legend`
+- 템플릿 그림: `scripts/plot_stage2_templates.py --coef-legend` (설명 포함), `--minimal` (글자 최소화, `stage2_design_templates_R1.40_minimal.png`, commit 598cca82)
 - 두 스크립트는 원본 영상이 있는 `feature/b1-baseline-and-yield` 작업 폴더에서 실행한다(commit a88d8b02).
 - Stage 3 그림은 이전 실행(stage23_900 s3main, seed 1021)에서 뽑은 **설계 예시**이며, Stage 3 β 실험 결과가 아니다.
 

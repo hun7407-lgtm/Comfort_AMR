@@ -72,7 +72,12 @@ def main() -> int:
     ap.add_argument("--coef-legend", action="store_true",
                     help="label the scales as integer coefficients 10 / 7 / 4 (= alpha 1.0 / 0.7 / 0.4) "
                          "and call the dotted line the predicted Comfort score boundary (thesis figure)")
+    ap.add_argument("--minimal", action="store_true",
+                    help="figure only: no suptitle, footnote, context text or extents; state names and a "
+                         "short legend remain (implies --coef-legend)")
     a = ap.parse_args()
+    if a.minimal:
+        a.coef_legend = True
     out = PROJECT_ROOT / (a.out or f"docs/figures/stage2_templates_R{a.rref:.2f}.png")
     out.parent.mkdir(parents=True, exist_ok=True)
     fig, axs = plt.subplots(1, 3, figsize=(15, 6.2))
@@ -81,7 +86,7 @@ def main() -> int:
         F, S, R = (v * a.rref / max(RAW[st]) for v in RAW[st])
         x, y = outline(F, S, R)
         ax.fill(x, y, color=FILL, zorder=1)
-        lab1 = "계수 10 (기준 1.4 m)" if a.coef_legend else "α = 1.0 (기준 1.4 m)"
+        lab1 = ("계수 10" if a.minimal else "계수 10 (기준 1.4 m)") if a.coef_legend else "α = 1.0 (기준 1.4 m)"
         ax.plot(x, y, color=EDGE, lw=2, zorder=2, label=lab1)
         for al, ls in ((0.7, (0, (6, 3))), (0.4, (0, (2, 2)))):
             x2, y2 = outline(al * F, al * S, al * R)
@@ -89,14 +94,15 @@ def main() -> int:
                     label=(f"계수 {round(al * 10)}" if a.coef_legend else f"α = {al}"))
         cx, cy = comfort5(st)
         ax.plot(cx, cy, color=INK, lw=1.4, ls=":", zorder=3,
-                label=("예측 Comfort 점수 5.0 경계 (Neggers)" if a.coef_legend else "쾌적 점수 5.0 경계 (Neggers)"))
+                label=(("예측 Comfort 점수 5.0" if a.minimal else "예측 Comfort 점수 5.0 경계 (Neggers)") if a.coef_legend else "쾌적 점수 5.0 경계 (Neggers)"))
         # person + heading
         ax.add_patch(plt.Circle((0, 0), 0.25, color="#9aa3ad", zorder=4))
         ax.add_patch(FancyArrowPatch((0, 0.05), (0, 0.42), arrowstyle="-|>", mutation_scale=14,
                                      color=INK, lw=1.5, zorder=5))
         if st == "station_engaged":
             ax.add_patch(Rectangle((-1.2, 0.45), 2.4, 0.25, facecolor="#8b929b", edgecolor="none", alpha=0.85, zorder=3))
-            ax.text(0, 0.575, "작업대 (사람이 바라봄)", ha="center", va="center", fontsize=8, color="white", zorder=6)
+            if not a.minimal:
+                ax.text(0, 0.575, "작업대 (사람이 바라봄)", ha="center", va="center", fontsize=8, color="white", zorder=6)
             path_y = -(R + HW + 0.05)
         elif st == "stationary":
             path_y = F + HW + 0.05
@@ -111,8 +117,11 @@ def main() -> int:
             ax.add_patch(Rectangle((path_x - HW, 1.5 - HL), 2 * HW, 2 * HL, color=AMR, zorder=4))
             ax.annotate("", xy=(path_x, 0.75), xytext=(path_x, 1.1),
                         arrowprops=dict(arrowstyle="-|>", color=INK, lw=1.2), zorder=6)
-        ax.set_title(f"{TITLE[st]}\n정면 {F:.2f} / 측면 {S:.2f} / 후면 {R:.2f} m", fontsize=12, color=INK)
-        ax.text(0, -lim + 0.12, TEST[st] + " (주황 = AMR, 점선 = 경로)", ha="center", fontsize=9, color=MUTED)
+        if a.minimal:
+            ax.set_title({"station_engaged": "작업 중", "stationary": "정지", "moving": "이동 중"}[st], fontsize=13, color=INK)
+        else:
+            ax.set_title(f"{TITLE[st]}\n정면 {F:.2f} / 측면 {S:.2f} / 후면 {R:.2f} m", fontsize=12, color=INK)
+            ax.text(0, -lim + 0.12, TEST[st] + " (주황 = AMR, 점선 = 경로)", ha="center", fontsize=9, color=MUTED)
         ax.set_xlim(-lim, lim)
         ax.set_ylim(-lim, lim)
         ax.set_aspect("equal")
@@ -122,6 +131,11 @@ def main() -> int:
         ax.tick_params(colors=MUTED, labelsize=8)
     h, l = axs[0].get_legend_handles_labels()
     fig.legend(h, l, loc="lower center", ncol=4, frameon=False, fontsize=10)
+    if a.minimal:
+        fig.tight_layout(rect=(0, 0.07, 1, 1))
+        fig.savefig(out, dpi=150)
+        print(out)
+        return 0
     fig.text(0.5, 0.075, ("좌표: m, 사람 중심 기준, 위쪽 = 사람이 향한(걷는) 방향. 점선 경계 = AMR 옆면이 이 선에 닿으면 "
                           + ("예측 Comfort 점수 5.0 (Neggers 2022). 계수 10 = 템플릿 최대 방향 1.4 m" if a.coef_legend
                              else "Neggers 2022 예측 쾌적 점수 5.0")),
