@@ -1,0 +1,8 @@
+# stage2_mvs_divider_close_r1.40: walker 0.4 m closer, alpha 0-0.5, one run each
+# trial_id	repeat	condition	config
+MV-S_close_a0.00	1	results/batches/stage2_mvs_divider_close_r1.40/conditions/a0.00.yaml	results/batches/stage2_mvs_divider_close_r1.40/env_MV-S.yaml
+MV-S_close_a0.10	1	results/batches/stage2_mvs_divider_close_r1.40/conditions/a0.10.yaml	results/batches/stage2_mvs_divider_close_r1.40/env_MV-S.yaml
+MV-S_close_a0.20	1	results/batches/stage2_mvs_divider_close_r1.40/conditions/a0.20.yaml	results/batches/stage2_mvs_divider_close_r1.40/env_MV-S.yaml
+MV-S_close_a0.30	1	results/batches/stage2_mvs_divider_close_r1.40/conditions/a0.30.yaml	results/batches/stage2_mvs_divider_close_r1.40/env_MV-S.yaml
+MV-S_close_a0.40	1	results/batches/stage2_mvs_divider_close_r1.40/conditions/a0.40.yaml	results/batches/stage2_mvs_divider_close_r1.40/env_MV-S.yaml
+MV-S_close_a0.50	1	results/batches/stage2_mvs_divider_close_r1.40/conditions/a0.50.yaml	results/batches/stage2_mvs_divider_close_r1.40/env_MV-S.yaml

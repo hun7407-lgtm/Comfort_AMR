@@ -1,0 +1,6 @@
+# min_radius 0.05 (Comfort Space floor only, not the safety layer) so alpha 0.1-0.2 are not clipped.
+scenario:
+  name: stage2_mvs_a0.00
+  label: 'alpha 0: no Comfort Space (B1)'
+comfort_space:
+  policy: none

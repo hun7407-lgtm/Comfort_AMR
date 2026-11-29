@@ -1,0 +1,19 @@
+{
+ "trial_id": "MV-S_close_a0.30",
+ "seed": 1,
+ "condition": "results/batches/stage2_mvs_divider_close_r1.40/conditions/a0.30.yaml",
+ "config": "results/batches/stage2_mvs_divider_close_r1.40/env_MV-S.yaml",
+ "commit": "60ad24a",
+ "result": "SUCCESS",
+ "infra_failure": null,
+ "fleet": {},
+ "attempts": [
+  {
+   "attempt": 1,
+   "wall_s": 70,
+   "infra_failure": null
+  }
+ ],
+ "wall_s": 70,
+ "finished": "2026-11-29T20:45:55"
+}

@@ -1,0 +1,16 @@
+11-29 20:41:19  start: 6 in manifest, 0 done, 6 to run (commit 60ad24a)
+11-29 20:42:25  MV-S_close_a0.00: AMR1 SUCCESS  fleet {}  66 s  [1/6]
+11-29 20:43:35  MV-S_close_a0.10: AMR1 SUCCESS  fleet {}  70 s  [2/6]
+11-29 20:44:45  MV-S_close_a0.20: AMR1 SUCCESS  fleet {}  70 s  [3/6]
+11-29 20:45:55  MV-S_close_a0.30: AMR1 SUCCESS  fleet {}  70 s  [4/6]
+11-29 20:47:04  MV-S_close_a0.40: AMR1 SUCCESS  fleet {}  69 s  [5/6]
+11-29 20:48:48  MV-S_close_a0.50: AMR1 SUCCESS  fleet {}  104 s  [6/6]
+11-29 20:48:48  finished
+a0.00 SUCCESS travel 15.53 contact 0.0 (robot 0.0 person 0.0 ) safety 0.0  d_cc 0.545 C 4.04 walker_y 0.49 amr_y -0.04
+a0.10 SUCCESS travel 16.22 contact 0.47 (robot 0.0 person 0.47 ) safety 0.57 ProtectiveStop d_cc 0.482 C 3.56 walker_y 0.49 amr_y 0.01
+a0.20 SUCCESS travel 15.52 contact 0.08 (robot 0.0 person 0.08 ) safety 0.0  d_cc 0.549 C 4.07 walker_y 0.49 amr_y -0.04
+a0.30 SUCCESS travel 15.72 contact 0.22 (robot 0.0 person 0.22 ) safety 0.08 ProtectiveStop d_cc 0.527 C 3.91 walker_y 0.49 amr_y -0.02
+a0.40 SUCCESS travel 15.68 contact 0.0 (robot 0.0 person 0.0 ) safety 0.0  d_cc 0.607 C 4.49 walker_y 0.49 amr_y -0.11
+a0.50 SUCCESS travel 15.62 contact 0.0 (robot 0.0 person 0.0 ) safety 0.0  d_cc 0.717 C 5.18 walker_y 0.49 amr_y -0.21
+
+[exited with code 0]
