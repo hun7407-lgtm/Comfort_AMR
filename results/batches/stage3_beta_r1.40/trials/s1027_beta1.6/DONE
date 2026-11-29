@@ -1,0 +1,27 @@
+{
+ "trial_id": "s1027_beta1.6",
+ "seed": 1027,
+ "condition": "results/batches/stage3_beta_r1.40/conditions/beta1.6.yaml",
+ "config": "results/batches/stage3_beta_r1.40/seeds/s1027.yaml",
+ "commit": "b34c919",
+ "result": "SUCCESS",
+ "infra_failure": null,
+ "fleet": {
+  "a1": "SUCCESS",
+  "a2": "SUCCESS"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "wall_s": 226,
+   "infra_failure": "did not activate"
+  },
+  {
+   "attempt": 2,
+   "wall_s": 332,
+   "infra_failure": null
+  }
+ ],
+ "wall_s": 558,
+ "finished": "2026-11-30T00:01:59"
+}

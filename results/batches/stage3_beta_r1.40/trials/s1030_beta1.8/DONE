@@ -1,0 +1,22 @@
+{
+ "trial_id": "s1030_beta1.8",
+ "seed": 1030,
+ "condition": "results/batches/stage3_beta_r1.40/conditions/beta1.8.yaml",
+ "config": "results/batches/stage3_beta_r1.40/seeds/s1030.yaml",
+ "commit": "b34c919",
+ "result": "DEADLOCK",
+ "infra_failure": null,
+ "fleet": {
+  "a1": "ABORTED",
+  "a2": "SUCCESS"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "wall_s": 510,
+   "infra_failure": null
+  }
+ ],
+ "wall_s": 510,
+ "finished": "2026-11-30T00:49:09"
+}

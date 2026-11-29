@@ -1,0 +1,405 @@
+{
+ "radius_m": 2.5,
+ "primary": {
+  "1.0": {
+   "n": 7,
+   "all_success": 5,
+   "success_rate": 0.7142857142857143,
+   "comfort": [
+    5.7339,
+    5.672715026374926,
+    5.795084973625074
+   ],
+   "time": [
+    33.08571428571429,
+    18.846719359948484,
+    47.3247092114801
+   ],
+   "below5_share": 0.0,
+   "robot_contact": 0,
+   "person_contact": 0,
+   "amr_overlap": 0,
+   "per_amr_success": {
+    "AMR1": 6,
+    "AMR2": 7,
+    "AMR3": 6
+   },
+   "per_amr_time": {
+    "AMR1": 52.247142857142855,
+    "AMR2": 15.43,
+    "AMR3": 31.58
+   },
+   "idle_s": 8.628571428571428,
+   "ps_s": 4.918571428571428,
+   "eligible": false
+  },
+  "1.2": {
+   "n": 7,
+   "all_success": 6,
+   "success_rate": 0.8571428571428571,
+   "comfort": [
+    5.764442857142857,
+    5.685681148273286,
+    5.843204566012428
+   ],
+   "time": [
+    28.06,
+    18.392617048056707,
+    37.72738295194329
+   ],
+   "below5_share": 0.018867924528301886,
+   "robot_contact": 0,
+   "person_contact": 0,
+   "amr_overlap": 0,
+   "per_amr_success": {
+    "AMR1": 6,
+    "AMR2": 7,
+    "AMR3": 7
+   },
+   "per_amr_time": {
+    "AMR1": 52.33714285714286,
+    "AMR2": 15.028571428571428,
+    "AMR3": 16.815714285714286
+   },
+   "idle_s": 2.834285714285714,
+   "ps_s": 1.9885714285714284,
+   "eligible": false
+  },
+  "1.4": {
+   "n": 8,
+   "all_success": 6,
+   "success_rate": 0.75,
+   "comfort": [
+    5.8186625,
+    5.751771737376343,
+    5.885553262623658
+   ],
+   "time": [
+    32.04875,
+    19.809078174770175,
+    44.28842182522982
+   ],
+   "below5_share": 0.03225806451612903,
+   "robot_contact": 0,
+   "person_contact": 0,
+   "amr_overlap": 0,
+   "per_amr_success": {
+    "AMR1": 7,
+    "AMR2": 7,
+    "AMR3": 8
+   },
+   "per_amr_time": {
+    "AMR1": 51.05375,
+    "AMR2": 28.236250000000002,
+    "AMR3": 16.855
+   },
+   "idle_s": 6.25,
+   "ps_s": 4.39,
+   "eligible": false
+  },
+  "1.6": {
+   "n": 8,
+   "all_success": 6,
+   "success_rate": 0.75,
+   "comfort": [
+    5.8653375,
+    5.784717991754148,
+    5.945957008245852
+   ],
+   "time": [
+    39.6925,
+    15.984986932467809,
+    63.4000130675322
+   ],
+   "below5_share": 0.03389830508474576,
+   "robot_contact": 0,
+   "person_contact": 0,
+   "amr_overlap": 2,
+   "per_amr_success": {
+    "AMR1": 6,
+    "AMR2": 6,
+    "AMR3": 8
+   },
+   "per_amr_time": {
+    "AMR1": 61.11,
+    "AMR2": 41.125,
+    "AMR3": 16.84
+   },
+   "idle_s": 12.775,
+   "ps_s": 8.28875,
+   "eligible": false
+  },
+  "1.8": {
+   "n": 8,
+   "all_success": 6,
+   "success_rate": 0.75,
+   "comfort": [
+    5.8631,
+    5.756026917360067,
+    5.970173082639933
+   ],
+   "time": [
+    35.52375,
+    16.760108140625537,
+    54.287391859374466
+   ],
+   "below5_share": 0.03278688524590164,
+   "robot_contact": 0,
+   "person_contact": 0,
+   "amr_overlap": 0,
+   "per_amr_success": {
+    "AMR1": 6,
+    "AMR2": 7,
+    "AMR3": 8
+   },
+   "per_amr_time": {
+    "AMR1": 61.25,
+    "AMR2": 28.37625,
+    "AMR3": 16.9475
+   },
+   "idle_s": 9.175,
+   "ps_s": 7.15875,
+   "eligible": false
+  },
+  "2.0": {
+   "n": 8,
+   "all_success": 6,
+   "success_rate": 0.75,
+   "comfort": [
+    5.9027875000000005,
+    5.7881540251514165,
+    6.0174209748485845
+   ],
+   "time": [
+    39.9,
+    16.298740930220706,
+    63.501259069779294
+   ],
+   "below5_share": 0.01694915254237288,
+   "robot_contact": 0,
+   "person_contact": 0,
+   "amr_overlap": 1,
+   "per_amr_success": {
+    "AMR1": 6,
+    "AMR2": 6,
+    "AMR3": 8
+   },
+   "per_amr_time": {
+    "AMR1": 61.74625,
+    "AMR2": 41.06125,
+    "AMR3": 16.8925
+   },
+   "idle_s": 9.4025,
+   "ps_s": 12.125,
+   "eligible": false
+  }
+ },
+ "primary_selection": {
+  "eligible": [],
+  "knee": null,
+  "secondary": null,
+  "note": "fewer than 3 eligible betas: knee undefined"
+ },
+ "sensitivity": {
+  "1.0": {
+   "n": 8,
+   "all_success": 6,
+   "success_rate": 0.75,
+   "comfort": [
+    5.7131375,
+    5.64218812028731,
+    5.7840868797126905
+   ],
+   "time": [
+    31.978749999999998,
+    19.77649798461352,
+    44.181002015386476
+   ],
+   "below5_share": 0.017543859649122806,
+   "robot_contact": 0,
+   "person_contact": 1,
+   "amr_overlap": 0,
+   "per_amr_success": {
+    "AMR1": 7,
+    "AMR2": 8,
+    "AMR3": 7
+   },
+   "per_amr_time": {
+    "AMR1": 50.97,
+    "AMR2": 15.26375,
+    "AMR3": 29.70125
+   },
+   "idle_s": 7.65,
+   "ps_s": 4.39375,
+   "eligible": false
+  },
+  "1.2": {
+   "n": 8,
+   "all_success": 7,
+   "success_rate": 0.875,
+   "comfort": [
+    5.7602375,
+    5.693567582849752,
+    5.826907417150247
+   ],
+   "time": [
+    27.595,
+    19.428967521391037,
+    35.76103247860896
+   ],
+   "below5_share": 0.03278688524590164,
+   "robot_contact": 0,
+   "person_contact": 1,
+   "amr_overlap": 0,
+   "per_amr_success": {
+    "AMR1": 7,
+    "AMR2": 8,
+    "AMR3": 8
+   },
+   "per_amr_time": {
+    "AMR1": 51.08,
+    "AMR2": 14.89375,
+    "AMR3": 16.81125
+   },
+   "idle_s": 2.655,
+   "ps_s": 1.755,
+   "eligible": true
+  },
+  "1.4": {
+   "n": 8,
+   "all_success": 6,
+   "success_rate": 0.75,
+   "comfort": [
+    5.8186625,
+    5.751771737376343,
+    5.885553262623658
+   ],
+   "time": [
+    32.04875,
+    19.809078174770175,
+    44.28842182522982
+   ],
+   "below5_share": 0.03225806451612903,
+   "robot_contact": 0,
+   "person_contact": 0,
+   "amr_overlap": 0,
+   "per_amr_success": {
+    "AMR1": 7,
+    "AMR2": 7,
+    "AMR3": 8
+   },
+   "per_amr_time": {
+    "AMR1": 51.05375,
+    "AMR2": 28.236250000000002,
+    "AMR3": 16.855
+   },
+   "idle_s": 6.25,
+   "ps_s": 4.39,
+   "eligible": false
+  },
+  "1.6": {
+   "n": 8,
+   "all_success": 6,
+   "success_rate": 0.75,
+   "comfort": [
+    5.8653375,
+    5.784717991754148,
+    5.945957008245852
+   ],
+   "time": [
+    39.6925,
+    15.984986932467809,
+    63.4000130675322
+   ],
+   "below5_share": 0.03389830508474576,
+   "robot_contact": 0,
+   "person_contact": 0,
+   "amr_overlap": 2,
+   "per_amr_success": {
+    "AMR1": 6,
+    "AMR2": 6,
+    "AMR3": 8
+   },
+   "per_amr_time": {
+    "AMR1": 61.11,
+    "AMR2": 41.125,
+    "AMR3": 16.84
+   },
+   "idle_s": 12.775,
+   "ps_s": 8.28875,
+   "eligible": false
+  },
+  "1.8": {
+   "n": 8,
+   "all_success": 6,
+   "success_rate": 0.75,
+   "comfort": [
+    5.8631,
+    5.756026917360067,
+    5.970173082639933
+   ],
+   "time": [
+    35.52375,
+    16.760108140625537,
+    54.287391859374466
+   ],
+   "below5_share": 0.03278688524590164,
+   "robot_contact": 0,
+   "person_contact": 0,
+   "amr_overlap": 0,
+   "per_amr_success": {
+    "AMR1": 6,
+    "AMR2": 7,
+    "AMR3": 8
+   },
+   "per_amr_time": {
+    "AMR1": 61.25,
+    "AMR2": 28.37625,
+    "AMR3": 16.9475
+   },
+   "idle_s": 9.175,
+   "ps_s": 7.15875,
+   "eligible": false
+  },
+  "2.0": {
+   "n": 8,
+   "all_success": 6,
+   "success_rate": 0.75,
+   "comfort": [
+    5.9027875000000005,
+    5.7881540251514165,
+    6.0174209748485845
+   ],
+   "time": [
+    39.9,
+    16.298740930220706,
+    63.501259069779294
+   ],
+   "below5_share": 0.01694915254237288,
+   "robot_contact": 0,
+   "person_contact": 0,
+   "amr_overlap": 1,
+   "per_amr_success": {
+    "AMR1": 6,
+    "AMR2": 6,
+    "AMR3": 8
+   },
+   "per_amr_time": {
+    "AMR1": 61.74625,
+    "AMR2": 41.06125,
+    "AMR3": 16.8925
+   },
+   "idle_s": 9.4025,
+   "ps_s": 12.125,
+   "eligible": false
+  }
+ },
+ "sensitivity_selection": {
+  "eligible": [
+   1.2
+  ],
+  "knee": 1.2,
+  "secondary": null,
+  "note": "fewer than 3 eligible betas: knee undefined"
+ }
+}

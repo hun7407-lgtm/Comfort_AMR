@@ -1,0 +1,22 @@
+{
+ "trial_id": "s1005_beta1.2",
+ "seed": 1005,
+ "condition": "results/batches/stage3_beta_r1.40/conditions/beta1.2.yaml",
+ "config": "results/batches/stage3_beta_r1.40/seeds/s1005.yaml",
+ "commit": "b34c919",
+ "result": "SUCCESS",
+ "infra_failure": null,
+ "fleet": {
+  "a1": "SUCCESS",
+  "a2": "SUCCESS"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "wall_s": 256,
+   "infra_failure": null
+  }
+ ],
+ "wall_s": 256,
+ "finished": "2026-11-29T22:11:31"
+}
