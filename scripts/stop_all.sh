@@ -48,6 +48,12 @@ PATTERNS=(
     # than a policy.
     "scripts/people_[t]racker.py"
     "scripts/costmap_[r]ecorder.py"
+    # AMR-AMR awareness. Missing until 2026-11-30: every fleet-aware trial
+    # left one behind (69 found, the oldest 8 h old), all still publishing
+    # fleet_cloud / fleet_mask. Their TF buffers held the earlier trials'
+    # poses, so 55 publishers on /fleet_cloud drew the other AMRs at old
+    # positions -- phantom AMRs in the collision monitor and costmaps.
+    "scripts/fleet_[a]wareness.py"
     # The 3D version: mapping bringup, slam_toolbox and the lap driver.
     "nav3d/mappin[g].launch.py"
     "async_sla[m]_toolbox_node"
