@@ -1,0 +1,22 @@
+{
+ "trial_id": "s1011_B2_r1.600",
+ "seed": 1011,
+ "condition": "results/batches/quick_upper_s1011/r1.60/condition_B2_r1.60.yaml",
+ "config": "configs/final_nav2only_stage23_900/generated/stage3/seeds/s1011.yaml",
+ "commit": "fec5afe",
+ "result": "SUCCESS",
+ "infra_failure": null,
+ "fleet": {
+  "a1": "SUCCESS",
+  "a2": "SUCCESS"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "wall_s": 339,
+   "infra_failure": null
+  }
+ ],
+ "wall_s": 339,
+ "finished": "2026-11-29T16:59:06"
+}

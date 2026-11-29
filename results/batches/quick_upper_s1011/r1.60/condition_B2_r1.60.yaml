@@ -1,0 +1,12 @@
+# Quick single-run condition (2026-11-29): copy of
+# configs/final_nav2only_stage23_900/generated/conditions/B2_r0.950.yaml with ONLY static_radius 0.95 -> 1.60.
+# Nav2 / controller / missions / safety layer untouched (they come from the seed config).
+scenario:
+  name: quick_upper_B2_r1.600
+  label: B2 static circle 1.600 m (quick single run, seed 1011)
+comfort_space:
+  policy: static
+  static_radius: 1.6
+  aisle_scaling:
+    enabled: false
+    scale: 1.0
