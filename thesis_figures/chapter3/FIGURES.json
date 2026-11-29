@@ -1,0 +1,130 @@
+[
+ {
+  "file": "thesis_figures/chapter3/stage1_design_s1011_layout_camera_r0.80_t0.0.png",
+  "source_video": "results/batches/quick_lethal_vis_s1011/videos/seed1011_B2_r0.80_lethal_vis_camera.mp4",
+  "frame_index": 0,
+  "video_time_s": 0.0,
+  "fps": 10.0,
+  "size": [
+   1920,
+   1080
+  ],
+  "stage": 1,
+  "use": "design",
+  "seed": 1011,
+  "condition": "static circle 0.80 m, lethal, AMR awareness",
+  "sim_time_s": 45.0
+ },
+ {
+  "file": "thesis_figures/chapter3/stage1_result_costmap_r1.40_rerun_t6.0.png",
+  "source_video": "results/batches/quick_lethal_vis_s1011_r1.40_rerun/videos/seed1011_B2_r1.40_lethal_vis_run2_costmap.mp4",
+  "frame_index": 30,
+  "video_time_s": 6.0,
+  "fps": 5.0,
+  "size": [
+   1280,
+   1376
+  ],
+  "stage": 1,
+  "use": "result",
+  "seed": 1011,
+  "condition": "static circle 1.40 m, lethal, AMR awareness (re-run)",
+  "sim_time_s": 51.0
+ },
+ {
+  "file": "thesis_figures/chapter3/stage1_result_costmap_r1.60_t6.0.png",
+  "source_video": "results/batches/quick_lethal_vis_s1011/videos/seed1011_B2_r1.60_lethal_vis_costmap.mp4",
+  "frame_index": 30,
+  "video_time_s": 6.0,
+  "fps": 5.0,
+  "size": [
+   1280,
+   1376
+  ],
+  "stage": 1,
+  "use": "result",
+  "seed": 1011,
+  "condition": "static circle 1.60 m, lethal, AMR awareness",
+  "sim_time_s": 51.0
+ },
+ {
+  "file": "thesis_figures/chapter3/stage2_design_engaged_rear_EN-R.png",
+  "source_video": "results/batches/261127_stage23_900_s2main/trials/EN-R_w2.60_s001_S3_a0.60/20261128_0055_camera.mp4",
+  "frame_index": 65,
+  "video_time_s": 6.5,
+  "fps": 10.0,
+  "size": [
+   1280,
+   720
+  ],
+  "stage": 2,
+  "use": "design",
+  "seed": 1,
+  "condition": "EN-R, corridor 2.6 m, alpha 0.60 of 0.95 (= 0.41 of 1.4)",
+  "sim_time_s": 51.5
+ },
+ {
+  "file": "thesis_figures/chapter3/stage2_design_stationary_front_ST-F.png",
+  "source_video": "results/batches/261127_stage23_900_s2main/trials/ST-F_w2.60_s001_S3_a0.60/20261128_0024_camera.mp4",
+  "frame_index": 65,
+  "video_time_s": 6.5,
+  "fps": 10.0,
+  "size": [
+   1280,
+   720
+  ],
+  "stage": 2,
+  "use": "design",
+  "seed": 1,
+  "condition": "ST-F, corridor 2.6 m, alpha 0.60 of 0.95 (= 0.41 of 1.4)",
+  "sim_time_s": 51.5
+ },
+ {
+  "file": "thesis_figures/chapter3/stage2_design_moving_side_MV-S.png",
+  "source_video": "results/batches/stage2_mvs_divider_close_r1.40/trials/MV-S_close_a0.50/20261129_2047_camera.mp4",
+  "frame_index": 71,
+  "video_time_s": 7.1,
+  "fps": 10.0,
+  "size": [
+   1280,
+   720
+  ],
+  "stage": 2,
+  "use": "design",
+  "seed": 1,
+  "condition": "MV-S, corridor 3.0 m, map-only divider, alpha 0.5 of 1.4",
+  "sim_time_s": 32.1
+ },
+ {
+  "file": "thesis_figures/chapter3/stage3_design_example_s1021_before_shift_t25.0.png",
+  "source_video": "results/batches/261127_stage23_900_s3main/trials/s1021_S3_a0.70/20261129_0419_camera.mp4",
+  "frame_index": 250,
+  "video_time_s": 25.0,
+  "fps": 10.0,
+  "size": [
+   1920,
+   1080
+  ],
+  "stage": 3,
+  "use": "design example (earlier run of the same scenario, NOT a Stage 3 beta result)",
+  "seed": 1021,
+  "condition": "stage23_900 s3main S3_a0.70 (state-directional alpha 0.70 of 0.95), CROSSING",
+  "sim_time_s": 70.0
+ },
+ {
+  "file": "thesis_figures/chapter3/stage3_design_example_s1021_during_shift_t29.0.png",
+  "source_video": "results/batches/261127_stage23_900_s3main/trials/s1021_S3_a0.70/20261129_0419_camera.mp4",
+  "frame_index": 290,
+  "video_time_s": 29.0,
+  "fps": 10.0,
+  "size": [
+   1920,
+   1080
+  ],
+  "stage": 3,
+  "use": "design example (earlier run of the same scenario, NOT a Stage 3 beta result)",
+  "seed": 1021,
+  "condition": "stage23_900 s3main S3_a0.70 (state-directional alpha 0.70 of 0.95), CROSSING",
+  "sim_time_s": 74.0
+ }
+]

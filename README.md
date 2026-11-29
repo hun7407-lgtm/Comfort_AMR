@@ -14,3 +14,12 @@
 - α = 0.5: Stage 2 공통 하한(0.1 단위 올림).
 
 쾌적 점수는 Neggers et al. (2022a/b) 곡선을 적용한 **예측값**이며, 실측 주관 평가나 검증된 쾌적 거리가 아니다. 물리 안전층은 Comfort Space와 함께 줄이지 않았다.
+
+## 논문 제3장 그림 (`thesis_figures/chapter3/`)
+
+기존 Isaac Sim 녹화와 Nav2 Costmap 기록에서 추출한 프레임이다(생성 이미지 없음). 프레임 번호, 원본 영상, 시드와 조건은 `thesis_figures/chapter3/FIGURES.json`에 있다.
+- 추출: `scripts/extract_thesis_figures_ch3.py`
+- 템플릿 그림: `scripts/plot_stage2_templates.py --coef-legend`
+- 두 스크립트는 원본 영상이 있는 `feature/b1-baseline-and-yield` 작업 폴더에서 실행한다(commit a88d8b02).
+- Stage 3 그림은 이전 실행(stage23_900 s3main, seed 1021)에서 뽑은 **설계 예시**이며, Stage 3 β 실험 결과가 아니다.
+
