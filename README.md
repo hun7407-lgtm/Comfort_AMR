@@ -1,0 +1,15 @@
+# Comfort_AMR — 실험 설계 및 결과 (Stage 1 · Stage 2 최종본)
+
+이 브랜치에는 **실험 설계와 결과 문서만** 있다. 코드, 설정, 원자료는 `feature/b1-baseline-and-yield` 브랜치에 있으며, 각 문서의 데이터 경로와 commit 번호는 그 브랜치 기준이다(이 문서들의 원본은 commit b34c919).
+
+| 문서 | 내용 |
+|---|---|
+| [STAGE1_DESIGN_RESULTS_KO.md](STAGE1_DESIGN_RESULTS_KO.md) | Comfort Space **상한 1.4 m**. 공장 시나리오, 정지한 작업자 8명, AMR 3대, 반경 0.80–1.60 m. 통로 폐쇄 Deadlock이 1.60 m에서 발생 |
+| [STAGE2_DESIGN_RESULTS_KO.md](STAGE2_DESIGN_RESULTS_KO.md) | 상태별 **하한**. 문헌 기반 예측 쾌적 점수 ≥ 5.0 기준. 1.4 m 기준 하한 스케일: 작업 중 0.5, 정지 0.4, 걷는 중 0.5, 공통 0.5 |
+| [figures/stage2_templates_R1.40.png](figures/stage2_templates_R1.40.png) | 상태별 Comfort Space 템플릿과 쾌적 점수 5.0 경계 |
+
+**요약: Comfort Space 스케일 α ∈ [0.5, 1.0] (1.4 m 기준)**
+- α = 1.0: Stage 1 상한. 각 상태의 가장 긴 방향이 1.4 m이다.
+- α = 0.5: Stage 2 공통 하한(0.1 단위 올림).
+
+쾌적 점수는 Neggers et al. (2022a/b) 곡선을 적용한 **예측값**이며, 실측 주관 평가나 검증된 쾌적 거리가 아니다. 물리 안전층은 Comfort Space와 함께 줄이지 않았다.
