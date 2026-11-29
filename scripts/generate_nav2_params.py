@@ -68,6 +68,11 @@ def main() -> int:
     topics = cfg["ros"]["topics"]
     traffic = cfg.get("traffic_rule", {}) or {}
     traffic_on = bool(traffic.get("enabled", False))
+    # AMR-AMR awareness (scripts/fleet_awareness.py): the other AMRs'
+    # footprints as a third KeepoutFilter mask and as a collision_monitor
+    # point-cloud source. Off -> the file is byte-identical to before.
+    fleet_aw = cfg.get("fleet_awareness", {}) or {}
+    fleet_aw_on = bool(fleet_aw.get("enabled", False))
 
     half_len, half_wid = nav2_tuning.half_extents(cfg)
     footprint = nav2_tuning.footprint_polygon(cfg)
@@ -223,12 +228,13 @@ def main() -> int:
             ns, "/local_costmap/published_footprint"),
         # Keep right: a second filter per robot, reading that robot's
         # own mask. Listed only when the rule is on.
-        "COSTMAP_FILTERS": ('["comfort_filter", "traffic_filter"]'
-                            if traffic_on else '["comfort_filter"]'),
+        "COSTMAP_FILTERS": "[" + ", ".join(
+            ['"comfort_filter"'] + (['"traffic_filter"'] if traffic_on else [])
+            + (['"fleet_filter"'] if fleet_aw_on else [])) + "]",
         # The filter's own block is rendered only when the rule is on,
         # so an off rule leaves the file byte-identical to before it
         # existed.
-        "TRAFFIC_FILTER_BLOCK": (
+        "TRAFFIC_FILTER_BLOCK": ((
             "      # Keep right (traffic_rule in configs/common.yaml): a second\n"
             "      # filter reading this robot's own mask.\n"
             "      traffic_filter:\n"
@@ -237,7 +243,31 @@ def main() -> int:
             "        filter_info_topic: \""
             + namespaced_topic(ns, "/" + str(traffic.get("info_topic", "traffic_filter_info")))
             + "\"\n"
-        ) if traffic_on else "",
+        ) if traffic_on else "") + ((
+            "      # AMR-AMR awareness (fleet_awareness in the config): the\n"
+            "      # other AMRs' footprints, lethal, from scripts/fleet_awareness.py.\n"
+            "      fleet_filter:\n"
+            "        plugin: \"nav2_costmap_2d::KeepoutFilter\"\n"
+            "        enabled: True\n"
+            "        filter_info_topic: \""
+            + namespaced_topic(ns, "/" + str(fleet_aw.get("info_topic", "fleet_filter_info")))
+            + "\"\n"
+        ) if fleet_aw_on else ""),
+        # Optional navigate_to_pose behaviour tree (nav2.navigate_to_pose_bt_xml).
+        # Unset -> no line, Nav2's own default tree, file byte-identical to before.
+        "NAV_TO_POSE_BT_LINE": (
+            "    default_nav_to_pose_bt_xml: \""
+            + str(resolve_path(str(cfg["nav2"]["navigate_to_pose_bt_xml"]))) + "\"\n"
+        ) if (cfg.get("nav2", {}) or {}).get("navigate_to_pose_bt_xml") else "",
+        "CM_SOURCES": '["scan", "fleet"]' if fleet_aw_on else '["scan"]',
+        "CM_FLEET_SOURCE_BLOCK": (
+            "    fleet:\n"
+            "      type: \"pointcloud\"\n"
+            "      topic: " + namespaced_topic(ns, "/" + str(fleet_aw.get("cloud_topic", "fleet_cloud"))) + "\n"
+            "      min_height: 0.05\n"
+            "      max_height: 1.0\n"
+            "      enabled: True\n"
+        ) if fleet_aw_on else "",
         "FOOTPRINT": footprint,
         "MAX_VEL_X": f"{float(nav['max_linear_speed']):.3f}",
         "MAX_VEL_THETA": f"{float(nav['max_angular_speed']):.3f}",

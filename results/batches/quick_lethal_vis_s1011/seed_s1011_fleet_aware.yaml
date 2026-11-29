@@ -1,0 +1,9 @@
+# quick_lethal_vis_s1011 (2026-11-29, user request): the stage23_900 seed 1011 config unchanged,
+# plus AMR-AMR awareness (scripts/fleet_awareness.py): each AMR's costmap gets the other AMRs'
+# footprints (+0.10 m) as a lethal KeepoutFilter mask, and its collision_monitor gets them as an
+# extra point-cloud source. Missions, people, DWB, buffer 0.10 and the scan source are unchanged.
+base: configs/final_nav2only_stage23_900/generated/stage3/seeds/s1011.yaml
+fleet_awareness:
+  enabled: true
+  margin_m: 0.10
+  rate_hz: 10.0

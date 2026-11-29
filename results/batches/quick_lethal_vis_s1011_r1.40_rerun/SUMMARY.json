@@ -1,0 +1,81 @@
+[
+ {
+  "trial": "s1011_B2_r1.40_lethal_vis_run2",
+  "result_done": "DEADLOCK",
+  "attempts": 1,
+  "radius": "1.4",
+  "comfort_deadlock": true,
+  "amrs": {
+   "AMR 1": {
+    "result": "DEADLOCK",
+    "class": "SINGLE_HUMAN_COMFORT_BLOCK",
+    "detail": "blocking E1",
+    "time_s": 12.0,
+    "idle_s": 12.03,
+    "contact_s": 0.0,
+    "contact_person_s": 0.0,
+    "contact_robot_s": 0.0,
+    "protective_stop_s": 0.0,
+    "min_human_m": 1.349,
+    "nav2_abort": false
+   },
+   "AMR 2": {
+    "result": "SUCCESS",
+    "class": "SUCCESS",
+    "detail": "idle 0.0 s",
+    "time_s": 14.67,
+    "idle_s": 0.0,
+    "contact_s": 0.0,
+    "contact_person_s": 0.0,
+    "contact_robot_s": 0.0,
+    "protective_stop_s": 0.0,
+    "min_human_m": 1.39,
+    "nav2_abort": false
+   },
+   "AMR 3": {
+    "result": "SUCCESS",
+    "class": "SUCCESS",
+    "detail": "idle 0.2 s",
+    "time_s": 18.22,
+    "idle_s": 0.2,
+    "contact_s": 0.0,
+    "contact_person_s": 0.0,
+    "contact_robot_s": 0.0,
+    "protective_stop_s": 0.0,
+    "min_human_m": 1.447,
+    "nav2_abort": false
+   }
+  },
+  "amr_gap_min_m": {
+   "AMR 1-AMR 2": [
+    3.92,
+    47.083
+   ],
+   "AMR 1-AMR 3": [
+    8.524,
+    62.3
+   ],
+   "AMR 2-AMR 3": [
+    9.243,
+    49.3
+   ]
+  },
+  "amr_overlap_ticks": {},
+  "penetration_max": {
+   "AMR 1": [
+    0.051,
+    "E1",
+    11.83
+   ],
+   "AMR 2": [
+    0.01,
+    "N2",
+    0.2
+   ]
+  },
+  "videos": [
+   "seed1011_B2_r1.40_lethal_vis_run2_camera.mp4",
+   "seed1011_B2_r1.40_lethal_vis_run2_costmap.mp4"
+  ]
+ }
+]

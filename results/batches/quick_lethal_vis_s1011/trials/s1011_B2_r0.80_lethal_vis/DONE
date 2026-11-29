@@ -1,0 +1,22 @@
+{
+ "trial_id": "s1011_B2_r0.80_lethal_vis",
+ "seed": 1011,
+ "condition": "results/batches/quick_lethal_vis_s1011/conditions/B2_r0.80_lethal.yaml",
+ "config": "results/batches/quick_lethal_vis_s1011/seed_s1011_fleet_aware.yaml",
+ "commit": "476c57e",
+ "result": "SUCCESS",
+ "infra_failure": null,
+ "fleet": {
+  "a1": "SUCCESS",
+  "a2": "SUCCESS"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "wall_s": 260,
+   "infra_failure": null
+  }
+ ],
+ "wall_s": 260,
+ "finished": "2026-11-29T17:57:24"
+}

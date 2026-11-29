@@ -136,6 +136,17 @@ def generate_launch_description():
             output="screen",
         )] if cfg.get("traffic_rule", {}).get("enabled", False) else []),
 
+        # AMR-AMR awareness, when the config turns it on: each AMR's
+        # costmap / collision_monitor gets the other AMRs' footprints
+        # (the LiDAR cannot see a low AMR). See scripts/fleet_awareness.py.
+        *([ExecuteProcess(
+            cmd=[sys.executable,
+                 str(PROJECT_ROOT / "scripts" / "fleet_awareness.py"),
+                 "--config", config_path, "--scenario", str(scenario),
+                 "--ros-args", "-p", "use_sim_time:=true"],
+            output="screen",
+        )] if (cfg.get("fleet_awareness", {}) or {}).get("enabled", False) else []),
+
         # Nav2's velocity goes to the gate, not straight to the robot.
         # The gate decides whether obeying it would intrude on someone.
         # Not launched in control.mode nav2_only: there the controller

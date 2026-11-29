@@ -1,0 +1,7 @@
+# quick_lethal_vis_wait1_shift_s1011 (2026-11-29, user request): quick_lethal_vis_shift_s1011 (seed 1011,
+# AMR-AMR awareness, lethal static Comfort Space, worker shift change) with ONE more change: Nav2's
+# navigate_to_pose recovery Wait 5 s -> 1 s (configs/nav2/bt/navigate_to_pose_w_replanning_and_recovery_wait1s.xml,
+# otherwise identical to the Jazzy default tree). fleet_awareness now re-sends the mask only when an AMR moved.
+base: results/batches/quick_lethal_vis_shift_s1011/seed_s1011_fleet_aware_shift.yaml
+nav2:
+  navigate_to_pose_bt_xml: configs/nav2/bt/navigate_to_pose_w_replanning_and_recovery_wait1s.xml

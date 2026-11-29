@@ -1,0 +1,19 @@
+# quick_lethal_vis_shift_s1011 (2026-11-29, user request): identical to quick_lethal_vis_s1011
+# (seed 1011, AMR-AMR awareness, lethal static Comfort Space) with ONLY the worker shift change
+# (교대) restored: the BOTTLENECK seed config postponed these walks to 400 s; here they start at
+# the seed's own times (configs/scenarios/paper_h8_a3_scr_s1011.yaml). Routes / speeds unchanged.
+# Scripted people still do not avoid AMRs (configs/common.yaml avoid_robot: false).
+base: results/batches/quick_lethal_vis_s1011/seed_s1011_fleet_aware.yaml
+humans:
+  N3:
+    walk:
+      start_at: 7.4
+  E1:
+    walk:
+      start_at: 9.55
+  S1:
+    walk:
+      start_at: 14.9
+  E2:
+    walk:
+      start_at: 17.14

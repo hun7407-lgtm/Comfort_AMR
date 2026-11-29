@@ -81,7 +81,8 @@ def say(d: Path, msg: str) -> None:
         fh.write(line + "\n")
 
 
-def run_one(d: Path, tid: str, cond: str, cfg: str, limit: int, record: bool, fleet_tail: int) -> Path:
+def run_one(d: Path, tid: str, cond: str, cfg: str, limit: int, record: bool, fleet_tail: int,
+            record_costmap: bool = False) -> Path:
     t = d / "trials" / tid
     t.mkdir(parents=True, exist_ok=True)
     env = dict(os.environ, TRIAL_LOG=str(t / "trial_log.jsonl"), TRIAL_VIDEO_DIR=str(t))
@@ -89,6 +90,8 @@ def run_one(d: Path, tid: str, cond: str, cfg: str, limit: int, record: bool, fl
            "--headless", "--results", str(t), "--fleet-tail", str(fleet_tail)]
     if record:
         cmd.append("--record")
+    if record_costmap:
+        cmd.append("--record-costmap")
     with (t / "console.log").open("w") as out:
         subprocess.run(cmd, cwd=PROJECT_ROOT, env=env, stdin=subprocess.DEVNULL, stdout=out,
                        stderr=subprocess.STDOUT)
@@ -102,6 +105,8 @@ def main() -> int:
     ap.add_argument("--retries", type=int, default=2)
     ap.add_argument("--fleet-tail", type=int, default=150)
     ap.add_argument("--no-record", action="store_true")
+    ap.add_argument("--record-costmap", action="store_true",
+                    help="also record the Nav2 costmap view (scripts/costmap_recorder.py)")
     ap.add_argument("--max", type=int, default=0, help="stop after this many trials (0 = all)")
     ap.add_argument("--seeds", default="", help="only manifest rows with these seeds, e.g. 1-30 (default all)")
     args = ap.parse_args()
@@ -130,7 +135,8 @@ def main() -> int:
         t0 = time.time()
         for a in range(args.retries + 1):
             ta = time.time()
-            run_one(d, tid, cond, cfg, args.limit, not args.no_record, args.fleet_tail)
+            run_one(d, tid, cond, cfg, args.limit, not args.no_record, args.fleet_tail,
+                    args.record_costmap)
             row = amr1_row(t)
             why = infra_failure(t, row)
             attempts.append({"attempt": a + 1, "wall_s": round(time.time() - ta), "infra_failure": why or None})

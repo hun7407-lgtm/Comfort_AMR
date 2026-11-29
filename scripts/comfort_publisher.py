@@ -82,6 +82,13 @@ class ComfortPublisher(Node):
                 f"comfort_space.costmap.mask_value is {self.mask_value}; must be "
                 "0..99. 100 makes the Comfort Space a lethal obstacle, which "
                 "this study deliberately avoids.")
+        # Opt-in exception (quick_lethal_s1011, 2026-11-29, user request):
+        # `comfort_space.costmap.lethal: true` paints the Comfort Space as
+        # 100 (lethal, impassable) while mask_value stays as configured, so
+        # the DWB critic scales derived from mask_value
+        # (comfort_core/nav2_tuning.py) do not change. Default false.
+        self.lethal = bool(cs["costmap"].get("lethal", False))
+        self.paint_value = 100 if self.lethal else self.mask_value
 
         self.provider = make_state_provider(cfg)
         self.policy = make_policy(cfg)
@@ -229,7 +236,7 @@ class ComfortPublisher(Node):
         for shape in shapes:
             paint_shape(shape.grown(self.buffer_width), self.buffer_value)
         for shape in shapes:
-            paint_shape(shape, self.mask_value)
+            paint_shape(shape, self.paint_value)
 
         grid.data = list(data)
         return grid
@@ -430,7 +437,7 @@ class ComfortPublisher(Node):
         self.moving_pub.publish(flag)
 
         if self.published == 0:
-            inner = sum(1 for v in grid.data if v == self.mask_value)
+            inner = sum(1 for v in grid.data if v == self.paint_value)
             painted = sum(1 for v in grid.data if v)
             self.get_logger().info(
                 f"policy={self.policy.name} "
@@ -439,7 +446,7 @@ class ComfortPublisher(Node):
             self.get_logger().info(
                 f"mask {grid.info.width}x{grid.info.height} at "
                 f"{grid.info.resolution} m/px, {inner} cells at "
-                f"{self.mask_value} plus {painted - inner} buffer cells at "
+                f"{self.paint_value}{' (lethal)' if self.lethal else ''} plus {painted - inner} buffer cells at "
                 f"{self.buffer_value} (buffer {self.buffer_width:.2f} m)")
 
         # Every few seconds, so a stalled tracker or a Comfort Space that

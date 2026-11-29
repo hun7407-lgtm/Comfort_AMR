@@ -1,0 +1,3 @@
+# repeat of s1011_B2_r1.40_lethal_vis (quick_lethal_vis_s1011): the first run had a physics glitch (AMR 3 flung ~3 m at t 63-65 s). Same condition and config; original kept.
+# trial_id	repeat	condition	config
+s1011_B2_r1.40_lethal_vis_run2	1011	results/batches/quick_lethal_vis_s1011/conditions/B2_r1.40_lethal.yaml	results/batches/quick_lethal_vis_s1011/seed_s1011_fleet_aware.yaml

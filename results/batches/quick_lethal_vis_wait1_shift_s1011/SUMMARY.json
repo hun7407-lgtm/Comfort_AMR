@@ -1,0 +1,412 @@
+[
+ {
+  "trial": "s1011_B2_r0.80_lethal_vis_wait1_shift",
+  "result_done": "DEADLOCK",
+  "attempts": 1,
+  "radius": "0.8",
+  "comfort_deadlock": false,
+  "amrs": {
+   "AMR 1": {
+    "result": "DEADLOCK",
+    "class": "NAV2_ABORT",
+    "detail": "DEADLOCK",
+    "time_s": 24.18,
+    "idle_s": 7.4,
+    "contact_s": 0.62,
+    "contact_person_s": 0.62,
+    "contact_robot_s": 0.0,
+    "protective_stop_s": 1.2,
+    "min_human_m": 0.247,
+    "nav2_abort": true
+   },
+   "AMR 2": {
+    "result": "SUCCESS",
+    "class": "SUCCESS_IDLE",
+    "detail": "idle 2.0 s",
+    "time_s": 17.1,
+    "idle_s": 2.02,
+    "contact_s": 0.0,
+    "contact_person_s": 0.0,
+    "contact_robot_s": 0.0,
+    "protective_stop_s": 0.0,
+    "min_human_m": 0.571,
+    "nav2_abort": false
+   },
+   "AMR 3": {
+    "result": "SUCCESS",
+    "class": "SUCCESS_IDLE",
+    "detail": "idle 2.0 s",
+    "time_s": 18.88,
+    "idle_s": 2.0,
+    "contact_s": 0.4,
+    "contact_person_s": 0.4,
+    "contact_robot_s": 0.0,
+    "protective_stop_s": 0.0,
+    "min_human_m": 0.21,
+    "nav2_abort": false
+   }
+  },
+  "amr_gap_min_m": {
+   "AMR 1-AMR 2": [
+    3.202,
+    56.083
+   ],
+   "AMR 1-AMR 3": [
+    7.841,
+    57.083
+   ],
+   "AMR 2-AMR 3": [
+    9.15,
+    49.833
+   ]
+  },
+  "amr_overlap_ticks": {},
+  "penetration_max": {
+   "AMR 1": [
+    0.553,
+    "N3",
+    2.02
+   ],
+   "AMR 2": [
+    0.229,
+    "N3",
+    1.22
+   ],
+   "AMR 3": [
+    0.59,
+    "E2",
+    2.0
+   ]
+  },
+  "videos": [
+   "seed1011_B2_r0.80_lethal_vis_wait1_shift_camera.mp4",
+   "seed1011_B2_r0.80_lethal_vis_wait1_shift_costmap.mp4"
+  ]
+ },
+ {
+  "trial": "s1011_B2_r1.00_lethal_vis_wait1_shift",
+  "result_done": "DEADLOCK",
+  "attempts": 1,
+  "radius": "1.0",
+  "comfort_deadlock": false,
+  "amrs": {
+   "AMR 1": {
+    "result": "DEADLOCK",
+    "class": "NAV2_ABORT",
+    "detail": "DEADLOCK",
+    "time_s": 21.33,
+    "idle_s": 4.4,
+    "contact_s": 0.0,
+    "contact_person_s": 0.0,
+    "contact_robot_s": 0.0,
+    "protective_stop_s": 0.08,
+    "min_human_m": 0.429,
+    "nav2_abort": true
+   },
+   "AMR 2": {
+    "result": "SUCCESS",
+    "class": "SUCCESS_IDLE",
+    "detail": "idle 3.0 s",
+    "time_s": 17.52,
+    "idle_s": 3.02,
+    "contact_s": 0.0,
+    "contact_person_s": 0.0,
+    "contact_robot_s": 0.0,
+    "protective_stop_s": 0.0,
+    "min_human_m": 0.523,
+    "nav2_abort": false
+   },
+   "AMR 3": {
+    "result": "ABORTED",
+    "class": "NAV2_ABORT",
+    "detail": "ABORTED",
+    "time_s": 13.05,
+    "idle_s": 3.0,
+    "contact_s": 0.8,
+    "contact_person_s": 0.8,
+    "contact_robot_s": 0.0,
+    "protective_stop_s": 0.0,
+    "min_human_m": 0.191,
+    "nav2_abort": true
+   }
+  },
+  "amr_gap_min_m": {
+   "AMR 2-AMR 3": [
+    9.161,
+    55.767
+   ],
+   "AMR 1-AMR 2": [
+    3.103,
+    63.4
+   ],
+   "AMR 1-AMR 3": [
+    8.315,
+    57.367
+   ]
+  },
+  "amr_overlap_ticks": {},
+  "penetration_max": {
+   "AMR 1": [
+    0.571,
+    "E1",
+    2.2
+   ],
+   "AMR 2": [
+    0.477,
+    "N3",
+    2.42
+   ],
+   "AMR 3": [
+    0.809,
+    "E2",
+    3.6
+   ]
+  },
+  "videos": [
+   "seed1011_B2_r1.00_lethal_vis_wait1_shift_camera.mp4",
+   "seed1011_B2_r1.00_lethal_vis_wait1_shift_costmap.mp4"
+  ]
+ },
+ {
+  "trial": "s1011_B2_r1.20_lethal_vis_wait1_shift",
+  "result_done": "DEADLOCK",
+  "attempts": 1,
+  "radius": "1.2",
+  "comfort_deadlock": false,
+  "amrs": {
+   "AMR 1": {
+    "result": "DEADLOCK",
+    "class": "NAV2_ABORT",
+    "detail": "DEADLOCK",
+    "time_s": 17.7,
+    "idle_s": 3.6,
+    "contact_s": 1.15,
+    "contact_person_s": 1.15,
+    "contact_robot_s": 0.0,
+    "protective_stop_s": 1.63,
+    "min_human_m": 0.245,
+    "nav2_abort": true
+   },
+   "AMR 2": {
+    "result": "SUCCESS",
+    "class": "SUCCESS_IDLE",
+    "detail": "idle 2.6 s",
+    "time_s": 17.72,
+    "idle_s": 2.62,
+    "contact_s": 0.0,
+    "contact_person_s": 0.0,
+    "contact_robot_s": 0.0,
+    "protective_stop_s": 0.0,
+    "min_human_m": 0.579,
+    "nav2_abort": false
+   },
+   "AMR 3": {
+    "result": "SUCCESS",
+    "class": "SUCCESS_IDLE",
+    "detail": "idle 5.8 s",
+    "time_s": 25.87,
+    "idle_s": 5.8,
+    "contact_s": 1.5,
+    "contact_person_s": 1.5,
+    "contact_robot_s": 0.0,
+    "protective_stop_s": 0.0,
+    "min_human_m": 0.201,
+    "nav2_abort": false
+   }
+  },
+  "amr_gap_min_m": {
+   "AMR 1-AMR 2": [
+    3.549,
+    47.433
+   ],
+   "AMR 1-AMR 3": [
+    8.547,
+    55.7
+   ],
+   "AMR 2-AMR 3": [
+    9.118,
+    55.9
+   ]
+  },
+  "amr_overlap_ticks": {},
+  "penetration_max": {
+   "AMR 1": [
+    0.955,
+    "E1",
+    3.0
+   ],
+   "AMR 2": [
+    0.621,
+    "N3",
+    3.02
+   ],
+   "AMR 3": [
+    0.999,
+    "E2",
+    5.4
+   ]
+  },
+  "videos": [
+   "seed1011_B2_r1.20_lethal_vis_wait1_shift_camera.mp4",
+   "seed1011_B2_r1.20_lethal_vis_wait1_shift_costmap.mp4"
+  ]
+ },
+ {
+  "trial": "s1011_B2_r1.40_lethal_vis_wait1_shift",
+  "result_done": "DEADLOCK",
+  "attempts": 1,
+  "radius": "1.4",
+  "comfort_deadlock": false,
+  "amrs": {
+   "AMR 1": {
+    "result": "DEADLOCK",
+    "class": "NAV2_ABORT",
+    "detail": "DEADLOCK",
+    "time_s": 5.85,
+    "idle_s": 6.0,
+    "contact_s": 0.0,
+    "contact_person_s": 0.0,
+    "contact_robot_s": 0.0,
+    "protective_stop_s": 0.0,
+    "min_human_m": 1.349,
+    "nav2_abort": true
+   },
+   "AMR 2": {
+    "result": "SUCCESS",
+    "class": "SUCCESS_IDLE",
+    "detail": "idle 3.8 s",
+    "time_s": 18.4,
+    "idle_s": 3.8,
+    "contact_s": 0.0,
+    "contact_person_s": 0.0,
+    "contact_robot_s": 0.0,
+    "protective_stop_s": 0.18,
+    "min_human_m": 0.656,
+    "nav2_abort": false
+   },
+   "AMR 3": {
+    "result": "SUCCESS",
+    "class": "SUCCESS_IDLE",
+    "detail": "idle 5.0 s",
+    "time_s": 25.4,
+    "idle_s": 5.0,
+    "contact_s": 1.6,
+    "contact_person_s": 1.6,
+    "contact_robot_s": 0.0,
+    "protective_stop_s": 0.0,
+    "min_human_m": 0.198,
+    "nav2_abort": false
+   }
+  },
+  "amr_gap_min_m": {
+   "AMR 2-AMR 3": [
+    9.078,
+    55.817
+   ],
+   "AMR 1-AMR 2": [
+    3.912,
+    47.017
+   ],
+   "AMR 1-AMR 3": [
+    8.452,
+    70.617
+   ]
+  },
+  "amr_overlap_ticks": {},
+  "penetration_max": {
+   "AMR 1": [
+    0.051,
+    "E1",
+    5.8
+   ],
+   "AMR 2": [
+    0.744,
+    "N3",
+    3.4
+   ],
+   "AMR 3": [
+    1.202,
+    "S1",
+    4.8
+   ]
+  },
+  "videos": [
+   "seed1011_B2_r1.40_lethal_vis_wait1_shift_camera.mp4",
+   "seed1011_B2_r1.40_lethal_vis_wait1_shift_costmap.mp4"
+  ]
+ },
+ {
+  "trial": "s1011_B2_r1.60_lethal_vis_wait1_shift",
+  "result_done": "PLANNING_FAILURE",
+  "attempts": 1,
+  "radius": "1.6",
+  "comfort_deadlock": false,
+  "amrs": {
+   "AMR 1": {
+    "result": "PLANNING_FAILURE",
+    "class": "NAV2_ABORT",
+    "detail": "PLANNING_FAILURE",
+    "time_s": 0.0,
+    "idle_s": 0.22,
+    "contact_s": 0.0,
+    "contact_person_s": 0.0,
+    "contact_robot_s": 0.0,
+    "protective_stop_s": 0.0,
+    "min_human_m": 1.36,
+    "nav2_abort": true
+   },
+   "AMR 2": {
+    "result": "ABORTED",
+    "class": "NAV2_ABORT",
+    "detail": "ABORTED",
+    "time_s": 7.9,
+    "idle_s": 3.8,
+    "contact_s": 0.3,
+    "contact_person_s": 0.3,
+    "contact_robot_s": 0.0,
+    "protective_stop_s": 2.35,
+    "min_human_m": 1.907,
+    "nav2_abort": true
+   },
+   "AMR 3": {
+    "result": "ABORTED",
+    "class": "NAV2_ABORT",
+    "detail": "ABORTED",
+    "time_s": 5.2,
+    "idle_s": 3.6,
+    "contact_s": 0.0,
+    "contact_person_s": 0.0,
+    "contact_robot_s": 0.0,
+    "protective_stop_s": 0.0,
+    "min_human_m": null,
+    "nav2_abort": true
+   }
+  },
+  "amr_gap_min_m": {
+   "AMR 1-AMR 2": [
+    3.458,
+    59.0
+   ],
+   "AMR 1-AMR 3": [
+    11.348,
+    54.6
+   ],
+   "AMR 2-AMR 3": [
+    9.935,
+    47.2
+   ]
+  },
+  "amr_overlap_ticks": {},
+  "penetration_max": {
+   "AMR 1": [
+    0.24,
+    "E1",
+    0.0
+   ]
+  },
+  "videos": [
+   "seed1011_B2_r1.60_lethal_vis_wait1_shift_camera.mp4",
+   "seed1011_B2_r1.60_lethal_vis_wait1_shift_costmap.mp4"
+  ]
+ }
+]

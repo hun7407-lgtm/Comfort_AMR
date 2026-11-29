@@ -36,7 +36,7 @@ bt_navigator:
     robot_base_frame: ${BASE_FRAME}
     odom_topic: ${ODOM_TOPIC}
     bt_loop_duration: 10
-    default_server_timeout: 20
+${NAV_TO_POSE_BT_LINE}    default_server_timeout: 20
     wait_for_service_timeout: 1000
     action_server_result_timeout: 900.0
     navigators: ["navigate_to_pose", "navigate_through_poses"]
@@ -386,10 +386,11 @@ collision_monitor:
       min_points: ${CM_MIN_POINTS}
       visualize: False
       enabled: True
-    observation_sources: ["scan"]
+    observation_sources: ${CM_SOURCES}
     scan:
       type: "scan"
       topic: ${SCAN_TOPIC}
       min_height: ${SCAN_MIN_HEIGHT}
       max_height: ${SCAN_MAX_HEIGHT}
       enabled: True
+${CM_FLEET_SOURCE_BLOCK}

@@ -1,0 +1,7 @@
+# quick_lethal_vis_shift_s1011: as quick_lethal_vis_s1011 + worker shift change, one run per radius
+# trial_id	repeat	condition	config
+s1011_B2_r0.80_lethal_vis_shift	1011	results/batches/quick_lethal_vis_s1011/conditions/B2_r0.80_lethal.yaml	results/batches/quick_lethal_vis_shift_s1011/seed_s1011_fleet_aware_shift.yaml
+s1011_B2_r1.00_lethal_vis_shift	1011	results/batches/quick_lethal_vis_s1011/conditions/B2_r1.00_lethal.yaml	results/batches/quick_lethal_vis_shift_s1011/seed_s1011_fleet_aware_shift.yaml
+s1011_B2_r1.20_lethal_vis_shift	1011	results/batches/quick_lethal_vis_s1011/conditions/B2_r1.20_lethal.yaml	results/batches/quick_lethal_vis_shift_s1011/seed_s1011_fleet_aware_shift.yaml
+s1011_B2_r1.40_lethal_vis_shift	1011	results/batches/quick_lethal_vis_s1011/conditions/B2_r1.40_lethal.yaml	results/batches/quick_lethal_vis_shift_s1011/seed_s1011_fleet_aware_shift.yaml
+s1011_B2_r1.60_lethal_vis_shift	1011	results/batches/quick_lethal_vis_s1011/conditions/B2_r1.60_lethal.yaml	results/batches/quick_lethal_vis_shift_s1011/seed_s1011_fleet_aware_shift.yaml

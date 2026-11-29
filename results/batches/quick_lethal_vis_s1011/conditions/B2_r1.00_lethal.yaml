@@ -1,0 +1,15 @@
+# quick_lethal_s1011 (2026-11-29, user request): static circle 1.00 m, Comfort Space painted as
+# 100 (lethal, impassable) in the costmap. Only comfort_space changes; Nav2 / DWB / missions /
+# collision_monitor / buffer 0.10 come from the seed config. mask_value stays 98 so the DWB critic
+# scales derived from it are identical to every earlier run.
+scenario:
+  name: quick_lethal_B2_r1.00
+  label: B2 static circle 1.00 m, lethal Comfort Space (seed 1011 single run)
+comfort_space:
+  policy: static
+  static_radius: 1.00
+  aisle_scaling:
+    enabled: false
+    scale: 1.0
+  costmap:
+    lethal: true
