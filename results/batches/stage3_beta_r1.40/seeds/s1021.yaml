@@ -1,0 +1,10 @@
+# Stage 3 seed 1021: stage23_900 seed config unchanged + AMR-AMR awareness + recovery Wait 1 s + start at 25 s sim.
+base: configs/final_nav2only_stage23_900/generated/stage3/seeds/s1021.yaml
+fleet_awareness:
+  enabled: true
+  margin_m: 0.1
+  rate_hz: 10.0
+nav2:
+  navigate_to_pose_bt_xml: configs/nav2/bt/navigate_to_pose_w_replanning_and_recovery_wait1s.xml
+navigation:
+  trial_start_sim_time: 25.0

@@ -1,0 +1,40 @@
+# Stage 3 (2026-11-29): beta x Stage 2 lower-bound extents (1.4 m template; engaged a0.5, stationary a0.4, moving a0.5). Cost 98 (default, not lethal).
+scenario:
+  name: stage3_beta2.0
+  label: beta 2.0 x Stage 2 lower bound (stat F1.400 S1.225 R1.050 stat F0.853 S0.960
+    R1.120 movi F1.400 S1.050 R1.050)
+comfort_space:
+  policy: state_directional
+  directional:
+    station_engaged:
+      front_m: 1.4
+      side_m: 1.225
+      rear_m: 1.05
+      heading_source: body
+    stationary:
+      front_m: 0.853334
+      side_m: 0.96
+      rear_m: 1.12
+      heading_source: body
+    moving:
+      heading_source: velocity
+      heading_min_speed_mps: 0.1
+      speed_mapping:
+        front:
+          intercept_m: 1.4
+          gain_s: 0.0
+          min_m: 1.4
+          max_m: 1.4
+        side:
+          intercept_m: 1.05
+          gain_s: 0.0
+          min_m: 1.05
+          max_m: 1.05
+        rear:
+          intercept_m: 1.05
+          gain_s: 0.0
+          min_m: 1.05
+          max_m: 1.05
+  aisle_scaling:
+    enabled: false
+    scale: 1.0
