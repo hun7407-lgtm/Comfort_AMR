@@ -1,0 +1,13 @@
+a0.00 SUCCESS contact 0.0 safety 0.0 d_cc 0.941  C 6.12  walker_y 1.02 amr_y 0.10
+a0.10 SUCCESS contact 0.0 safety 0.0 d_cc 0.885  C 5.94  walker_y 1.03 amr_y 0.15
+a0.20 SUCCESS contact 0.0 safety 0.0 d_cc 0.925  C 6.07  walker_y 1.03 amr_y 0.12
+a0.30 SUCCESS contact 0.0 safety 0.0 d_cc 0.876  C 5.91  walker_y 1.02 amr_y 0.17
+a0.40 SUCCESS contact 0.0 safety 0.0 d_cc 0.976  C 6.21  walker_y 1.02 amr_y 0.07
+a0.50 SUCCESS contact 0.0 safety 0.0 d_cc 0.944  C 6.13  walker_y 1.03 amr_y 0.10
+a0.60 SUCCESS contact 0.0 safety 0.0 d_cc 1.025  C 6.32  walker_y 1.02 amr_y 0.01
+a0.70 SUCCESS contact 0.0 safety 0.08 d_cc 0.979  C 6.22  walker_y 1.02 amr_y 0.06
+a0.80 SUCCESS contact 0.0 safety 0.0 d_cc 1.067  C 6.40  walker_y 1.02 amr_y -0.03
+a0.90 SUCCESS contact 0.0 safety 0.0 d_cc 1.083  C 6.43  walker_y 1.02 amr_y -0.06
+a1.00 SUCCESS contact 0.0 safety 0.0 d_cc 1.189  C 6.56  walker_y 1.02 amr_y -0.17
+
+[exited with code 0]

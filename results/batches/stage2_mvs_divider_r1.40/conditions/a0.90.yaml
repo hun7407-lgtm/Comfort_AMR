@@ -1,0 +1,40 @@
+# min_radius 0.05 (Comfort Space floor only, not the safety layer) so alpha 0.1-0.2 are not clipped.
+scenario:
+  name: stage2_mvs_a0.90
+  label: alpha 0.90 of R_ref 1.40 (moving F1.260 S0.945 R0.945)
+comfort_space:
+  policy: state_directional
+  directional:
+    station_engaged:
+      front_m: 1.26
+      side_m: 1.1025
+      rear_m: 0.945
+      heading_source: body
+    stationary:
+      front_m: 0.96
+      side_m: 1.08
+      rear_m: 1.26
+      heading_source: body
+    moving:
+      heading_source: velocity
+      heading_min_speed_mps: 0.1
+      speed_mapping:
+        front:
+          intercept_m: 1.26
+          gain_s: 0.0
+          min_m: 1.26
+          max_m: 1.26
+        side:
+          intercept_m: 0.945
+          gain_s: 0.0
+          min_m: 0.945
+          max_m: 0.945
+        rear:
+          intercept_m: 0.945
+          gain_s: 0.0
+          min_m: 0.945
+          max_m: 0.945
+  min_radius: 0.05
+  aisle_scaling:
+    enabled: false
+    scale: 1.0

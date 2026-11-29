@@ -1,0 +1,24 @@
+{
+ "trial_id": "MV-S_a0.70",
+ "seed": 1,
+ "condition": "results/batches/stage2_mvs_divider_r1.40/conditions/a0.70.yaml",
+ "config": "results/batches/stage2_mvs_divider_r1.40/env_MV-S.yaml",
+ "commit": "07f94c0",
+ "result": "SUCCESS",
+ "infra_failure": null,
+ "fleet": {},
+ "attempts": [
+  {
+   "attempt": 1,
+   "wall_s": 212,
+   "infra_failure": "did not activate"
+  },
+  {
+   "attempt": 2,
+   "wall_s": 68,
+   "infra_failure": null
+  }
+ ],
+ "wall_s": 280,
+ "finished": "2026-11-29T20:22:08"
+}

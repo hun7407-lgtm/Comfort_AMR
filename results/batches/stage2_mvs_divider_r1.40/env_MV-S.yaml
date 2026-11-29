@@ -1,0 +1,71 @@
+# Stage 2 supplement, moving side pass (2026-11-29, user request). Physical layout identical for every alpha.
+base: configs/common.yaml
+scenario_meta:
+  scenario_id: stage2_MV-S_divider
+  stage: Stage 2 supplement (moving, side pass)
+  label: Counter-walking side pass, walker lane y=+0.9, AMR lane y=+0.2, map-only
+    divider y=+0.6 (walker does not avoid)
+  seed: 1
+  human_count: 1
+  amr_count: 1
+  aisle_width_m: 3.0
+corridor:
+  width: 3.0
+  length: 16.0
+  center:
+  - 0.0
+  - 0.0
+  nav_only_walls:
+  - - -8.0
+    - 0.575
+    - 8.0
+    - 0.625
+humans:
+  a:
+    position:
+    - 7.0
+    - 0.9
+    state: moving
+    route:
+    - - -7.0
+      - 0.9
+    avoid_robot: false
+  b:
+    enabled: false
+  c:
+    enabled: false
+navigation:
+  start:
+  - -5.5
+  - 0.2
+  goal:
+  - 5.5
+  - 0.2
+  collision_monitor:
+    enabled: true
+  trial_start_sim_time: 25.0
+stations:
+  a:
+    enabled: false
+  b:
+    enabled: false
+fleet:
+  enabled: false
+control:
+  mode: nav2_only
+comfort_space:
+  costmap:
+    buffer_width: 0.1
+  yield:
+    enabled: false
+    evade:
+      enabled: false
+recovery:
+  backoff:
+    enabled: false
+  off_lane:
+    enabled: false
+traffic_rule:
+  enabled: false
+recording:
+  version: stage2_mvs_divider

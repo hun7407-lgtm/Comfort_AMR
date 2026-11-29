@@ -1,0 +1,13 @@
+# stage2_mvs_divider_r1.40: moving side pass, alpha 0-1.0, one run each
+# trial_id	repeat	condition	config
+MV-S_a0.00	1	results/batches/stage2_mvs_divider_r1.40/conditions/a0.00.yaml	results/batches/stage2_mvs_divider_r1.40/env_MV-S.yaml
+MV-S_a0.10	1	results/batches/stage2_mvs_divider_r1.40/conditions/a0.10.yaml	results/batches/stage2_mvs_divider_r1.40/env_MV-S.yaml
+MV-S_a0.20	1	results/batches/stage2_mvs_divider_r1.40/conditions/a0.20.yaml	results/batches/stage2_mvs_divider_r1.40/env_MV-S.yaml
+MV-S_a0.30	1	results/batches/stage2_mvs_divider_r1.40/conditions/a0.30.yaml	results/batches/stage2_mvs_divider_r1.40/env_MV-S.yaml
+MV-S_a0.40	1	results/batches/stage2_mvs_divider_r1.40/conditions/a0.40.yaml	results/batches/stage2_mvs_divider_r1.40/env_MV-S.yaml
+MV-S_a0.50	1	results/batches/stage2_mvs_divider_r1.40/conditions/a0.50.yaml	results/batches/stage2_mvs_divider_r1.40/env_MV-S.yaml
+MV-S_a0.60	1	results/batches/stage2_mvs_divider_r1.40/conditions/a0.60.yaml	results/batches/stage2_mvs_divider_r1.40/env_MV-S.yaml
+MV-S_a0.70	1	results/batches/stage2_mvs_divider_r1.40/conditions/a0.70.yaml	results/batches/stage2_mvs_divider_r1.40/env_MV-S.yaml
+MV-S_a0.80	1	results/batches/stage2_mvs_divider_r1.40/conditions/a0.80.yaml	results/batches/stage2_mvs_divider_r1.40/env_MV-S.yaml
+MV-S_a0.90	1	results/batches/stage2_mvs_divider_r1.40/conditions/a0.90.yaml	results/batches/stage2_mvs_divider_r1.40/env_MV-S.yaml
+MV-S_a1.00	1	results/batches/stage2_mvs_divider_r1.40/conditions/a1.00.yaml	results/batches/stage2_mvs_divider_r1.40/env_MV-S.yaml

@@ -309,6 +309,15 @@ def main() -> int:
 
     fill_rect(bounds.x_min, bounds.y_min, bounds.x_max, bounds.y_max, FREE)
 
+    # Map-only walls (opt-in, `corridor.nav_only_walls: [[x0, y0, x1, y1], ...]`):
+    # painted into the Nav2 map ONLY. The simulator never reads them, so they
+    # are not in the scene, not in the camera and not seen by the LiDAR; Nav2
+    # plans and controls as if they were there. Used for the Stage 2 moving
+    # context to keep the AMR out of the walker's lane (user request 2026-11-29).
+    for w in (cfg["corridor"].get("nav_only_walls") or []):
+        x0, y0, x1, y1 = (float(v) for v in w)
+        fill_rect(min(x0, x1), min(y0, y1), max(x0, x1), max(y0, y1), OCCUPIED)
+
     stations = cfg["stations"]
     sx, sy, _ = (float(v) for v in stations["size"])
     for key in placed_entries(stations):
