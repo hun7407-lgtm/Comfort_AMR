@@ -1,0 +1,10 @@
+# Stage 3 candidate seed 3099 (CROSSING): generated like stage23_900 + AMR awareness, recovery Wait 1 s, start 25 s (same overlay as stage3_beta_r1.40)
+base: results/batches/stage3_seed_screen/gen/s3099.yaml
+fleet_awareness:
+  enabled: true
+  margin_m: 0.1
+  rate_hz: 10.0
+nav2:
+  navigate_to_pose_bt_xml: configs/nav2/bt/navigate_to_pose_w_replanning_and_recovery_wait1s.xml
+navigation:
+  trial_start_sim_time: 25.0

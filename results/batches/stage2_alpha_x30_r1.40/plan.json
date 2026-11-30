@@ -1,0 +1,2444 @@
+{
+ "reference": {
+  "stationary": "N22a_B",
+  "station_engaged": "N22a_B",
+  "moving": "N22b_E1"
+ },
+ "criteria": {
+  "primary_target": 5.0,
+  "sensitivity_targets": [
+   4.5,
+   5.5
+  ],
+  "joint_min": 0.8,
+  "nav_min": 0.8,
+  "joint_min_sensitivity": 0.9,
+  "min_distance_response_m": 0.1,
+  "reference_speed_tolerance_mps": 0.1
+ },
+ "references": [
+  "N22a_B: Neggers et al. 2022, Int J Soc Robot 14:561, Table 1, study B (AGV) (standing still, robot 0.35 m/s); right a0 5.39 sigma 46.14 cm, front a0 5.62 sigma 44.13 cm, left a0 5.39 sigma 47.21 cm, back a0 4.58 sigma 39.11 cm",
+  "N22a_A: Neggers et al. 2022, Int J Soc Robot 14:561, Table 1, study A (Pepper) (standing still, robot 0.35 m/s); right a0 6.15 sigma 47.25 cm, front a0 6.15 sigma 41.51 cm, left a0 6.04 sigma 49.52 cm, back a0 3.92 sigma 35.65 cm",
+  "N22b_E1: Neggers et al. 2022, Front Robot AI 9:915972, Exp. 1, Table 2 (eta = 0) (walking, passed head-on, robot 0.35 m/s); right a0 5.71 sigma 44.2 cm, front a0 5.71 sigma 44.2 cm, left a0 5.71 sigma 44.2 cm, back a0 5.71 sigma 44.2 cm"
+ ],
+ "amr_half_length_m": 0.35,
+ "amr_half_width_m": 0.24,
+ "human_radius_m": 0.25,
+ "moving_reference_speed_mps": 1.0,
+ "control_mode": "nav2_only",
+ "version": "stage2_alpha_x30_r1.40",
+ "phase": "x30",
+ "stage": 2,
+ "anchor_m": 1.4,
+ "templates_1.40": {
+  "station_engaged": [
+   1.4,
+   1.225,
+   1.05
+  ],
+  "stationary": [
+   1.0666666666666664,
+   1.2,
+   1.4
+  ],
+  "moving": [
+   1.4,
+   1.05,
+   1.05
+  ]
+ },
+ "min_radius_m": 0.05,
+ "extents_by_alpha": {
+  "0.00": {
+   "station_engaged": {
+    "front": 0.0,
+    "side": 0.0,
+    "rear": 0.0
+   },
+   "stationary": {
+    "front": 0.0,
+    "side": 0.0,
+    "rear": 0.0
+   },
+   "moving": {
+    "front": 0.0,
+    "side": 0.0,
+    "rear": 0.0
+   }
+  },
+  "0.10": {
+   "station_engaged": {
+    "front": 0.13999999999999999,
+    "side": 0.12250000000000001,
+    "rear": 0.10500000000000001
+   },
+   "stationary": {
+    "front": 0.10666666666666665,
+    "side": 0.12,
+    "rear": 0.13999999999999999
+   },
+   "moving": {
+    "front": 0.13999999999999999,
+    "side": 0.10500000000000001,
+    "rear": 0.10500000000000001
+   }
+  },
+  "0.20": {
+   "station_engaged": {
+    "front": 0.27999999999999997,
+    "side": 0.24500000000000002,
+    "rear": 0.21000000000000002
+   },
+   "stationary": {
+    "front": 0.2133333333333333,
+    "side": 0.24,
+    "rear": 0.27999999999999997
+   },
+   "moving": {
+    "front": 0.27999999999999997,
+    "side": 0.21000000000000002,
+    "rear": 0.21000000000000002
+   }
+  },
+  "0.30": {
+   "station_engaged": {
+    "front": 0.42,
+    "side": 0.3675,
+    "rear": 0.315
+   },
+   "stationary": {
+    "front": 0.3199999999999999,
+    "side": 0.36,
+    "rear": 0.42
+   },
+   "moving": {
+    "front": 0.42,
+    "side": 0.315,
+    "rear": 0.315
+   }
+  },
+  "0.40": {
+   "station_engaged": {
+    "front": 0.5599999999999999,
+    "side": 0.49000000000000005,
+    "rear": 0.42000000000000004
+   },
+   "stationary": {
+    "front": 0.4266666666666666,
+    "side": 0.48,
+    "rear": 0.5599999999999999
+   },
+   "moving": {
+    "front": 0.5599999999999999,
+    "side": 0.42000000000000004,
+    "rear": 0.42000000000000004
+   }
+  },
+  "0.50": {
+   "station_engaged": {
+    "front": 0.7,
+    "side": 0.6125,
+    "rear": 0.525
+   },
+   "stationary": {
+    "front": 0.5333333333333332,
+    "side": 0.6,
+    "rear": 0.7
+   },
+   "moving": {
+    "front": 0.7,
+    "side": 0.525,
+    "rear": 0.525
+   }
+  },
+  "0.60": {
+   "station_engaged": {
+    "front": 0.84,
+    "side": 0.735,
+    "rear": 0.63
+   },
+   "stationary": {
+    "front": 0.6399999999999998,
+    "side": 0.72,
+    "rear": 0.84
+   },
+   "moving": {
+    "front": 0.84,
+    "side": 0.63,
+    "rear": 0.63
+   }
+  },
+  "0.70": {
+   "station_engaged": {
+    "front": 0.9799999999999999,
+    "side": 0.8575,
+    "rear": 0.735
+   },
+   "stationary": {
+    "front": 0.7466666666666665,
+    "side": 0.84,
+    "rear": 0.9799999999999999
+   },
+   "moving": {
+    "front": 0.9799999999999999,
+    "side": 0.735,
+    "rear": 0.735
+   }
+  },
+  "0.80": {
+   "station_engaged": {
+    "front": 1.1199999999999999,
+    "side": 0.9800000000000001,
+    "rear": 0.8400000000000001
+   },
+   "stationary": {
+    "front": 0.8533333333333332,
+    "side": 0.96,
+    "rear": 1.1199999999999999
+   },
+   "moving": {
+    "front": 1.1199999999999999,
+    "side": 0.8400000000000001,
+    "rear": 0.8400000000000001
+   }
+  },
+  "0.90": {
+   "station_engaged": {
+    "front": 1.26,
+    "side": 1.1025,
+    "rear": 0.9450000000000001
+   },
+   "stationary": {
+    "front": 0.9599999999999999,
+    "side": 1.08,
+    "rear": 1.26
+   },
+   "moving": {
+    "front": 1.26,
+    "side": 0.9450000000000001,
+    "rear": 0.9450000000000001
+   }
+  },
+  "1.00": {
+   "station_engaged": {
+    "front": 1.4,
+    "side": 1.225,
+    "rear": 1.05
+   },
+   "stationary": {
+    "front": 1.0666666666666664,
+    "side": 1.2,
+    "rear": 1.4
+   },
+   "moving": {
+    "front": 1.4,
+    "side": 1.05,
+    "rear": 1.05
+   }
+  }
+ },
+ "templates_raw": {
+  "station_engaged": {
+   "front": 1.4,
+   "side": 1.225,
+   "rear": 1.05
+  },
+  "stationary": {
+   "front": 1.0666666666666664,
+   "side": 1.2,
+   "rear": 1.4
+  },
+  "moving": {
+   "front": 1.4,
+   "side": 1.05,
+   "rear": 1.05
+  }
+ },
+ "templates_normalised": {
+  "station_engaged": {
+   "front": 1.4,
+   "side": 1.225,
+   "rear": 1.05
+  },
+  "stationary": {
+   "front": 1.0666666666666664,
+   "side": 1.2,
+   "rear": 1.4
+  },
+  "moving": {
+   "front": 1.4,
+   "side": 1.05,
+   "rear": 1.05
+  }
+ },
+ "scenarios": {
+  "EN-R": {
+   "state": "station_engaged",
+   "context": "c1",
+   "intended_sector": "rear",
+   "primary": true,
+   "label": "Worker at a real workstation (box on the +y wall), AMR passes behind (stationary-reference TRANSFER)",
+   "status": "RUN",
+   "run_conditions": [
+    "a0.0",
+    "a0.1",
+    "a0.2",
+    "a0.3",
+    "a0.4",
+    "a0.5",
+    "a0.6",
+    "a0.7",
+    "a0.8",
+    "a0.9",
+    "a1.0"
+   ]
+  },
+  "ST-F": {
+   "state": "stationary",
+   "context": "c3",
+   "intended_sector": "front",
+   "primary": true,
+   "label": "Standing person, AMR passes in front",
+   "status": "RUN",
+   "run_conditions": [
+    "a0.0",
+    "a0.1",
+    "a0.2",
+    "a0.3",
+    "a0.4",
+    "a0.5",
+    "a0.6",
+    "a0.7",
+    "a0.8",
+    "a0.9",
+    "a1.0"
+   ]
+  },
+  "MV-S": {
+   "state": "moving",
+   "context": null,
+   "intended_sector": "side",
+   "primary": true,
+   "label": "Counter-walking side pass, walker lane +0.5 m, map-only divider (walker does not avoid)",
+   "status": "RUN",
+   "run_conditions": [
+    "a0.0",
+    "a0.1",
+    "a0.2",
+    "a0.3",
+    "a0.4",
+    "a0.5",
+    "a0.6",
+    "a0.7",
+    "a0.8",
+    "a0.9",
+    "a1.0"
+   ]
+  }
+ },
+ "geometries": {
+  "EN-R_s001": {
+   "scenario": "EN-R",
+   "geometry": "w2.60",
+   "seed": 1,
+   "width_m": 2.6,
+   "facing_deg": 92.248,
+   "jitter": {
+    "person_x": 0.1815,
+    "facing_deg": 2.2482,
+    "path_offset": 0.0145,
+    "start_x": 0.1036
+   },
+   "station": {
+    "position": [
+     0.1815,
+     1.075
+    ]
+   },
+   "start": [
+    -4.8964,
+    0.2355
+   ],
+   "goal": [
+    5.1036,
+    0.2355
+   ],
+   "person": {
+    "position": [
+     0.1815,
+     0.55
+    ],
+    "state": "station_engaged",
+    "facing_deg": 92.248
+   },
+   "physical_signature": "a3bdf0c6cd2deabf"
+  },
+  "ST-F_s001": {
+   "scenario": "ST-F",
+   "geometry": "w2.60",
+   "seed": 1,
+   "width_m": 2.6,
+   "facing_deg": -88.401,
+   "jitter": {
+    "person_x": 0.0112,
+    "facing_deg": 1.5991,
+    "path_offset": -0.0269,
+    "start_x": 0.0309
+   },
+   "station": null,
+   "start": [
+    -4.9691,
+    0.5269
+   ],
+   "goal": [
+    5.0309,
+    0.5269
+   ],
+   "person": {
+    "position": [
+     0.0112,
+     0.8
+    ],
+    "state": "stationary",
+    "facing_deg": -88.401
+   },
+   "physical_signature": "7c7a4da0d8d2c4f6"
+  },
+  "EN-R_s002": {
+   "scenario": "EN-R",
+   "geometry": "w2.60",
+   "seed": 2,
+   "width_m": 2.6,
+   "facing_deg": 89.864,
+   "jitter": {
+    "person_x": 0.285,
+    "facing_deg": -0.1363,
+    "path_offset": 0.0267,
+    "start_x": 0.1609
+   },
+   "station": {
+    "position": [
+     0.285,
+     1.075
+    ]
+   },
+   "start": [
+    -4.8391,
+    0.2233
+   ],
+   "goal": [
+    5.1609,
+    0.2233
+   ],
+   "person": {
+    "position": [
+     0.285,
+     0.55
+    ],
+    "state": "station_engaged",
+    "facing_deg": 89.864
+   },
+   "physical_signature": "68c0587859d10566"
+  },
+  "ST-F_s002": {
+   "scenario": "ST-F",
+   "geometry": "w2.60",
+   "seed": 2,
+   "width_m": 2.6,
+   "facing_deg": -94.903,
+   "jitter": {
+    "person_x": -0.0807,
+    "facing_deg": -4.903,
+    "path_offset": -0.0138,
+    "start_x": -0.0017
+   },
+   "station": null,
+   "start": [
+    -5.0017,
+    0.5138
+   ],
+   "goal": [
+    4.9983,
+    0.5138
+   ],
+   "person": {
+    "position": [
+     -0.0807,
+     0.8
+    ],
+    "state": "stationary",
+    "facing_deg": -94.903
+   },
+   "physical_signature": "30d72469f88d78b9"
+  },
+  "EN-R_s003": {
+   "scenario": "EN-R",
+   "geometry": "w2.60",
+   "seed": 3,
+   "width_m": 2.6,
+   "facing_deg": 86.416,
+   "jitter": {
+    "person_x": -0.199,
+    "facing_deg": -3.5842,
+    "path_offset": -0.027,
+    "start_x": 0.0686
+   },
+   "station": {
+    "position": [
+     -0.199,
+     1.075
+    ]
+   },
+   "start": [
+    -4.9314,
+    0.277
+   ],
+   "goal": [
+    5.0686,
+    0.277
+   ],
+   "person": {
+    "position": [
+     -0.199,
+     0.55
+    ],
+    "state": "station_engaged",
+    "facing_deg": 86.416
+   },
+   "physical_signature": "f48f579a9600b8d0"
+  },
+  "ST-F_s003": {
+   "scenario": "ST-F",
+   "geometry": "w2.60",
+   "seed": 3,
+   "width_m": 2.6,
+   "facing_deg": -90.183,
+   "jitter": {
+    "person_x": -0.2232,
+    "facing_deg": -0.1829,
+    "path_offset": -0.0149,
+    "start_x": -0.0173
+   },
+   "station": null,
+   "start": [
+    -5.0173,
+    0.5149
+   ],
+   "goal": [
+    4.9827,
+    0.5149
+   ],
+   "person": {
+    "position": [
+     -0.2232,
+     0.8
+    ],
+    "state": "stationary",
+    "facing_deg": -90.183
+   },
+   "physical_signature": "224f7999477ae81d"
+  },
+  "EN-R_s004": {
+   "scenario": "EN-R",
+   "geometry": "w2.60",
+   "seed": 4,
+   "width_m": 2.6,
+   "facing_deg": 90.976,
+   "jitter": {
+    "person_x": -0.0709,
+    "facing_deg": 0.9755,
+    "path_offset": 0.005,
+    "start_x": -0.127
+   },
+   "station": {
+    "position": [
+     -0.0709,
+     1.075
+    ]
+   },
+   "start": [
+    -5.127,
+    0.245
+   ],
+   "goal": [
+    4.873,
+    0.245
+   ],
+   "person": {
+    "position": [
+     -0.0709,
+     0.55
+    ],
+    "state": "station_engaged",
+    "facing_deg": 90.976
+   },
+   "physical_signature": "c5c0e80fc3896c5d"
+  },
+  "ST-F_s004": {
+   "scenario": "ST-F",
+   "geometry": "w2.60",
+   "seed": 4,
+   "width_m": 2.6,
+   "facing_deg": -86.346,
+   "jitter": {
+    "person_x": -0.0093,
+    "facing_deg": 3.6538,
+    "path_offset": -0.0045,
+    "start_x": 0.1325
+   },
+   "station": null,
+   "start": [
+    -4.8675,
+    0.5045
+   ],
+   "goal": [
+    5.1325,
+    0.5045
+   ],
+   "person": {
+    "position": [
+     -0.0093,
+     0.8
+    ],
+    "state": "stationary",
+    "facing_deg": -86.346
+   },
+   "physical_signature": "88eb40b0bd07cd55"
+  },
+  "EN-R_s005": {
+   "scenario": "EN-R",
+   "geometry": "w2.60",
+   "seed": 5,
+   "width_m": 2.6,
+   "facing_deg": 91.222,
+   "jitter": {
+    "person_x": -0.2337,
+    "facing_deg": 1.222,
+    "path_offset": -0.013,
+    "start_x": 0.1571
+   },
+   "station": {
+    "position": [
+     -0.2337,
+     1.075
+    ]
+   },
+   "start": [
+    -4.8429,
+    0.263
+   ],
+   "goal": [
+    5.1571,
+    0.263
+   ],
+   "person": {
+    "position": [
+     -0.2337,
+     0.55
+    ],
+    "state": "station_engaged",
+    "facing_deg": 91.222
+   },
+   "physical_signature": "5a074b1375c06575"
+  },
+  "ST-F_s005": {
+   "scenario": "ST-F",
+   "geometry": "w2.60",
+   "seed": 5,
+   "width_m": 2.6,
+   "facing_deg": -90.831,
+   "jitter": {
+    "person_x": -0.0668,
+    "facing_deg": -0.8314,
+    "path_offset": 0.0072,
+    "start_x": 0.0941
+   },
+   "station": null,
+   "start": [
+    -4.9059,
+    0.4928
+   ],
+   "goal": [
+    5.0941,
+    0.4928
+   ],
+   "person": {
+    "position": [
+     -0.0668,
+     0.8
+    ],
+    "state": "stationary",
+    "facing_deg": -90.831
+   },
+   "physical_signature": "9b3665fbc2ca0134"
+  },
+  "EN-R_s006": {
+   "scenario": "EN-R",
+   "geometry": "w2.60",
+   "seed": 6,
+   "width_m": 2.6,
+   "facing_deg": 92.202,
+   "jitter": {
+    "person_x": -0.1918,
+    "facing_deg": 2.2016,
+    "path_offset": -0.0279,
+    "start_x": 0.0155
+   },
+   "station": {
+    "position": [
+     -0.1918,
+     1.075
+    ]
+   },
+   "start": [
+    -4.9845,
+    0.2779
+   ],
+   "goal": [
+    5.0155,
+    0.2779
+   ],
+   "person": {
+    "position": [
+     -0.1918,
+     0.55
+    ],
+    "state": "station_engaged",
+    "facing_deg": 92.202
+   },
+   "physical_signature": "5c572d9a23c6538b"
+  },
+  "ST-F_s006": {
+   "scenario": "ST-F",
+   "geometry": "w2.60",
+   "seed": 6,
+   "width_m": 2.6,
+   "facing_deg": -94.243,
+   "jitter": {
+    "person_x": -0.0574,
+    "facing_deg": -4.2431,
+    "path_offset": -0.0059,
+    "start_x": -0.0282
+   },
+   "station": null,
+   "start": [
+    -5.0282,
+    0.5059
+   ],
+   "goal": [
+    4.9718,
+    0.5059
+   ],
+   "person": {
+    "position": [
+     -0.0574,
+     0.8
+    ],
+    "state": "stationary",
+    "facing_deg": -94.243
+   },
+   "physical_signature": "3e959c07b9325f96"
+  },
+  "EN-R_s007": {
+   "scenario": "EN-R",
+   "geometry": "w2.60",
+   "seed": 7,
+   "width_m": 2.6,
+   "facing_deg": 88.139,
+   "jitter": {
+    "person_x": -0.1724,
+    "facing_deg": -1.8607,
+    "path_offset": 0.0263,
+    "start_x": -0.1111
+   },
+   "station": {
+    "position": [
+     -0.1724,
+     1.075
+    ]
+   },
+   "start": [
+    -5.1111,
+    0.2237
+   ],
+   "goal": [
+    4.8889,
+    0.2237
+   ],
+   "person": {
+    "position": [
+     -0.1724,
+     0.55
+    ],
+    "state": "station_engaged",
+    "facing_deg": 88.139
+   },
+   "physical_signature": "f12b86ceeebe09d2"
+  },
+  "ST-F_s007": {
+   "scenario": "ST-F",
+   "geometry": "w2.60",
+   "seed": 7,
+   "width_m": 2.6,
+   "facing_deg": -94.902,
+   "jitter": {
+    "person_x": 0.0656,
+    "facing_deg": -4.9025,
+    "path_offset": -0.0015,
+    "start_x": 0.1485
+   },
+   "station": null,
+   "start": [
+    -4.8515,
+    0.5015
+   ],
+   "goal": [
+    5.1485,
+    0.5015
+   ],
+   "person": {
+    "position": [
+     0.0656,
+     0.8
+    ],
+    "state": "stationary",
+    "facing_deg": -94.902
+   },
+   "physical_signature": "a61b729e72ffbdd1"
+  },
+  "EN-R_s008": {
+   "scenario": "EN-R",
+   "geometry": "w2.60",
+   "seed": 8,
+   "width_m": 2.6,
+   "facing_deg": 90.376,
+   "jitter": {
+    "person_x": -0.0313,
+    "facing_deg": 0.3758,
+    "path_offset": -0.0198,
+    "start_x": 0.0257
+   },
+   "station": {
+    "position": [
+     -0.0313,
+     1.075
+    ]
+   },
+   "start": [
+    -4.9743,
+    0.2698
+   ],
+   "goal": [
+    5.0257,
+    0.2698
+   ],
+   "person": {
+    "position": [
+     -0.0313,
+     0.55
+    ],
+    "state": "station_engaged",
+    "facing_deg": 90.376
+   },
+   "physical_signature": "65b3bbc7536d75ce"
+  },
+  "ST-F_s008": {
+   "scenario": "ST-F",
+   "geometry": "w2.60",
+   "seed": 8,
+   "width_m": 2.6,
+   "facing_deg": -86.781,
+   "jitter": {
+    "person_x": 0.2211,
+    "facing_deg": 3.2193,
+    "path_offset": -0.0127,
+    "start_x": 0.1505
+   },
+   "station": null,
+   "start": [
+    -4.8495,
+    0.5127
+   ],
+   "goal": [
+    5.1505,
+    0.5127
+   ],
+   "person": {
+    "position": [
+     0.2211,
+     0.8
+    ],
+    "state": "stationary",
+    "facing_deg": -86.781
+   },
+   "physical_signature": "7d9231c8d00d4830"
+  },
+  "EN-R_s009": {
+   "scenario": "EN-R",
+   "geometry": "w2.60",
+   "seed": 9,
+   "width_m": 2.6,
+   "facing_deg": 94.288,
+   "jitter": {
+    "person_x": 0.0461,
+    "facing_deg": 4.2876,
+    "path_offset": 0.0145,
+    "start_x": 0.0991
+   },
+   "station": {
+    "position": [
+     0.0461,
+     1.075
+    ]
+   },
+   "start": [
+    -4.9009,
+    0.2355
+   ],
+   "goal": [
+    5.0991,
+    0.2355
+   ],
+   "person": {
+    "position": [
+     0.0461,
+     0.55
+    ],
+    "state": "station_engaged",
+    "facing_deg": 94.288
+   },
+   "physical_signature": "8ee43980c51bc1d4"
+  },
+  "ST-F_s009": {
+   "scenario": "ST-F",
+   "geometry": "w2.60",
+   "seed": 9,
+   "width_m": 2.6,
+   "facing_deg": -90.784,
+   "jitter": {
+    "person_x": 0.1134,
+    "facing_deg": -0.7843,
+    "path_offset": -0.0001,
+    "start_x": -0.0567
+   },
+   "station": null,
+   "start": [
+    -5.0567,
+    0.5001
+   ],
+   "goal": [
+    4.9433,
+    0.5001
+   ],
+   "person": {
+    "position": [
+     0.1134,
+     0.8
+    ],
+    "state": "stationary",
+    "facing_deg": -90.784
+   },
+   "physical_signature": "f43afa0179e48ac7"
+  },
+  "EN-R_s010": {
+   "scenario": "EN-R",
+   "geometry": "w2.60",
+   "seed": 10,
+   "width_m": 2.6,
+   "facing_deg": 92.385,
+   "jitter": {
+    "person_x": 0.2548,
+    "facing_deg": 2.385,
+    "path_offset": -0.0141,
+    "start_x": 0.1082
+   },
+   "station": {
+    "position": [
+     0.2548,
+     1.075
+    ]
+   },
+   "start": [
+    -4.8918,
+    0.2641
+   ],
+   "goal": [
+    5.1082,
+    0.2641
+   ],
+   "person": {
+    "position": [
+     0.2548,
+     0.55
+    ],
+    "state": "station_engaged",
+    "facing_deg": 92.385
+   },
+   "physical_signature": "cfd2929c085e5b20"
+  },
+  "ST-F_s010": {
+   "scenario": "ST-F",
+   "geometry": "w2.60",
+   "seed": 10,
+   "width_m": 2.6,
+   "facing_deg": -91.644,
+   "jitter": {
+    "person_x": 0.204,
+    "facing_deg": -1.644,
+    "path_offset": 0.0193,
+    "start_x": 0.0676
+   },
+   "station": null,
+   "start": [
+    -4.9324,
+    0.4807
+   ],
+   "goal": [
+    5.0676,
+    0.4807
+   ],
+   "person": {
+    "position": [
+     0.204,
+     0.8
+    ],
+    "state": "stationary",
+    "facing_deg": -91.644
+   },
+   "physical_signature": "ff06796a55d97e87"
+  },
+  "EN-R_s011": {
+   "scenario": "EN-R",
+   "geometry": "w2.60",
+   "seed": 11,
+   "width_m": 2.6,
+   "facing_deg": 91.775,
+   "jitter": {
+    "person_x": -0.2572,
+    "facing_deg": 1.7751,
+    "path_offset": 0.0054,
+    "start_x": 0.1889
+   },
+   "station": {
+    "position": [
+     -0.2572,
+     1.075
+    ]
+   },
+   "start": [
+    -4.8111,
+    0.2446
+   ],
+   "goal": [
+    5.1889,
+    0.2446
+   ],
+   "person": {
+    "position": [
+     -0.2572,
+     0.55
+    ],
+    "state": "station_engaged",
+    "facing_deg": 91.775
+   },
+   "physical_signature": "5561ee78f6166ec6"
+  },
+  "ST-F_s011": {
+   "scenario": "ST-F",
+   "geometry": "w2.60",
+   "seed": 11,
+   "width_m": 2.6,
+   "facing_deg": -88.978,
+   "jitter": {
+    "person_x": -0.2474,
+    "facing_deg": 1.0215,
+    "path_offset": -0.0244,
+    "start_x": -0.0354
+   },
+   "station": null,
+   "start": [
+    -5.0354,
+    0.5244
+   ],
+   "goal": [
+    4.9646,
+    0.5244
+   ],
+   "person": {
+    "position": [
+     -0.2474,
+     0.8
+    ],
+    "state": "stationary",
+    "facing_deg": -88.978
+   },
+   "physical_signature": "a6157729b0a9ef82"
+  },
+  "EN-R_s012": {
+   "scenario": "EN-R",
+   "geometry": "w2.60",
+   "seed": 12,
+   "width_m": 2.6,
+   "facing_deg": 86.494,
+   "jitter": {
+    "person_x": 0.0589,
+    "facing_deg": -3.5056,
+    "path_offset": -0.0249,
+    "start_x": -0.0011
+   },
+   "station": {
+    "position": [
+     0.0589,
+     1.075
+    ]
+   },
+   "start": [
+    -5.0011,
+    0.2749
+   ],
+   "goal": [
+    4.9989,
+    0.2749
+   ],
+   "person": {
+    "position": [
+     0.0589,
+     0.55
+    ],
+    "state": "station_engaged",
+    "facing_deg": 86.494
+   },
+   "physical_signature": "b1753bcfd6e07a3d"
+  },
+  "ST-F_s012": {
+   "scenario": "ST-F",
+   "geometry": "w2.60",
+   "seed": 12,
+   "width_m": 2.6,
+   "facing_deg": -86.47,
+   "jitter": {
+    "person_x": -0.1802,
+    "facing_deg": 3.5296,
+    "path_offset": -0.0099,
+    "start_x": -0.0793
+   },
+   "station": null,
+   "start": [
+    -5.0793,
+    0.5099
+   ],
+   "goal": [
+    4.9207,
+    0.5099
+   ],
+   "person": {
+    "position": [
+     -0.1802,
+     0.8
+    ],
+    "state": "stationary",
+    "facing_deg": -86.47
+   },
+   "physical_signature": "57b46d1f25ab2495"
+  },
+  "EN-R_s013": {
+   "scenario": "EN-R",
+   "geometry": "w2.60",
+   "seed": 13,
+   "width_m": 2.6,
+   "facing_deg": 90.653,
+   "jitter": {
+    "person_x": 0.2108,
+    "facing_deg": 0.6526,
+    "path_offset": 0.0057,
+    "start_x": 0.1506
+   },
+   "station": {
+    "position": [
+     0.2108,
+     1.075
+    ]
+   },
+   "start": [
+    -4.8494,
+    0.2443
+   ],
+   "goal": [
+    5.1506,
+    0.2443
+   ],
+   "person": {
+    "position": [
+     0.2108,
+     0.55
+    ],
+    "state": "station_engaged",
+    "facing_deg": 90.653
+   },
+   "physical_signature": "e90957ad276bd076"
+  },
+  "ST-F_s013": {
+   "scenario": "ST-F",
+   "geometry": "w2.60",
+   "seed": 13,
+   "width_m": 2.6,
+   "facing_deg": -91.274,
+   "jitter": {
+    "person_x": -0.2959,
+    "facing_deg": -1.2735,
+    "path_offset": -0.0288,
+    "start_x": -0.1111
+   },
+   "station": null,
+   "start": [
+    -5.1111,
+    0.5288
+   ],
+   "goal": [
+    4.8889,
+    0.5288
+   ],
+   "person": {
+    "position": [
+     -0.2959,
+     0.8
+    ],
+    "state": "stationary",
+    "facing_deg": -91.274
+   },
+   "physical_signature": "5f7b5bc97d548943"
+  },
+  "EN-R_s014": {
+   "scenario": "EN-R",
+   "geometry": "w2.60",
+   "seed": 14,
+   "width_m": 2.6,
+   "facing_deg": 91.591,
+   "jitter": {
+    "person_x": -0.0651,
+    "facing_deg": 1.5907,
+    "path_offset": 0.024,
+    "start_x": -0.0931
+   },
+   "station": {
+    "position": [
+     -0.0651,
+     1.075
+    ]
+   },
+   "start": [
+    -5.0931,
+    0.226
+   ],
+   "goal": [
+    4.9069,
+    0.226
+   ],
+   "person": {
+    "position": [
+     -0.0651,
+     0.55
+    ],
+    "state": "station_engaged",
+    "facing_deg": 91.591
+   },
+   "physical_signature": "757dd7cca4536167"
+  },
+  "ST-F_s014": {
+   "scenario": "ST-F",
+   "geometry": "w2.60",
+   "seed": 14,
+   "width_m": 2.6,
+   "facing_deg": -92.761,
+   "jitter": {
+    "person_x": 0.097,
+    "facing_deg": -2.7613,
+    "path_offset": 0.0175,
+    "start_x": 0.0713
+   },
+   "station": null,
+   "start": [
+    -4.9287,
+    0.4825
+   ],
+   "goal": [
+    5.0713,
+    0.4825
+   ],
+   "person": {
+    "position": [
+     0.097,
+     0.8
+    ],
+    "state": "stationary",
+    "facing_deg": -92.761
+   },
+   "physical_signature": "63a55f5d6804e812"
+  },
+  "EN-R_s015": {
+   "scenario": "EN-R",
+   "geometry": "w2.60",
+   "seed": 15,
+   "width_m": 2.6,
+   "facing_deg": 93.622,
+   "jitter": {
+    "person_x": -0.1127,
+    "facing_deg": 3.6216,
+    "path_offset": 0.0159,
+    "start_x": 0.0304
+   },
+   "station": {
+    "position": [
+     -0.1127,
+     1.075
+    ]
+   },
+   "start": [
+    -4.9696,
+    0.2341
+   ],
+   "goal": [
+    5.0304,
+    0.2341
+   ],
+   "person": {
+    "position": [
+     -0.1127,
+     0.55
+    ],
+    "state": "station_engaged",
+    "facing_deg": 93.622
+   },
+   "physical_signature": "4b63d4ec5de86bb7"
+  },
+  "ST-F_s015": {
+   "scenario": "ST-F",
+   "geometry": "w2.60",
+   "seed": 15,
+   "width_m": 2.6,
+   "facing_deg": -94.247,
+   "jitter": {
+    "person_x": 0.2504,
+    "facing_deg": -4.247,
+    "path_offset": 0.023,
+    "start_x": 0.1154
+   },
+   "station": null,
+   "start": [
+    -4.8846,
+    0.477
+   ],
+   "goal": [
+    5.1154,
+    0.477
+   ],
+   "person": {
+    "position": [
+     0.2504,
+     0.8
+    ],
+    "state": "stationary",
+    "facing_deg": -94.247
+   },
+   "physical_signature": "7eaf3384b0191c8b"
+  },
+  "EN-R_s016": {
+   "scenario": "EN-R",
+   "geometry": "w2.60",
+   "seed": 16,
+   "width_m": 2.6,
+   "facing_deg": 90.66,
+   "jitter": {
+    "person_x": -0.03,
+    "facing_deg": 0.66,
+    "path_offset": 0.02,
+    "start_x": -0.0968
+   },
+   "station": {
+    "position": [
+     -0.03,
+     1.075
+    ]
+   },
+   "start": [
+    -5.0968,
+    0.23
+   ],
+   "goal": [
+    4.9032,
+    0.23
+   ],
+   "person": {
+    "position": [
+     -0.03,
+     0.55
+    ],
+    "state": "station_engaged",
+    "facing_deg": 90.66
+   },
+   "physical_signature": "436f6f180adb3152"
+  },
+  "ST-F_s016": {
+   "scenario": "ST-F",
+   "geometry": "w2.60",
+   "seed": 16,
+   "width_m": 2.6,
+   "facing_deg": -87.204,
+   "jitter": {
+    "person_x": 0.1438,
+    "facing_deg": 2.7958,
+    "path_offset": 0.0062,
+    "start_x": -0.1551
+   },
+   "station": null,
+   "start": [
+    -5.1551,
+    0.4938
+   ],
+   "goal": [
+    4.8449,
+    0.4938
+   ],
+   "person": {
+    "position": [
+     0.1438,
+     0.8
+    ],
+    "state": "stationary",
+    "facing_deg": -87.204
+   },
+   "physical_signature": "cdbedb2f341a6687"
+  },
+  "EN-R_s017": {
+   "scenario": "EN-R",
+   "geometry": "w2.60",
+   "seed": 17,
+   "width_m": 2.6,
+   "facing_deg": 88.958,
+   "jitter": {
+    "person_x": -0.2678,
+    "facing_deg": -1.0424,
+    "path_offset": -0.0269,
+    "start_x": -0.0306
+   },
+   "station": {
+    "position": [
+     -0.2678,
+     1.075
+    ]
+   },
+   "start": [
+    -5.0306,
+    0.2769
+   ],
+   "goal": [
+    4.9694,
+    0.2769
+   ],
+   "person": {
+    "position": [
+     -0.2678,
+     0.55
+    ],
+    "state": "station_engaged",
+    "facing_deg": 88.958
+   },
+   "physical_signature": "3c643bfe92c13600"
+  },
+  "ST-F_s017": {
+   "scenario": "ST-F",
+   "geometry": "w2.60",
+   "seed": 17,
+   "width_m": 2.6,
+   "facing_deg": -85.047,
+   "jitter": {
+    "person_x": -0.0493,
+    "facing_deg": 4.9527,
+    "path_offset": -0.0051,
+    "start_x": -0.1503
+   },
+   "station": null,
+   "start": [
+    -5.1503,
+    0.5051
+   ],
+   "goal": [
+    4.8497,
+    0.5051
+   ],
+   "person": {
+    "position": [
+     -0.0493,
+     0.8
+    ],
+    "state": "stationary",
+    "facing_deg": -85.047
+   },
+   "physical_signature": "4ef1723d8fd88a87"
+  },
+  "EN-R_s018": {
+   "scenario": "EN-R",
+   "geometry": "w2.60",
+   "seed": 18,
+   "width_m": 2.6,
+   "facing_deg": 93.999,
+   "jitter": {
+    "person_x": -0.1687,
+    "facing_deg": 3.9993,
+    "path_offset": -0.0232,
+    "start_x": 0.1942
+   },
+   "station": {
+    "position": [
+     -0.1687,
+     1.075
+    ]
+   },
+   "start": [
+    -4.8058,
+    0.2732
+   ],
+   "goal": [
+    5.1942,
+    0.2732
+   ],
+   "person": {
+    "position": [
+     -0.1687,
+     0.55
+    ],
+    "state": "station_engaged",
+    "facing_deg": 93.999
+   },
+   "physical_signature": "9f034a37c849dc26"
+  },
+  "ST-F_s018": {
+   "scenario": "ST-F",
+   "geometry": "w2.60",
+   "seed": 18,
+   "width_m": 2.6,
+   "facing_deg": -89.602,
+   "jitter": {
+    "person_x": -0.008,
+    "facing_deg": 0.398,
+    "path_offset": -0.0103,
+    "start_x": 0.0544
+   },
+   "station": null,
+   "start": [
+    -4.9456,
+    0.5103
+   ],
+   "goal": [
+    5.0544,
+    0.5103
+   ],
+   "person": {
+    "position": [
+     -0.008,
+     0.8
+    ],
+    "state": "stationary",
+    "facing_deg": -89.602
+   },
+   "physical_signature": "c1fd91ed5da508a9"
+  },
+  "EN-R_s019": {
+   "scenario": "EN-R",
+   "geometry": "w2.60",
+   "seed": 19,
+   "width_m": 2.6,
+   "facing_deg": 92.813,
+   "jitter": {
+    "person_x": 0.0412,
+    "facing_deg": 2.813,
+    "path_offset": -0.0147,
+    "start_x": 0.033
+   },
+   "station": {
+    "position": [
+     0.0412,
+     1.075
+    ]
+   },
+   "start": [
+    -4.967,
+    0.2647
+   ],
+   "goal": [
+    5.033,
+    0.2647
+   ],
+   "person": {
+    "position": [
+     0.0412,
+     0.55
+    ],
+    "state": "station_engaged",
+    "facing_deg": 92.813
+   },
+   "physical_signature": "545853f77278b02c"
+  },
+  "ST-F_s019": {
+   "scenario": "ST-F",
+   "geometry": "w2.60",
+   "seed": 19,
+   "width_m": 2.6,
+   "facing_deg": -94.1,
+   "jitter": {
+    "person_x": -0.2965,
+    "facing_deg": -4.0996,
+    "path_offset": 0.0082,
+    "start_x": 0.0342
+   },
+   "station": null,
+   "start": [
+    -4.9658,
+    0.4918
+   ],
+   "goal": [
+    5.0342,
+    0.4918
+   ],
+   "person": {
+    "position": [
+     -0.2965,
+     0.8
+    ],
+    "state": "stationary",
+    "facing_deg": -94.1
+   },
+   "physical_signature": "c72a66677f45eb5a"
+  },
+  "EN-R_s020": {
+   "scenario": "EN-R",
+   "geometry": "w2.60",
+   "seed": 20,
+   "width_m": 2.6,
+   "facing_deg": 89.649,
+   "jitter": {
+    "person_x": -0.2863,
+    "facing_deg": -0.351,
+    "path_offset": 0.0073,
+    "start_x": -0.0641
+   },
+   "station": {
+    "position": [
+     -0.2863,
+     1.075
+    ]
+   },
+   "start": [
+    -5.0641,
+    0.2427
+   ],
+   "goal": [
+    4.9359,
+    0.2427
+   ],
+   "person": {
+    "position": [
+     -0.2863,
+     0.55
+    ],
+    "state": "station_engaged",
+    "facing_deg": 89.649
+   },
+   "physical_signature": "43a1fc65baad05a7"
+  },
+  "ST-F_s020": {
+   "scenario": "ST-F",
+   "geometry": "w2.60",
+   "seed": 20,
+   "width_m": 2.6,
+   "facing_deg": -91.198,
+   "jitter": {
+    "person_x": 0.1592,
+    "facing_deg": -1.1981,
+    "path_offset": -0.0243,
+    "start_x": -0.1985
+   },
+   "station": null,
+   "start": [
+    -5.1985,
+    0.5243
+   ],
+   "goal": [
+    4.8015,
+    0.5243
+   ],
+   "person": {
+    "position": [
+     0.1592,
+     0.8
+    ],
+    "state": "stationary",
+    "facing_deg": -91.198
+   },
+   "physical_signature": "0249bedd148f3101"
+  },
+  "EN-R_s021": {
+   "scenario": "EN-R",
+   "geometry": "w2.60",
+   "seed": 21,
+   "width_m": 2.6,
+   "facing_deg": 87.697,
+   "jitter": {
+    "person_x": 0.1773,
+    "facing_deg": -2.3032,
+    "path_offset": -0.0036,
+    "start_x": 0.0459
+   },
+   "station": {
+    "position": [
+     0.1773,
+     1.075
+    ]
+   },
+   "start": [
+    -4.9541,
+    0.2536
+   ],
+   "goal": [
+    5.0459,
+    0.2536
+   ],
+   "person": {
+    "position": [
+     0.1773,
+     0.55
+    ],
+    "state": "station_engaged",
+    "facing_deg": 87.697
+   },
+   "physical_signature": "f4a7804ca59b8da9"
+  },
+  "ST-F_s021": {
+   "scenario": "ST-F",
+   "geometry": "w2.60",
+   "seed": 21,
+   "width_m": 2.6,
+   "facing_deg": -85.372,
+   "jitter": {
+    "person_x": 0.0006,
+    "facing_deg": 4.628,
+    "path_offset": -0.0031,
+    "start_x": 0.0693
+   },
+   "station": null,
+   "start": [
+    -4.9307,
+    0.5031
+   ],
+   "goal": [
+    5.0693,
+    0.5031
+   ],
+   "person": {
+    "position": [
+     0.0006,
+     0.8
+    ],
+    "state": "stationary",
+    "facing_deg": -85.372
+   },
+   "physical_signature": "ee37dc42d840a8fc"
+  },
+  "EN-R_s022": {
+   "scenario": "EN-R",
+   "geometry": "w2.60",
+   "seed": 22,
+   "width_m": 2.6,
+   "facing_deg": 87.317,
+   "jitter": {
+    "person_x": 0.0371,
+    "facing_deg": -2.6833,
+    "path_offset": 0.0121,
+    "start_x": 0.1282
+   },
+   "station": {
+    "position": [
+     0.0371,
+     1.075
+    ]
+   },
+   "start": [
+    -4.8718,
+    0.2379
+   ],
+   "goal": [
+    5.1282,
+    0.2379
+   ],
+   "person": {
+    "position": [
+     0.0371,
+     0.55
+    ],
+    "state": "station_engaged",
+    "facing_deg": 87.317
+   },
+   "physical_signature": "0aaa09ed3428b88d"
+  },
+  "ST-F_s022": {
+   "scenario": "ST-F",
+   "geometry": "w2.60",
+   "seed": 22,
+   "width_m": 2.6,
+   "facing_deg": -87.298,
+   "jitter": {
+    "person_x": -0.1646,
+    "facing_deg": 2.7025,
+    "path_offset": 0.0126,
+    "start_x": 0.164
+   },
+   "station": null,
+   "start": [
+    -4.836,
+    0.4874
+   ],
+   "goal": [
+    5.164,
+    0.4874
+   ],
+   "person": {
+    "position": [
+     -0.1646,
+     0.8
+    ],
+    "state": "stationary",
+    "facing_deg": -87.298
+   },
+   "physical_signature": "6a47ec27795a90e0"
+  },
+  "EN-R_s023": {
+   "scenario": "EN-R",
+   "geometry": "w2.60",
+   "seed": 23,
+   "width_m": 2.6,
+   "facing_deg": 92.848,
+   "jitter": {
+    "person_x": 0.2825,
+    "facing_deg": 2.8476,
+    "path_offset": -0.0121,
+    "start_x": -0.1042
+   },
+   "station": {
+    "position": [
+     0.2825,
+     1.075
+    ]
+   },
+   "start": [
+    -5.1042,
+    0.2621
+   ],
+   "goal": [
+    4.8958,
+    0.2621
+   ],
+   "person": {
+    "position": [
+     0.2825,
+     0.55
+    ],
+    "state": "station_engaged",
+    "facing_deg": 92.848
+   },
+   "physical_signature": "e2b8edb70fdc3c9f"
+  },
+  "ST-F_s023": {
+   "scenario": "ST-F",
+   "geometry": "w2.60",
+   "seed": 23,
+   "width_m": 2.6,
+   "facing_deg": -90.419,
+   "jitter": {
+    "person_x": 0.1763,
+    "facing_deg": -0.4194,
+    "path_offset": -0.0113,
+    "start_x": -0.1678
+   },
+   "station": null,
+   "start": [
+    -5.1678,
+    0.5113
+   ],
+   "goal": [
+    4.8322,
+    0.5113
+   ],
+   "person": {
+    "position": [
+     0.1763,
+     0.8
+    ],
+    "state": "stationary",
+    "facing_deg": -90.419
+   },
+   "physical_signature": "d93174959b2c3bf4"
+  },
+  "EN-R_s024": {
+   "scenario": "EN-R",
+   "geometry": "w2.60",
+   "seed": 24,
+   "width_m": 2.6,
+   "facing_deg": 89.927,
+   "jitter": {
+    "person_x": 0.1811,
+    "facing_deg": -0.0726,
+    "path_offset": 0.0175,
+    "start_x": -0.0904
+   },
+   "station": {
+    "position": [
+     0.1811,
+     1.075
+    ]
+   },
+   "start": [
+    -5.0904,
+    0.2325
+   ],
+   "goal": [
+    4.9096,
+    0.2325
+   ],
+   "person": {
+    "position": [
+     0.1811,
+     0.55
+    ],
+    "state": "station_engaged",
+    "facing_deg": 89.927
+   },
+   "physical_signature": "cc6cce821a1f54c0"
+  },
+  "ST-F_s024": {
+   "scenario": "ST-F",
+   "geometry": "w2.60",
+   "seed": 24,
+   "width_m": 2.6,
+   "facing_deg": -90.368,
+   "jitter": {
+    "person_x": 0.0188,
+    "facing_deg": -0.3685,
+    "path_offset": 0.0257,
+    "start_x": 0.0789
+   },
+   "station": null,
+   "start": [
+    -4.9211,
+    0.4743
+   ],
+   "goal": [
+    5.0789,
+    0.4743
+   ],
+   "person": {
+    "position": [
+     0.0188,
+     0.8
+    ],
+    "state": "stationary",
+    "facing_deg": -90.368
+   },
+   "physical_signature": "6a7e9df779bedce7"
+  },
+  "EN-R_s025": {
+   "scenario": "EN-R",
+   "geometry": "w2.60",
+   "seed": 25,
+   "width_m": 2.6,
+   "facing_deg": 85.423,
+   "jitter": {
+    "person_x": -0.262,
+    "facing_deg": -4.5767,
+    "path_offset": -0.0253,
+    "start_x": -0.1435
+   },
+   "station": {
+    "position": [
+     -0.262,
+     1.075
+    ]
+   },
+   "start": [
+    -5.1435,
+    0.2753
+   ],
+   "goal": [
+    4.8565,
+    0.2753
+   ],
+   "person": {
+    "position": [
+     -0.262,
+     0.55
+    ],
+    "state": "station_engaged",
+    "facing_deg": 85.423
+   },
+   "physical_signature": "480d4e4556f9f706"
+  },
+  "ST-F_s025": {
+   "scenario": "ST-F",
+   "geometry": "w2.60",
+   "seed": 25,
+   "width_m": 2.6,
+   "facing_deg": -89.004,
+   "jitter": {
+    "person_x": -0.0398,
+    "facing_deg": 0.9963,
+    "path_offset": 0.0269,
+    "start_x": -0.1619
+   },
+   "station": null,
+   "start": [
+    -5.1619,
+    0.4731
+   ],
+   "goal": [
+    4.8381,
+    0.4731
+   ],
+   "person": {
+    "position": [
+     -0.0398,
+     0.8
+    ],
+    "state": "stationary",
+    "facing_deg": -89.004
+   },
+   "physical_signature": "1c29c25ffa778b77"
+  },
+  "EN-R_s026": {
+   "scenario": "EN-R",
+   "geometry": "w2.60",
+   "seed": 26,
+   "width_m": 2.6,
+   "facing_deg": 94.709,
+   "jitter": {
+    "person_x": -0.0532,
+    "facing_deg": 4.7091,
+    "path_offset": -0.0173,
+    "start_x": -0.1599
+   },
+   "station": {
+    "position": [
+     -0.0532,
+     1.075
+    ]
+   },
+   "start": [
+    -5.1599,
+    0.2673
+   ],
+   "goal": [
+    4.8401,
+    0.2673
+   ],
+   "person": {
+    "position": [
+     -0.0532,
+     0.55
+    ],
+    "state": "station_engaged",
+    "facing_deg": 94.709
+   },
+   "physical_signature": "8d8eb2044417f6d9"
+  },
+  "ST-F_s026": {
+   "scenario": "ST-F",
+   "geometry": "w2.60",
+   "seed": 26,
+   "width_m": 2.6,
+   "facing_deg": -94.122,
+   "jitter": {
+    "person_x": -0.173,
+    "facing_deg": -4.1215,
+    "path_offset": 0.0108,
+    "start_x": 0.1718
+   },
+   "station": null,
+   "start": [
+    -4.8282,
+    0.4892
+   ],
+   "goal": [
+    5.1718,
+    0.4892
+   ],
+   "person": {
+    "position": [
+     -0.173,
+     0.8
+    ],
+    "state": "stationary",
+    "facing_deg": -94.122
+   },
+   "physical_signature": "8e59bd6393b9e512"
+  },
+  "EN-R_s027": {
+   "scenario": "EN-R",
+   "geometry": "w2.60",
+   "seed": 27,
+   "width_m": 2.6,
+   "facing_deg": 87.754,
+   "jitter": {
+    "person_x": -0.2803,
+    "facing_deg": -2.2464,
+    "path_offset": 0.0208,
+    "start_x": 0.0052
+   },
+   "station": {
+    "position": [
+     -0.2803,
+     1.075
+    ]
+   },
+   "start": [
+    -4.9948,
+    0.2292
+   ],
+   "goal": [
+    5.0052,
+    0.2292
+   ],
+   "person": {
+    "position": [
+     -0.2803,
+     0.55
+    ],
+    "state": "station_engaged",
+    "facing_deg": 87.754
+   },
+   "physical_signature": "154d296667c76dc1"
+  },
+  "ST-F_s027": {
+   "scenario": "ST-F",
+   "geometry": "w2.60",
+   "seed": 27,
+   "width_m": 2.6,
+   "facing_deg": -90.122,
+   "jitter": {
+    "person_x": -0.048,
+    "facing_deg": -0.1224,
+    "path_offset": 0.0064,
+    "start_x": -0.0392
+   },
+   "station": null,
+   "start": [
+    -5.0392,
+    0.4936
+   ],
+   "goal": [
+    4.9608,
+    0.4936
+   ],
+   "person": {
+    "position": [
+     -0.048,
+     0.8
+    ],
+    "state": "stationary",
+    "facing_deg": -90.122
+   },
+   "physical_signature": "b3bb13d8e7df191f"
+  },
+  "EN-R_s028": {
+   "scenario": "EN-R",
+   "geometry": "w2.60",
+   "seed": 28,
+   "width_m": 2.6,
+   "facing_deg": 86.985,
+   "jitter": {
+    "person_x": 0.0855,
+    "facing_deg": -3.015,
+    "path_offset": 0.0152,
+    "start_x": -0.1065
+   },
+   "station": {
+    "position": [
+     0.0855,
+     1.075
+    ]
+   },
+   "start": [
+    -5.1065,
+    0.2348
+   ],
+   "goal": [
+    4.8935,
+    0.2348
+   ],
+   "person": {
+    "position": [
+     0.0855,
+     0.55
+    ],
+    "state": "station_engaged",
+    "facing_deg": 86.985
+   },
+   "physical_signature": "b2aafe02e21f2e66"
+  },
+  "ST-F_s028": {
+   "scenario": "ST-F",
+   "geometry": "w2.60",
+   "seed": 28,
+   "width_m": 2.6,
+   "facing_deg": -89.597,
+   "jitter": {
+    "person_x": -0.0991,
+    "facing_deg": 0.4032,
+    "path_offset": -0.0231,
+    "start_x": -0.0
+   },
+   "station": null,
+   "start": [
+    -5.0,
+    0.5231
+   ],
+   "goal": [
+    5.0,
+    0.5231
+   ],
+   "person": {
+    "position": [
+     -0.0991,
+     0.8
+    ],
+    "state": "stationary",
+    "facing_deg": -89.597
+   },
+   "physical_signature": "9fa67f09c6972081"
+  },
+  "EN-R_s029": {
+   "scenario": "EN-R",
+   "geometry": "w2.60",
+   "seed": 29,
+   "width_m": 2.6,
+   "facing_deg": 89.335,
+   "jitter": {
+    "person_x": -0.1199,
+    "facing_deg": -0.6652,
+    "path_offset": 0.0271,
+    "start_x": 0.0715
+   },
+   "station": {
+    "position": [
+     -0.1199,
+     1.075
+    ]
+   },
+   "start": [
+    -4.9285,
+    0.2229
+   ],
+   "goal": [
+    5.0715,
+    0.2229
+   ],
+   "person": {
+    "position": [
+     -0.1199,
+     0.55
+    ],
+    "state": "station_engaged",
+    "facing_deg": 89.335
+   },
+   "physical_signature": "51200dd674004fb3"
+  },
+  "ST-F_s029": {
+   "scenario": "ST-F",
+   "geometry": "w2.60",
+   "seed": 29,
+   "width_m": 2.6,
+   "facing_deg": -89.855,
+   "jitter": {
+    "person_x": -0.1715,
+    "facing_deg": 0.1451,
+    "path_offset": -0.0033,
+    "start_x": -0.1923
+   },
+   "station": null,
+   "start": [
+    -5.1923,
+    0.5033
+   ],
+   "goal": [
+    4.8077,
+    0.5033
+   ],
+   "person": {
+    "position": [
+     -0.1715,
+     0.8
+    ],
+    "state": "stationary",
+    "facing_deg": -89.855
+   },
+   "physical_signature": "218a5dabae2254c8"
+  },
+  "EN-R_s030": {
+   "scenario": "EN-R",
+   "geometry": "w2.60",
+   "seed": 30,
+   "width_m": 2.6,
+   "facing_deg": 89.012,
+   "jitter": {
+    "person_x": 0.0062,
+    "facing_deg": -0.988,
+    "path_offset": 0.0162,
+    "start_x": 0.046
+   },
+   "station": {
+    "position": [
+     0.0062,
+     1.075
+    ]
+   },
+   "start": [
+    -4.954,
+    0.2338
+   ],
+   "goal": [
+    5.046,
+    0.2338
+   ],
+   "person": {
+    "position": [
+     0.0062,
+     0.55
+    ],
+    "state": "station_engaged",
+    "facing_deg": 89.012
+   },
+   "physical_signature": "6461f06a26163d1b"
+  },
+  "ST-F_s030": {
+   "scenario": "ST-F",
+   "geometry": "w2.60",
+   "seed": 30,
+   "width_m": 2.6,
+   "facing_deg": -92.635,
+   "jitter": {
+    "person_x": 0.1982,
+    "facing_deg": -2.6349,
+    "path_offset": 0.027,
+    "start_x": -0.074
+   },
+   "station": null,
+   "start": [
+    -5.074,
+    0.473
+   ],
+   "goal": [
+    4.926,
+    0.473
+   ],
+   "person": {
+    "position": [
+     0.1982,
+     0.8
+    ],
+    "state": "stationary",
+    "facing_deg": -92.635
+   },
+   "physical_signature": "b0bb34797d2582c7"
+  },
+  "MV-S": {
+   "scenario": "MV-S",
+   "geometry": "w3.00_close",
+   "seed": 1,
+   "width_m": 3.0,
+   "lane_gap_m": 0.5,
+   "human_lane_y": 0.5,
+   "amr_lane_y": 0.0,
+   "start": [
+    -5.5,
+    0.0
+   ],
+   "goal": [
+    5.5,
+    0.0
+   ],
+   "person": {
+    "position": [
+     7.0,
+     0.5
+    ],
+    "state": "moving",
+    "route": [
+     [
+      -7.0,
+      0.5
+     ]
+    ],
+    "avoid_robot": false
+   },
+   "physical_signature": "stage2_mvs_divider_close_r1.40/env_MV-S.yaml"
+  }
+ },
+ "conditions": {
+  "a0.0": {
+   "alpha": 0.0,
+   "label": "alpha 0.0 of R_ref 1.40 (coefficient 0)"
+  },
+  "a0.1": {
+   "alpha": 0.1,
+   "label": "alpha 0.1 of R_ref 1.40 (coefficient 1)"
+  },
+  "a0.2": {
+   "alpha": 0.2,
+   "label": "alpha 0.2 of R_ref 1.40 (coefficient 2)"
+  },
+  "a0.3": {
+   "alpha": 0.3,
+   "label": "alpha 0.3 of R_ref 1.40 (coefficient 3)"
+  },
+  "a0.4": {
+   "alpha": 0.4,
+   "label": "alpha 0.4 of R_ref 1.40 (coefficient 4)"
+  },
+  "a0.5": {
+   "alpha": 0.5,
+   "label": "alpha 0.5 of R_ref 1.40 (coefficient 5)"
+  },
+  "a0.6": {
+   "alpha": 0.6,
+   "label": "alpha 0.6 of R_ref 1.40 (coefficient 6)"
+  },
+  "a0.7": {
+   "alpha": 0.7,
+   "label": "alpha 0.7 of R_ref 1.40 (coefficient 7)"
+  },
+  "a0.8": {
+   "alpha": 0.8,
+   "label": "alpha 0.8 of R_ref 1.40 (coefficient 8)"
+  },
+  "a0.9": {
+   "alpha": 0.9,
+   "label": "alpha 0.9 of R_ref 1.40 (coefficient 9)"
+  },
+  "a1.0": {
+   "alpha": 1.0,
+   "label": "alpha 1.0 of R_ref 1.40 (coefficient 10)"
+  }
+ },
+ "alphas": [
+  0.0,
+  0.1,
+  0.2,
+  0.3,
+  0.4,
+  0.5,
+  0.6,
+  0.7,
+  0.8,
+  0.9,
+  1.0
+ ],
+ "n_trials": 990,
+ "lower_bound_rule": "per context (STAGE2_DESIGN_RESULTS_KO.md 1.6, unchanged): smallest alpha with joint pass rate (J@5.0) >= criteria.joint_min (0.80); J = completed, no human contact, intended side/sector/state, C >= 5.0"
+}
