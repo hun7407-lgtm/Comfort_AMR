@@ -4,6 +4,7 @@
 
 | 문서 | 내용 |
 |---|---|
+| [results/summary/stage_results_x30.xlsx](results/summary/stage_results_x30.xlsx) | **30회 반복 요약표** (시트: Stage 1, Stage 2; 같은 내용의 CSV: `stage1_upper_x30.csv`, `stage2_alpha_x30.csv`). Stage 1: 반경당 30회, 1.60 m에서 AMR 2·3 통로 폐쇄 Deadlock 60/60, 접촉·AMR 겹침 0. Stage 2: 조건당 30회, 하한 계수 작업 중 4 · 정지 3 · 이동 중 8 |
 | [STAGE1_DESIGN_RESULTS_KO.md](STAGE1_DESIGN_RESULTS_KO.md) | **⚠ 0.80 m 외 실행은 남은 노드의 영향 가능 — 30회 반복으로 대체 예정.** Comfort Space **상한 1.4 m**. 공장 시나리오, 정지한 작업자 8명, AMR 3대, 반경 0.80–1.60 m. 통로 폐쇄 Deadlock이 1.60 m에서 발생 |
 | [STAGE2_DESIGN_RESULTS_KO.md](STAGE2_DESIGN_RESULTS_KO.md) | 상태별 **하한**. 문헌 기반 예측 쾌적 점수 ≥ 5.0 기준. 1.4 m 기준 하한 스케일: 작업 중 0.5, 정지 0.4, 걷는 중 0.5, 공통 0.5 |
 | [STAGE3_DESIGN_KO.md](STAGE3_DESIGN_KO.md) | Stage 3 **설계** (데이터 전 고정): Stage 2 하한 크기 × β 1.0–2.0 (0.2 간격), 교대 포함 공장 8개 시나리오, 작업자 쾌적 점수 평균과 AMR 3대 주행 성능의 균형 β\* (knee 규칙) |
